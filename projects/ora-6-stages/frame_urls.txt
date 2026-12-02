@@ -92,3 +92,4 @@
 38v2 https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261202_103023_e4899042-ab04-4bad-9303-1532d55ee433.png
 40v2 https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261202_103022_81eca3f3-2fb9-4942-94fc-be39934f04ad.png
 50v2 https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261202_103021_f5726b20-9f9e-4a79-b58b-0bb9b34ef679.png
+20v3 https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261202_120811_3ded350e-d054-413b-a8f6-f5696e3a6143.png
