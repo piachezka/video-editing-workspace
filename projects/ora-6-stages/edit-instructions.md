@@ -1,12 +1,12 @@
 PROJECT: "6 Stages of Leg Gunk" ORA VSL ad (9:16, 1080x1920): EDIT + CAPTIONS + LABELS
 
 INPUTS
-1. 40 clips WITH their own sound (narrator voiceover + SFX are inside each clip). Some files hold two script lines merged (e.g. 6stages_03-04.mp4 = lines 03 and 04).
+1. 38 clips WITH their own sound (narrator voiceover + SFX are inside each clip). Some files hold two script lines merged (e.g. 6stages_03-04.mp4 = lines 03 and 04).
 2. caption-style-reference.png: STYLE REFERENCE ONLY for the captions. Ignore everything else in it.
 
 EDIT
 - Put the files in this exact order:
-  01, 02, 03-04, 05-06, 07, 08, 09-10, 11-12, 13, 14, 15-16, 17-18, 19, 20-21, 22-23, 24-25, 26-27, 28, 29, 30, 31, 32, 33-34, 35, 36, 37, 38, 39, 40, 41-42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52-53.
+  01, 02, 03-04, 05-06, 07-08, 09-10, 11-12, 13, 14, 15-16, 17-18, 19, 20-21, 22-23, 24-25, 26-27, 28, 29, 30, 31, 32, 33-34, 35, 36, 37, 38, 39, 40, 41-42, 43-44, 45, 46, 47, 48, 49, 50, 51, 52-53.
 - Keep each clip's own audio (narrator + SFX). Do NOT replace it and do NOT add another voiceover.
 - Trim dead air: start each line just before its first word, cut about 0.3s after its last word. Inside the merged files, trim the gap between the two lines too.
 - The narrator should sound like ONE continuous voice. If a clip's voice sounds noticeably different (pitch, accent, speed), or a line is cut off, mumbled, doubled or mispronounced (especially "hesperidin", "maritime pine bark", "centella"), tell me the line number. Do not fix it by repeating or freezing frames.
@@ -25,8 +25,8 @@ ON-SCREEN LABELS (bold, condensed, ALL CAPS, white with thick dark outline + sha
 - 02: "STAGE 3 = SILENT" then "STAGE 4 = HARD" (HARD in red)
 - 03-04: "STAGE 1" + "THE LEAK" (yellow), then on line 04 "MILLIONS OF VESSELS"
 - 05-06: "LEAKING TRASH", then "DEAD CELLS" / "OLD PROTEINS" / "WASTE", one per beat
-- 07: "CAN'T KEEP UP" (CAN'T yellow)
-- 08: "POUNDS OF GUNK" (POUNDS yellow)
+- 07-08: "CAN'T KEEP UP" (CAN'T yellow)
+  then on 08: "POUNDS OF GUNK" (POUNDS yellow)
 - 09-10: "STAGE 2" + "THE LIQUID", then "HIPS" / "THIGHS" / "CALVES" as each is said
 - 11-12: "LEGS FEEL HEAVY", then "TIGHT AT THIGHS" (TIGHT yellow)
 - 13: "AGE?" then "THE SCALE?"
@@ -51,8 +51,8 @@ ON-SCREEN LABELS (bold, condensed, ALL CAPS, white with thick dark outline + sha
 - 39: "STILL GEL = STILL REVERSIBLE" (REVERSIBLE in green)
 - 40: "SIMPLER THAN YOU THINK" (SIMPLER yellow)
 - 41-42: "4 COMPOUNDS", then "HESPERIDIN · SEALS WALLS"
-- 43: "BUTCHER'S BROOM · PULLS SLUDGE"
-- 44: "MARITIME PINE BARK · LOOSENS GEL"
+- 43-44: "BUTCHER'S BROOM · PULLS SLUDGE"
+  then on 44: "MARITIME PINE BARK · LOOSENS GEL"
 - 45: "CENTELLA · REBUILDS FIBERS"
 - 46: "FLUSHED THROUGH KIDNEYS" (FLUSHED yellow)
 - 47: "CREAMS STAY ON TOP ✗"
