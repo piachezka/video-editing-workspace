@@ -2,3 +2,8 @@ frames/
 clips/
 edit_files/
 *.zip
+inspo/all/
+inspo/sc_*
+inspo/cap_*
+inspo/*.png
+frames_v2/
