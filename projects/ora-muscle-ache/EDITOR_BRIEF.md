@@ -2,12 +2,11 @@
 
 ## ATTACH THESE
 
-1. `ora_muscle_ache_clips.zip`: 39 clips (01.mp4–39.mp4), 9:16, 720x1276, 24fps, SOUND OFF. Raw total 3:18.
-2. VO audio (narrator, see the script below). Make it first in a TTS tool, or have the editor make it.
-3. Inspo video: for pacing, caption style and cut rhythm.
-4. `clips_review_1-3.jpg`: numbered start/mid/end frames of every clip.
+1. `ora_muscle_ache_clips.zip`: unzip and upload the 38 clips (01–39, with 33+34 already joined as `33-34.mp4`). 9:16, SOUND OFF.
+2. VO audio (user's own file).
+3. `inspo_style_ref.jpg`: 1 image showing the inspo style for the hook title, captions, red X, labels and CTA.
 
-Upload total: 39 clips + 1 VO file = 40 files. That fits the 40-file limit. If music is a separate file, see "If over 40" below.
+Upload total: 38 + 1 + 1 = 40 files.
 
 ## INSTRUCTIONS (paste to the editor)
 
@@ -142,4 +141,4 @@ And if your legs don't feel lighter, you get sixty days to get every dollar back
 
 ## If over 40 files
 
-If music must be its own file (41 files), join 33+34 (stairs → garden) into one file. Ask Claude to make the joined file.
+Already done: 33+34 joined into `33-34.mp4` to make room for the inspo screenshot.
