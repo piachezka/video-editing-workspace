@@ -1,12 +1,10 @@
-ORA "PREGNANCY BELLY" CHALKBOARD AD — EDIT INSTRUCTIONS (3 HOOK VERSIONS)
+ORA "PREGNANCY BELLY" CHALKBOARD AD — EDIT INSTRUCTIONS
 
-FILES (18): 14 clips (H1, H2, H3, 01–11), 3 VO audios (Hook 1 / Hook 2 / Hook 3 versions), 1 inspo style screenshot (inspo_style_ref.jpg).
-MAKE 3 VIDEOS:
-- VERSION 1 = H1 + 01–11 + VO Hook 1
-- VERSION 2 = H2 + 01–11 + VO Hook 2
-- VERSION 3 = H3 + 01–11 + VO Hook 3
-The body (01–11) is the same in all 3. Only the hook clip and the VO change.
-FORMAT: 9:16, 1080x1920 (upscale the clips), 30fps. Length = the length of the VO (about 1:00). All clips are SOUND OFF.
+FILES (16): 14 clips (H1, H2, H3, 01–11), 1 VO audio, 1 inspo style screenshot (inspo_style_ref.jpg).
+MAKE ONE VIDEO, in this order: H1 → H2 → H3 → 01 → 02 → ... → 11.
+The 3 hooks go back to back at the start (each hook clip on its own hook line in the VO), then the body. I will cut the 3 hook versions myself after.
+- Put a clean hard cut between H1, H2 and H3 (no transition) so each hook is easy to cut out.
+FORMAT: 9:16, 1080x1920 (upscale the clips), 30fps. Length = the length of the VO (about 1:20 with all 3 hooks). All clips are SOUND OFF.
 INSPO: copy the inspo screenshot for STYLE only (chalkboard look and caption style). Do not copy its text or product.
 
 AUDIO
@@ -33,9 +31,9 @@ TEXT OVERLAYS
 - END: hard cut on "...give your body something to work with." No fade.
 
 CLIP → VO LINE MAP
-H1 (10s): Most women over 50 notice it when their pregnancy belly starts sticking out a little more each year.   [VERSION 1 only]
-H2 (9s): Most women over 50 with a C-section notice it when the belly above the scar starts hanging a little lower each year.   [VERSION 2 only]
-H3 (8s): Most women over 50 notice it when their old pregnancy belly starts coming back a little more each year.   [VERSION 3 only]
+H1 (10s): Most women over 50 notice it when their pregnancy belly starts sticking out a little more each year.
+H2 (9s): Most women over 50 with a C-section notice it when the belly above the scar starts hanging a little lower each year.
+H3 (8s): Most women over 50 notice it when their old pregnancy belly starts coming back a little more each year.
 01 (6s): The signs build, your clothes change, and nothing warns you it's staying.
 02 (9s): Here's the part nobody explains: pregnancy doesn't just stretch the belly; it's also what lets waste build up.
 03 (10s): Normal drainage starts slowing, waste starts pooling, the belly pushes out harder, and the buildup stays.
