@@ -4,3 +4,5 @@ frames/
 clips/
 deliver/clips/
 *.zip
+deliver/*.mp4
+trim/

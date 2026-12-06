@@ -1,18 +1,18 @@
 ORA — TIBET GRANDMOTHER UGC — EDITOR INSTRUCTIONS
 
 ZIP CONTENTS (40 files)
-  clips/            36 clips, 9:16 1080x1920, 24fps, SOUND ON (lip-synced dialogue + ambient)
-  TEXT_mockups.jpg  text size + placement examples
-  inspo_style.jpg   inspo reference (pacing, caption style, small overlays)
-  VO_SCRIPT.txt     full script per clip
+  FULL_SEQUENCE_all_hooks_then_body.mp4  everything in order: HOOK1 → HOOK2 → HOOK3 → C01…C33 (3:47), long pauses already cut
+  clips/            same 36 clips separately, 9:16 1080x1920, 24fps, SOUND ON (lip-synced dialogue; b-roll ambient already lowered to 30%)
+  TEXT_mockups.jpg  text size + placement examples (top) + inspo reference (bottom)
+  VO_SCRIPT.txt     full script
 
 BUILD (3 variations)
   Variation 1 = HOOK1 + C01 → C33
   Variation 2 = HOOK2 + C01 → C33
   Variation 3 = HOOK3 + C01 → C33
   Body order: C01 C02 C03 C04 C05 C06 C07 C08 C09 C10 C11 C12A C12B C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24 C25 C26 C27 C28 C29 C30-31 C32 C33
-  Audio is already in the clips (dialogue). Trim dead air at start/end of each clip so lines flow tight like the inspo.
-  B-roll clips (C02 C03 C08 C10 C13 C20 C23 C24 C25 C28 C29) have ambient only — lower to ~20–30% and play the previous/next line's VO over them OR use them as cutaways over the talking-head audio (like inspo).
+  Long pauses are already trimmed (small breathing room kept so no words get cut). Only cut variations from the full sequence: drop the 2 hooks you are not using.
+  B-roll clips (C02 C03 C08 C10 C13 C20 C23 C24 C25 C28 C29) have no dialogue — shorten them or lay them as cutaways over the talking-head audio (like inspo).
   Light emotional music bed under everything, low.
 
 HOOK TEXT (first ~3s only, then remove)
@@ -24,7 +24,7 @@ HOOK TEXT (first ~3s only, then remove)
   ([ ] = red)
 
 CAPTIONS (word-by-word / 2–4 words at a time, like inspo)
-  Style: white Inter SemiBold 56–64px, soft black shadow, no box, centered
+  Style: white Inter ExtraBold 56–64px, BLACK OUTLINE on the letters (~5px stroke) + drop shadow, NO box, centered
   Default (narrator talking heads): y≈1500 (on the sweater)
   Pema talking heads (C11 C12A C14 C15 C16 C17 C18 C21 C26): y≈1180 (chest) — keep off face and lap
   Exceptions — caption at TOP y≈240–300:
