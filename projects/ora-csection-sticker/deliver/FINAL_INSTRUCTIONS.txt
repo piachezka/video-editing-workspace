@@ -1,150 +1,140 @@
 ORA — HERE'S WHAT A C-SECTION DOES (ANIMATED STICKERS) — EDITOR INSTRUCTIONS
 
-FILES: 33 clips in /clips (3 hook files + 30 body files), 9:16 1080x1912, 24fps, NO SOUND.
-Each file = 2 Kling clips (5s + 5s = 10s). Clips are chained: last frame of a file = first frame of the next file, so they cut together seamlessly.
-Frames have NO text — add all captions, labels, arrows, circles and marker annotations in post (see inspo_ss).
+ZIP CONTENTS (40 files)
+  clips/            33 clips (3 hooks + 30 body), 9:16 1080x1912, 24fps, NO SOUND
+  LABELS_png.zip    27 one-word torn-paper tag PNGs (transparent)
+  TEXT_mockups.jpg  hook text + tag size/placement examples
+  inspo_ss/         inspo references (inspo_a, inspo_b = style/pacing; inspo_hooktext_ref = hook text)
+  VO_SCRIPT.txt     full VO script
 
-HOW TO BUILD EACH VARIATION
-  Variation 1 = HOOK1 file + BODY01..BODY30
-  Variation 2 = HOOK2 file + BODY01..BODY30
-  Variation 3 = HOOK3 file + BODY01..BODY30
-  (All 3 hooks end on frame B00, which is exactly where BODY01 starts.)
+BUILD (3 variations)
+  Variation 1 = HOOK1_H1-0_to_B00 + BODY01 → BODY30
+  Variation 2 = HOOK2_H2-0_to_B00 + BODY01 → BODY30
+  Variation 3 = HOOK3_H3-0_to_B00 + BODY01 → BODY30
+  Clips are chained (last frame of a file = first frame of the next) so they join seamlessly.
+  All 3 hooks end on the same frame (B00) where BODY01 starts.
 
 PACING
-  - Each file is 10s but VO lines are shorter: trim/speed-ramp the static holds so each transition lands on the next VO line.
-  - Transitions inside the clips: paper tear, page turn, sticker pop-in, photo card swap. Keep them, cut the holds.
-  - Add paper rustle / sticker pop SFX on every transition + light music bed.
+  - Each file is 10s (2 clips x 5s); VO lines are shorter. Trim / speed-ramp the static holds so each transition lands on the next VO line.
+  - Keep the in-clip transitions (paper tear, page turn, sticker pop-in, photo swap). Add paper rustle / pop SFX on each + light music bed.
 
-TEXT STYLE (like inspo)
-  - Captions: medium (56–64px), bold, lower third. Never cover faces or tummies.
-  - Keyword labels as torn-paper sticker tags + red marker circles/arrows: LYMPH, NOT FAT, IT'S GUNK, HESPERIDIN, WARNING #1/#2/#3, BUY 1 GET 1 FREE, 60-DAY MONEY BACK, TAP BELOW.
+HOOK TEXT
+  Style: black Inter ExtraBold ~58px, white box per line, keyword in RED, centered
+  Placement: TOP, starting ~9.5% from top (y≈180px), max 2 lines, always ABOVE the heads
+  Duration: only while the hook visual is on screen (~0–3s), then remove. Different per hook.
+  HOOK1: Both 31. Both had a [C-section.] / Only one got her flat stomach back
+  HOOK2: What a [C-section] does / to your body
+  HOOK3: Two new moms. / Only one lost the [belly fat.]
+  ([ ] = red)
 
-HOOK FILES
-  HOOK1_H1-0_to_B00 — single mom photo card → both moms side by side → DNA (body start)
-     VO: Watch what a C-section does to your belly. / Take a look at these women. Both 31...
-  HOOK2_H2-0_to_B00 — paper cross-section with incision → two moms with torn paper over midsection → DNA
-     VO: Watch what happens to your body after a C-section. / Take a look at these women...
-  HOOK3_H3-0_to_B00 — pram, bottle, baby socks → two new moms holding babies → DNA
-     VO: Have you seen what happens to your belly after giving birth? / Take a look at these two new moms...
+ONE-WORD STICKER TAGS (like "AGE? DRINKING?" in inspo) — LABELS_png.zip
+  Not in the frames — drop the PNG on top.
+  Size: ~45–55% of frame width (480–600px). Pop in with a quick scale bounce + paper SFX on the VO keyword.
+  Placement: empty paper area beside/under the sticker. NEVER over faces or tummies/midsections.
 
-BODY FILES (visual → VO cue)
+CAPTIONS
+  Medium 56–64px, bold, lower third. Never over faces or tummies.
+
+HOOK FILES (visual → VO)
+  HOOK1_H1-0_to_B00
+     single mom photo card → both moms side by side → DNA
+     VO: Watch what a C-section does to your belly. / Take a look at these women. Both 31, both had a C-section, but only one of them got her flat stomach back.
+  HOOK2_H2-0_to_B00
+     paper cross-section with incision → two moms with torn paper over midsection → DNA
+     VO: Watch what happens to your body after a C-section. / Take a look at these women. Both 31, both had a C-section, but you'll never guess whom got her flat stomach back.
+  HOOK3_H3-0_to_B00
+     pram, bottle, baby socks → two new moms holding babies → DNA
+     VO: Have you seen what happens to your belly after giving birth? / Take a look at these two new moms, only one of them lost the belly fat.
+
+BODY FILES (1st half / 2nd half → VO line → TAG)
   BODY01_B00_to_B02
-     1st half: paper-cut DNA helix + small Mom A card  → VO: "genes"
-     2nd half: Mom A doing crunches on mat  → VO: "how hard you try"
+     1st half: VO: Most people think it comes down to genes,   [TAG: GENES? TRYING?]
+     2nd half: VO: or how hard you try.
   BODY02_B02_to_B04
-     1st half: vintage scissors cutting a paper strip  → VO: "one cut"
-     2nd half: Mom A waist-up, hand on lower midsection, red sunburst  → VO: "belly first"
+     1st half: VO: It doesn't. It comes down to one cut.   [TAG: ONE CUT]
+     2nd half: VO: And it shows up in your belly first.
   BODY03_B04_to_B06
-     1st half: sink, scissors cutting the pipe  → VO: "kitchen sink pipes"
-     2nd half: sink, puddle, two puzzled B&W people  → VO: "floor always wet"
+     1st half: VO: Cutting through your lower belly to get a baby out is like cutting the pipes under your kitchen sink.   [TAG: THE PIPES]
+     2nd half: VO: Then everyone wonders why the floor is always wet.
   BODY04_B06_to_B08
-     1st half: layered paper abdominal-wall strata  → VO: "skin and muscle"
-     2nd half: cross-section, green lymph tubes highlighted  → VO: "tiny drains, lymph"
+     1st half: VO: Because that cut doesn't just go through skin and muscle.
+     2nd half: VO: It goes straight through the tiny drains that empty your lower belly. Your lymph.   [TAG: LYMPH]
   BODY05_B08_to_B10
-     1st half: needle + thread stitching paper layers  → VO: "stitch skin/muscle"
-     2nd half: cut green tube ends dangling, dripping  → VO: "nobody stitches drains"
+     1st half: VO: They stitch your skin. They stitch your muscle.
+     2nd half: VO: Nobody stitches your drains.   [TAG: DRAINS CUT]
   BODY06_B10_to_B12
-     1st half: paper vessel tubes leaking drops  → VO: "vessels leaking"
-     2nd half: grey cells, crumpled paper, specks floating  → VO: "dead cells/waste"
+     1st half: VO: So every day, the tiny vessels in your belly keep leaking trash into your tissue.
+     2nd half: VO: Dead cells. Old proteins. Waste.   [TAG: TRASH]
   BODY07_B12_to_B14
-     1st half: cross-section, yellow gunk pooling above stitch  → VO: "pools above scar"
-     2nd half: Mom A side profile, pouch over waistband  → VO: "that's the shelf"
+     1st half: VO: And with the drains cut, it has nowhere to go. It pools right above your scar.
+     2nd half: VO: That's the shelf.   [TAG: THE SHELF]
   BODY08_B14_to_B16
-     1st half: glass jar of yellow sludge  → VO: "not fat, gunk"
-     2nd half: green citrus + peel  → VO: "hesperidin citrus"
+     1st half: VO: It's not fat. It's gunk.   [TAG: NOT FAT. GUNK.]
+     2nd half: VO: This is the compound from green citrus peel that's changing that for C-section moms. It's called hesperidin.   [TAG: HESPERIDIN]
   BODY09_B16_to_B18
-     1st half: vessel tube patched with green peel  → VO: "seals vessel walls"
-     2nd half: cross-section, gunk smaller, draining down  → VO: "start clearing"
+     1st half: VO: It seals the leaking vessel walls, so new gunk stops flooding in.   [TAG: SEALED]
+     2nd half: VO: And once the leak is sealed, your body can finally start clearing what's been stuck there
   BODY10_B18_to_B20
-     1st half: mom carrying newborn through front door  → VO: "day you came home"
-     2nd half: blank wall calendar + baby bottle  → VO: "week they send you home"
+     1st half: VO: since the day you came home.
+     2nd half: VO: But here's what surprises most women. It doesn't start years later. It starts the week they send you home.   [TAG: WEEK 1]
   BODY11_B20_to_B22
-     1st half: young woman (25) laughing w/ pizza slice  → VO: "back to 25, pizza"
-     2nd half: young woman stretching by window, flat  → VO: "Saturday flat"
+     1st half: VO: If you're 31 now, think back to 25. Pizza on Friday,
+     2nd half: VO: and Saturday morning your stomach was flat.
   BODY12_B22_to_B24
-     1st half: Mom A at table w/ salad, sad  → VO: "salad all week"
-     2nd half: Mom A on vintage bathroom scale, looking down  → VO: "blamed yourself"
+     1st half: VO: Now it's salad all week, and the shelf is still there.
+     2nd half: VO: Maybe you blamed the baby weight. Maybe you blamed yourself.
   BODY13_B24_to_B26
-     1st half: scissors + cut line, red sunburst  → VO: "it's the cut"
-     2nd half: three blank yellow warning triangles  → VO: "warns you 3 times"
+     1st half: VO: It's not the baby weight. And it's not you. It's the cut.   [TAG: IT'S THE CUT]
+     2nd half: VO: And your body warns you three times.
   BODY14_B26_to_B28
-     1st half: Mom A profile hand on pouch + 1 triangle  → VO: "warning 1 shelf"
-     2nd half: cross-section, dense packed gunk  → VO: "packed in there"
+     1st half: VO: Warning number one is the shelf. That soft pouch hanging right over your scar.   [TAG: WARNING #1]
+     2nd half: VO: Hard to the touch, like something's packed in there. Because something is.
   BODY15_B28_to_B30
-     1st half: framed B&W photo, puffy-faced mom w/ baby  → VO: "warning 2 face"
-     2nd half: jeans sticker + scale needle going down  → VO: "jeans stop at thighs"
+     1st half: VO: Warning number two is the one almost every mom misses. It's your face and your thighs. The puffy face in every photo with your baby.   [TAG: WARNING #2]
+     2nd half: VO: The jeans that stop at your thighs even when the scale goes down.
   BODY16_B30_to_B32
-     1st half: paper body silhouette, yellow blobs face/thighs/belly  → VO: "it spreads"
-     2nd half: grocery aisle, smiling older stranger + Mom A  → VO: "warning 3 grocery"
+     1st half: VO: Same gunk. It doesn't stay at the scar. It spreads.
+     2nd half: VO: And warning number three is the one that hurts. A stranger at the grocery store smiles at your belly and asks, "When are you due?"   [TAG: WARNING #3]
   BODY17_B32_to_B34
-     1st half: Mom A pushing cart w/ baby, embarrassed  → VO: "baby in the cart"
-     2nd half: stack of torn calendar pages + hourglass  → VO: "2, 3, 5 years"
+     1st half: VO: Your baby is in the cart.
+     2nd half: VO: By then, it's been building for two, three, maybe five years.
   BODY18_B34_to_B36
-     1st half: Mom A crunch on mat  → VO: "what do we do, crunches"
-     2nd half: waist trainer, teacup, bread loaf stickers  → VO: "waist trainer/tea/carbs"
+     1st half: VO: So what do most of us do? Crunches.
+     2nd half: VO: A waist trainer. Detox tea. Cutting carbs.   [TAG: CRUNCHES? TEA? CARBS?]
   BODY19_B36_to_B38
-     1st half: cross-section, thick muscle, gunk on top  → VO: "muscle under gunk"
-     2nd half: waist trainer around torso silhouette, gunk inside  → VO: "squeezes outside"
+     1st half: VO: Crunches build muscle under the gunk, and the shelf sits right on top.
+     2nd half: VO: The waist trainer squeezes the outside. The gunk is inside.
   BODY20_B38_to_B40
-     1st half: teacup spilling water, sludge jar untouched  → VO: "detox tea"
-     2nd half: Mom A sitting on bed, gentle  → VO: "you weren't lazy"
+     1st half: VO: Detox tea flushes the water you need and leaves the sludge right where it is.
+     2nd half: VO: You weren't lazy. Nobody told you the one thing that matters:   [TAG: NOT LAZY]
   BODY21_B40_to_B42
-     1st half: patched pipe draining into bucket  → VO: "seal leak, drain trash"
-     2nd half: vintage fridge open with oranges  → VO: "orange in fridge"
+     1st half: VO: seal the leak and drain the trash.   [TAG: SEAL + DRAIN]
+     2nd half: VO: And that's where hesperidin comes back in. Now, this is where most women go wrong. The orange in your fridge won't do it.
   BODY22_B42_to_B44
-     1st half: paper bag overflowing with peels  → VO: "lives in the peel"
-     2nd half: citrus alone + 3 empty torn-paper spots  → VO: "needs partners"
+     1st half: VO: Hesperidin lives in the peel, and you're not eating a bag of orange peels a day.   [TAG: THE PEEL]
+     2nd half: VO: And on its own, it only does half the job. It needs partners.
   BODY23_B44_to_B46
-     1st half: citrus + broom  → VO: "butcher's broom"
-     2nd half: citrus + broom + pine bark  → VO: "pine bark"
+     1st half: VO: Butcher's broom, to pull the trapped sludge back into your lymph.   [TAG: BUTCHER'S BROOM]
+     2nd half: VO: French maritime pine bark, to open up the tiny vessels around your scar.   [TAG: PINE BARK]
   BODY24_B46_to_B48
-     1st half: all four ingredients  → VO: "centella"
-     2nd half: paper-cut kidneys + bathroom door  → VO: "pee it out"
+     1st half: VO: And centella, to rebuild the tissue the gunk stretched out.   [TAG: CENTELLA]
+     2nd half: VO: Then your body flushes it all out. Through your kidneys. You pee it out.   [TAG: PEE IT OUT]
   BODY25_B48_to_B50
-     1st half: ORA pouch + sunburst + 4 ingredients  → VO: "that's Ora"
-     2nd half: one gummy on palm  → VO: "one a day"
+     1st half: VO: That's Ora. Hesperidin, butcher's broom, pine bark and centella in one sugar-free gummy.
+     2nd half: VO: One a day.   [TAG: 1 A DAY]
   BODY26_B50_to_B52
-     1st half: mom bottle-feeding baby, gummy in other hand  → VO: "one hand, feed baby"
-     2nd half: mom relaxing on sofa, mat rolled up  → VO: "no more crunches"
+     1st half: VO: You can take it with one hand while you feed the baby with the other.
+     2nd half: VO: You don't have to do another crunch.
   BODY27_B52_to_B54
-     1st half: bathroom door + toilet paper roll  → VO: "bathroom trips"
-     2nd half: Mom A (flat now) buttoning jeans, smiling  → VO: "jeans close"
+     1st half: VO: First, it's the bathroom. More trips, as the gunk starts leaving.
+     2nd half: VO: Then the shelf. Your jeans close without the lying-on-the-bed trick.
   BODY28_B54_to_B56
-     1st half: framed photo, slim-faced happy mom w/ baby  → VO: "lighter in photos"
-     2nd half: Mom A (flat) pushing cart w/ baby, happy  → VO: "nobody asks"
+     1st half: VO: Then your face and your thighs. Lighter in photos, looser in denim.
+     2nd half: VO: And then one day, at the grocery store, nobody asks you anything.
   BODY29_B56_to_B58
-     1st half: two ORA pouches + sunburst  → VO: "buy one get one"
-     2nd half: pouch + gold badge  → VO: "60-day guarantee"
+     1st half: VO: Right now, it's buy one, get one free,   [TAG: BUY 1 GET 1 FREE]
+     2nd half: VO: with a 60-day money-back guarantee.   [TAG: 60-DAY MONEY BACK]
   BODY30_B58_to_B60
-     1st half: Mom A sad pouch photo, faded paper  → VO: "keep calling it baby wt"
-     2nd half: two lit triangles, third grey  → VO: "two warnings"
-  BODY30 ends on: pouch + gummy + badge hero, sunburst → VO: "tap below" — freeze last frame for the CTA.
-
-Full VO script: VO_SCRIPT.txt
-
-HOOK TEXT (see TEXT_mockups.jpg top row for exact size/placement + inspo_ss/inspo_hooktext_ref.png)
-  Style: black Inter ExtraBold ~58px on white highlight box per line, keyword in RED, centered.
-  Placement: TOP of frame, starting ~9.5% from top (y≈180px on 1080x1920), 2 lines max.
-  NEVER cover faces or tummies/midsections — keep text above the heads.
-  Duration: only while the hook visual is on screen (first clip of the hook, ~0–3s), then remove. Different per hook.
-  HOOK1: Both 31. Both had a [C-section.]  /  Only one got her flat stomach back
-  HOOK2: What a [C-section] does  /  to your body
-  HOOK3: Two new moms.  /  Only one lost the [belly fat.]
-  ([ ] = red word)
-  Regular captions: medium 56–64px, lower third, also never over faces/tummies.
-
-ONE-WORD STICKER TAGS (like inspo "AGE? DRINKING?") — ready-made in LABELS_png.zip (27 transparent PNGs)
-  NOT in the frames — drop them on top in edit. Font = Bowlby One SC on torn-paper tag (matches inspo).
-  Size: ~45–55% of frame width (480–600px on 1080 wide). Pop in with a quick scale bounce + paper SFX on the keyword.
-  Placement: in the EMPTY paper area beside/under the sticker. NEVER over faces or tummies/midsections.
-  See TEXT_mockups.jpg bottom row for examples.
-  Which tag on which file (B-number = frame in the file name):
-    BODY01 B00 GENES? TRYING?      BODY02 B02 ONE CUT           BODY03 B04 THE PIPES
-    BODY04 B07 LYMPH               BODY05 B09 DRAINS CUT        BODY06 B11 TRASH
-    BODY07 B13 THE SHELF           BODY08 B14 NOT FAT. GUNK.    BODY08 B15 HESPERIDIN
-    BODY09 B16 SEALED              BODY10 B19 WEEK 1            BODY13 B24 IT'S THE CUT
-    BODY14 B26 WARNING #1          BODY15 B28 WARNING #2        BODY16 B31 WARNING #3
-    BODY18 B35 CRUNCHES? TEA? CARBS?   BODY20 B39 NOT LAZY      BODY21 B40 SEAL + DRAIN
-    BODY22 B42 THE PEEL            BODY23 B44 BUTCHER'S BROOM   BODY23 B45 PINE BARK
-    BODY24 B46 CENTELLA            BODY24 B47 PEE IT OUT        BODY25 B49 1 A DAY
-    BODY29 B56 BUY 1 GET 1 FREE    BODY29 B57 60-DAY MONEY BACK BODY30 B60 TAP BELOW
+     1st half: VO: And if you'd rather keep calling it baby weight, you can.
+     2nd half: VO: But you've already had two warnings. Don't wait for the third.
+  END FRAME B60 (end of BODY30): VO: Tap below.   [TAG: TAP BELOW] — freeze last frame for the CTA / end card.
