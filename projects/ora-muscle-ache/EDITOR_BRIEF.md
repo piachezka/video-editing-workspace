@@ -51,7 +51,7 @@ END: hard cut on "Click below." No fade.
 
 Voice: warm, confident, mature American English female narrator (late 30s/40s), calm authoritative educational tone. Same voice for the whole ad. No long pauses.
 
-Pronunciation: Maritime pine bark = "mary-time pine bark", Hesperidin = "hes-PEER-i-din", Centella = "sen-TELL-a".
+Pronunciation: Pine bark = "mary-time pine bark", Hesperidin = "hes-PEER-i-din", Centella = "sen-TELL-a".
 
 ```
 There's a specific kind of muscle ache that causes ninety seven percent of leg pain in women over fifty, and almost nobody ever explains it to them.
@@ -69,7 +69,7 @@ Magnesium feeds the muscle, but it can't move the sludge around it.
 A massage pushes it out for an afternoon, and by Thursday it's back.
 So to actually get rid of it, you have to hit it from two directions at once. Drain the sludge out, and seal the leaks that keep refilling it.
 That's exactly what Ora does.
-Butcher's broom gets your vessels squeezing the sludge out. Mary-time pine bark opens the tiniest ones. Sen-tella tightens the tissue it stretched. And hes-peer-i-din seals the leaks, so it doesn't come back.
+Butcher's broom gets your vessels squeezing the sludge out. Pine bark opens the tiniest ones. Sen-tella tightens the tissue it stretched. And hes-peer-i-din seals the leaks, so it doesn't come back.
 The first three take the trash out. The fourth one keeps it out.
 Most drainage products only do the first half. Teas, water pills, massages. That's why they wear off.
 Ora, from a small company called Feelora, is the only gummy that does both.
