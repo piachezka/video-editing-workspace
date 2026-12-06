@@ -1,0 +1,125 @@
+ORA "GRANDMA'S BELLY" — KID NARRATOR — EDIT INSTRUCTIONS
+
+FILES (40): 38 clips (01–38), 1 VO audio (ElevenLabs, little girl voice), 1 inspo screenshot (inspo_style_ref.jpg).
+FORMAT: 9:16, 1080x1920 (scale the 1080x1912 clips to fill), 30fps. Use the clips in number order.
+ONE VIDEO: HOOK 1 → HOOK 2 → HOOK 3 → BODY, back to back with hard cuts. I will cut the hook versions myself.
+INSPO: copy the inspo screenshot for STYLE only (red hook caption box, white captions, notebook look). Do not copy its people or text.
+
+HOW THE CLIPS ARE BUILT
+- Most files have 2–3 clips joined. The time ranges are in the map below. Each clip is a new shot, so cut on those points as needed.
+- 11 clips are "talking heads": the little girl talks to the camera and has her OWN VOICE in the clip (sound on). They are marked [TALK] in the map. All other clips are silent.
+
+AUDIO
+1. Put the VO on the timeline. It is ONE file with the whole script (hook 1, hook 2, hook 3, body). Cut it per line and sync it to each clip.
+2. [TALK] clips: use the clip's own audio so her lips match. Mute the VO on those lines. If her clip voice sounds different from the VO, use the VO line instead and keep the lip sync as close as you can.
+3. Trim these talking heads:
+   - 04 (H1-9 part, 5–10s): she says "Oh, here's how." Cut the "Oh," and start on "here's how."
+   - 28 (B34): she says "Aww c'mon! Yuck!" Start at about 2.0s so only "Yuck!" is used.
+   - 38 (B44): she says "Now, link below." Cut the "Now," and start on "link below."
+4. HOOK 2 and HOOK 3 end with the same 3 lines as Hook 1 ("Am I next?" / "Not if you listen, Mommy." / "Here's how."). Reuse the H1-7, H1-8, H1-9 parts from files 03 and 04 at the end of Hook 2 and again at the end of Hook 3.
+5. BACKGROUND MUSIC: soft, playful storybook music (light piano or pizzicato) under the whole ad at about -22 dB, ducked under the voice.
+6. Light SFX (optional, low): pencil/marker scribble on the notebook clips, a soft "pop" when bandages seal holes (B25, B27, B30), a "boing" on the sit-up flops, confetti pop on B41, a soft chime on B42.
+
+CLIPS
+- Trim heads and tails so each clip fits its line. Cut at the end of each phrase. No black frames.
+- If a line runs longer than its clip, slow the clip to 0.8x. Do not freeze frames.
+- If a line is much shorter than its clip, use the best part of the clip.
+
+CAPTIONS (inspo style)
+- HOOK lines (all 3 hooks): white bold sans-serif text inside a RED rounded box, like panel 1 of the inspo, centered at about 65–70% of the height.
+- BODY lines: white sans-serif captions with a soft dark shadow, centered at about 70–75% of the height, 1–2 lines, synced to the voice.
+- MEDIUM size: 56–64 px on 1080x1920. Never the full width (max ~80%).
+
+TEXT OVERLAYS (keep them small, clean, like the inspo)
+- H1-4, H1-5: a red X pulses over grandma's tummy on "Still there."
+- H2-2, H2-4, H2-6, H3-2, H3-4, H3-6: a red X pulses over grandma's tummy on "still there."
+- B11: a small cartoon "50" stamp next to the pipe on "After 50".
+- B15, B16, B17: a big red X on "No." / "Nope."
+- B18: a big red X + a tiny yellow drop icon on "Just pee."
+- B19: a yellow "ALMOST" badge.
+- B24: "1 — Wake up the pipes"
+- B25: "2 — Close the holes"
+- B26: labels "BUTCHER'S BROOM" (next to the green sprig) and "PINE BARK" (next to the bark).
+- B27: label "HESPERIDIN" (next to the orange).
+- B28: label "CENTELLA" (next to the leaves).
+- B33: "100 oranges a day!"
+- B34: a big bold yellow "Yuck!"
+- B35: "100mg hesperidin" small, near the pouch.
+- B36: a red X + "NO HESPERIDIN" label over the small dropper bottle on the right.
+- B41: a big bold red "CRAZY SALE!"
+- B42: "60-DAY MONEY BACK" (next to the gold seal).
+- B44: big bold white "LINK BELOW ↓"
+- END: hard cut on "Link below." No fade.
+
+CLIP → VO LINE MAP
+HOOK 1
+01  0–5s  H1-1: Grandma has a smile on her tummy.
+    5–10s H1-2: That's where the doctor took Mommy out.
+02  0–5s  H1-3: But Grandma's belly sits on top of the smile.
+    5–10s H1-4: Grandma does sit-ups. Still there.
+    10–15s H1-5: Grandma stops eating bread. Still there.
+03  0–5s  H1-6: Mommy has a smile too.
+    5–10s H1-7 [TALK]: Am I next?
+04  0–5s  H1-8 [TALK]: Not if you listen, Mommy.
+    5–10s H1-9 [TALK]: Here's how.
+HOOK 2
+05  0–6s  H2-1: Grandma lies on the bed to button her jeans.
+    6–11s H2-2: Grandma's belly is still there.
+    11–16s H2-3: Grandma buys the bigger jeans.
+06  0–5s  H2-4: Grandma's belly is still there.
+    5–10s H2-5: Grandma wears the stretchy pants every day.
+    10–15s H2-6: Grandma's belly is still there.
+    → then reuse H1-7, H1-8, H1-9 (Am I next? / Not if you listen, Mommy. / Here's how.)
+HOOK 3
+07  0–5s  H3-1: Grandma does sit-ups.
+    5–10s H3-2: Grandma's belly is still there.
+    10–15s H3-3: Grandma stops eating bread.
+08  0–5s  H3-4: Grandma's belly is still there.
+    5–10s H3-5: Grandma takes the skinny shots from the TV.
+    10–15s H3-6: Grandma's belly is still there.
+    → then reuse H1-7, H1-8, H1-9 (Am I next? / Not if you listen, Mommy. / Here's how.)
+BODY
+09  0–5s  B01: It's not Grandma's fault.
+    5–11s B02: Something inside Grandma, and something inside Mommy too.
+10  0–6s  B03: Grandma's body has tiny pipes that take the trash out.
+    6–11s B04: But the pipes have no pump. Nothing pushes them.
+11  0–6s  B05: When Grandma had babies, the babies squished the pipes for nine months.
+    6–12s B06: Then the babies came out, but the pipes never woke up all the way.
+    12–18s B07: So the trash stays. It piles up, and up, right where the babies used to be.
+12  0–5s  B08: Grandma's belly isn't fat.
+    5–10s B09: Grandma's belly is full of trash.
+13  0–5s  B10: And Grandma's pipes have holes too.
+    5–10s B11: After 50, the holes get bigger.
+14  0–5s  B12: More holes, more trash leaks out.
+    5–10s B13: More trash, bigger belly.
+15  B14: And Mommy, your pipes are getting holes too.
+16  0–5s  B15 [TALK]: What about more sit-ups? No.
+    5–10s B16 [TALK]: No more bread? No.
+17  0–5s  B17: The skinny shots from the TV? Nope.
+    5–10s B18: The tea that makes you pee? No. Just pee.
+18  B19: The drops from Amazon? Almost.
+19  0–5s  B20: They push a little trash out.
+    5–10s B21: Holes still there.
+    10–15s B22: Trash comes right back.
+20  B23 [TALK]: Grandma needs to do two things.
+21  0–6s  B24: One, wake up the pipes so the trash goes out.
+    6–12s B25: Two, close the holes so it stops coming back.
+22  B26: Science found the pipe helpers: butcher's broom and pine bark. They wake up the pipes.
+23  B27: And one super strong hole fixer: hesperidin. It comes from oranges. Hesperidin is the boss.
+24  B28: And centella makes Grandma's tummy skin tight again.
+25  0–5s  B29: Altogether, the trash goes out, out, out.
+    5–10s B30: The holes close.
+    10–15s B31: Grandma's belly goes down, down, down.
+26  B32 [TALK]: So can Grandma just eat oranges?
+27  B33: No, oranges only have a tiny bit. Grandma would have to eat a hundred oranges every day.
+28  B34 [TALK]: Yuck!
+29  B35 [TALK]: Ora has all of them in one yummy gummy, full dose on the label, 100 milligrams of hesperidin.
+30  B36: And the drops from Amazon? They don't even have hesperidin.
+31  B37: Wake up the pipes, close the holes.
+32  B38: Now Grandma fits in her old jeans, and she does the twirl.
+33  B39: That I want.
+34  B40: And Mommy, her belly never starts.
+35  B41 [TALK]: Ora is on crazy, crazy sale right now, like super duper crazy.
+36  B42: Grandma's belly doesn't go down? Money back, sixty days.
+37  B43: Mommy forgets to ask? Grandma remembers.
+38  B44 [TALK]: Link below.
