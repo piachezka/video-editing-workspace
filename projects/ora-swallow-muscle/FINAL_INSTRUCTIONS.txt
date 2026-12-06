@@ -1,0 +1,59 @@
+ORA "YOU DIDN'T MEAN TO SWALLOW — MUSCLE (LEGS)" — EDIT INSTRUCTIONS
+
+FILES (21): 19 clips (01–19), 1 VO audio, 1 inspo style screenshot (inspo_style_ref.jpg).
+FORMAT: 9:16, 1080x1920 (upscale the clips), 30fps. Length = the length of the VO (about 3:30). All clips are SOUND OFF. Use them in number order.
+INSPO: copy the inspo screenshot for STYLE only (top text box, captions, labels, badges). Do not copy its product text or people.
+
+AUDIO
+- Use the attached VO as the main audio, from start to end.
+- Dramatic educational background music at about -20 dB, ducked under the VO. Builds up from clip 10 (the 30 gummies) on, warm and uplifting in clips 11–14, confident and urgent in clips 18–19.
+- Light SFX (optional, low): swallow + fizz on 01, splash + fizz on 02, whoosh on 03, drip on 05, sealing click + shimmer on 06, squeeze/pump on 07, opening whoosh on 08, soft chime on 09 and 10, 2 stamp hits + 1 check chime on 15, chime on 16, 3 ingredient chimes + badge stamp on 17, stamp hits on 18, box crinkle + whoosh on 19.
+
+CLIPS
+- Each clip covers its VO line (see the map). Trim heads and tails so each clip fits its line. Cut at the end of each phrase. No black frames.
+- Keep the hard cuts inside clips (most have 2–4 shots).
+- If a line runs longer than its clip, slow the clip to 0.8x. Do not freeze frames.
+- 04: the doctor talks on camera. Place the line "This is the same compound doctors in Europe have been prescribing..." on this clip so it looks like he is saying it.
+
+FIXED TOP TEXT (panel 1 of the inspo screenshot) — on EVERY clip, start to end, same position:
+- "WATCH WHAT THIS PLANT DOES TO YOUR MUSCLES 😳"
+- White rounded box, bold black caps, top center (about 8–12% from the top), 2–3 lines, about 80% of the width at most. The word "PLANT" in bold YELLOW (or yellow highlight).
+
+CAPTIONS (panel 2)
+- Burn in the VO as word-by-word captions: bold condensed white caps with a thin black stroke, 2–4 words at a time, with the key word in YELLOW. Centered at about 70–75% of the height, synced to the voice.
+- MEDIUM size: 56–64 px on 1080x1920. Never the full width.
+
+TEXT OVERLAYS
+- 01–09: optional small time labels top-left under the top text, bold yellow caps: 02 "MINUTE 1", 03 "HOUR 2", 06 "HOUR 12", 07 "HOUR 24", 08 "HOUR 48", 09 "HOUR 72".
+- 06–09: small ingredient tag next to the plant (white pill tag with an arrow): 06 "HESPERIDIN", 07 "BUTCHER'S BROOM", 08 "MARITIME PINE BARK", 09 "CENTELLA ASIATICA".
+- 11: bold yellow caps "DAY 3" top-left under the top text.
+- 12: "DAY 7" (same style).
+- 13: "DAY 14" (same style).
+- 14: "DAY 30" (same style).
+- 15: top panel big red X + "IBUPROFEN", middle panel big red X + "MAGNESIUM", bottom panel big green check mark.
+- 16: on "not citrus bioflavonoids", a small red X + "NOT CITRUS BIOFLAVONOIDS" label at the bottom (like panel 3).
+- 17: label each plant as it is named: "BUTCHER'S BROOM" / "PINE BARK" / "CENTELLA", then a green "SUGAR-FREE" badge bottom-right.
+- 18: like panel 4 — red starburst "BUY 1 GET 1 FREE" top-right, round red "60-DAY MONEY BACK GUARANTEE" seal bottom-left, small "FREE SHIPPING" badge bottom-right. Optional: yellow "1" over the left pouch and "FREE" over the right pouch.
+- 19: "LIMITED BATCH" (white caps, top), "SELLS OUT FAST" (red caps), "⬇ LINK BELOW" (yellow caps, bottom).
+- END: hard cut on "...before this batch is gone." No fade.
+
+CLIP → VO LINE MAP
+01 (12s): You didn't mean to swallow that hesperidin gummy? Too late! Here's what it's doing to the ache in your legs for the next 72 hours.
+02 (10s): In the first minute, the gummy hits your stomach, and the hesperidin starts absorbing into your bloodstream.
+03 (8s): After 2 hours, it reaches the tiny vessels around the muscles in your thighs and calves.
+04 (10s): This is the same compound doctors in Europe have been prescribing with butcher's broom for decades, for leaky vessels.
+05 (14s): And it goes to work on the two things actually making your legs ache. The leaky vessels dumping sludge around your muscles. And the clogged drain that can't flush it out.
+06 (12s): By hour 12, hesperidin starts sealing those leaky vessel walls. And for the first time in years, the sludge stops pouring in around your muscles.
+07 (12s): By hour 24, butcher's broom gets your veins squeezing again. And the trash your muscles have been sitting in for years starts getting pushed out.
+08 (13s): By hour 48, French maritime pine bark blasts open the smallest vessels in your thighs and calves, so your lymphatic system can finally flush that gunk out instead of backing up.
+09 (13s): By hour 72, centella asiatica starts tightening the tissue that sludge has been stretching, and that heavy, dragging feeling in your legs starts to lift.
+10 (8s): And that's from one gummy. Imagine what 30 days of one every day does.
+11 (10s): Day 3, you get out of bed without that stiffness. Not like your legs are two bags of wet sand.
+12 (11s): Day 7, you take the stairs without stopping at the landing. No more gripping the rail with both hands.
+13 (13s): Day 14, no more cramps waking you up at night. You spend the whole day in the garden, and you're not sore for four days after.
+14 (13s): Day 30, your legs feel light, the ache is gone, and you're getting up off the floor with your grandkids like it's nothing.
+15 (15s): Not from ibuprofen that just covers it up for a few hours. Not from magnesium that feeds the muscle but leaves the sludge around it. From the leak actually being sealed, and the sludge actually flushed out.
+16 (13s): One Ora a day, with real citrus hesperidin. Not citrus bioflavonoids, the pinch other brands sprinkle in just to put it on the label.
+17 (10s): Backed by butcher's broom, French maritime pine bark, and centella asiatica. Sugar-free.
+18 (13s): Right now, Feelora is running buy one, get one free, with free shipping and a 60-day money-back guarantee.
+19 (12s): But they only make so many pouches at a time. If the link below still works, grab it before this batch is gone.
