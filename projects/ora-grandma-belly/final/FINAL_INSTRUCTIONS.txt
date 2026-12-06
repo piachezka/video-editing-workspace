@@ -123,3 +123,74 @@ BODY
 36  B42: Grandma's belly doesn't go down? Money back, sixty days.
 37  B43: Mommy forgets to ask? Grandma remembers.
 38  B44 [TALK]: Link below.
+
+VO TIMESTAMP MAP (VO file is 3:33, b-roll lines only)
+Cut the VO at these times. [TALK] = drop that talking-head clip in here, using its own audio.
+HOOK 1
+H1-1  0:00.0–0:02.6   Grandma has a smile on her tummy.
+H1-2  0:02.6–0:05.4   That's where the doctor took Mommy out.
+H1-3  0:05.4–0:09.2   But Grandma's belly sits on top of the smile.
+H1-4  0:09.2–0:13.1   Grandma does sit-ups. Still there.
+H1-5  0:13.1–0:17.5   Grandma stops eating bread. Still there.
+H1-6  0:17.5–0:20.0   Mommy has a smile too.
+      [TALK H1-7 "Am I next?"] [TALK H1-8 "Not if you listen, Mommy."] [TALK H1-9 "Here's how."]
+HOOK 2
+H2-1  0:20.0–0:23.5   Grandma lies on the bed to button her jeans.
+H2-2  0:23.5–0:26.6   Grandma's belly is still there.
+H2-3  0:26.6–0:29.3   Grandma buys the bigger jeans.
+H2-4  0:29.3–0:32.4   Grandma's belly is still there.
+H2-5  0:32.4–0:36.2   Grandma wears the stretchy pants every day.
+H2-6  0:36.2–0:39.3   Grandma's belly is still there.
+      [TALK H1-7] [TALK H1-8] [TALK H1-9]
+HOOK 3
+H3-1  0:39.3–0:41.4   Grandma does sit-ups.
+H3-2  0:41.4–0:44.6   Grandma's belly is still there.
+H3-3  0:44.6–0:47.0   Grandma stops eating bread.
+H3-4  0:47.0–0:50.2   Grandma's belly is still there.
+H3-5  0:50.2–0:53.8   Grandma takes the skinny shots from the TV.
+H3-6  0:53.8–0:56.9   Grandma's belly is still there.
+      [TALK H1-7] [TALK H1-8] [TALK H1-9]
+BODY
+B01   0:56.9–0:58.9   It's not Grandma's fault.
+B02   0:58.9–1:03.4   Something inside Grandma, and something inside Mommy too.
+B03   1:03.4–1:07.6   Grandma's body has tiny pipes that take the trash out.
+B04   1:07.6–1:12.2   But the pipes have no pump. Nothing pushes them.
+B05   1:12.2–1:17.8   When Grandma had babies, the babies squished the pipes for nine months.
+B06   1:17.8–1:23.1   Then the babies came out, but the pipes never woke up all the way.
+B07   1:23.1–1:31.1   So the trash stays. It piles up, and up, right where the babies used to be. (slow clip to 0.8x)
+B08   1:31.1–1:33.4   Grandma's belly isn't fat.
+B09   1:33.4–1:36.6   Grandma's belly is full of trash.
+B10   1:36.6–1:39.8   And Grandma's pipes have holes too.
+B11   1:39.8–1:43.2   After 50, the holes get bigger.
+B12   1:43.2–1:46.8   More holes, more trash leaks out.
+B13   1:46.8–1:49.9   More trash, bigger belly.
+B14   1:49.9–1:53.6   And Mommy, your pipes are getting holes too.
+      [TALK B15 "What about more sit-ups? No."] [TALK B16 "No more bread? No."]
+B17   1:53.6–1:57.4   The skinny shots from the TV? Nope.
+B18   1:57.4–2:02.2   The tea that makes you pee? No. Just pee.
+B19   2:02.2–2:05.6   The drops from Amazon? Almost.
+B20   2:05.6–2:08.4   They push a little trash out.
+B21   2:08.4–2:10.1   Holes still there.
+B22   2:10.1–2:13.0   Trash comes right back.
+      [TALK B23 "Grandma needs to do two things."]
+B24   2:13.0–2:18.2   One, wake up the pipes so the trash goes out.
+B25   2:18.2–2:23.2   Two, close the holes so it stops coming back.
+B26   2:23.2–2:31.0   Science found the pipe helpers: butcher's broom and pine bark. They wake up the pipes.
+B27   2:31.0–2:40.9   And one super strong hole fixer: hesperidin. It comes from oranges. Hesperidin is the boss. (slow clip to 0.8x)
+B28   2:40.9–2:45.2   And centella makes Grandma's tummy skin tight again.
+B29   2:45.2–2:50.0   Altogether, the trash goes out, out, out.
+B30   2:50.0–2:52.1   The holes close.
+B31   2:52.2–2:56.9   Grandma's belly goes down, down, down.
+      [TALK B32 "So can Grandma just eat oranges?"]
+B33   2:56.9–3:04.9   No, oranges only have a tiny bit. Grandma would have to eat a hundred oranges every day.
+      [TALK B34 "Yuck!"] [TALK B35 "Ora has all of them in one yummy gummy..."]
+B36   3:04.9–3:09.9   And the drops from Amazon? They don't even have hesperidin.
+B37   3:09.9–3:13.4   Wake up the pipes, close the holes.
+B38   3:13.4–3:18.3   Now Grandma fits in her old jeans, and she does the twirl.
+B39   3:18.3–3:20.2   That I want.
+B40   3:20.3–3:24.0   And Mommy, her belly never starts.
+      [TALK B41 "Ora is on crazy, crazy sale right now..."]
+B42   3:24.0–3:29.2   Grandma's belly doesn't go down? Money back, sixty days.
+B43   3:29.2–3:32.9   Mommy forgets to ask? Grandma remembers.
+      [TALK B44 "Link below."]  → END, hard cut.
+Final length with the talking heads: about 4:00.
