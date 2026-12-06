@@ -23,6 +23,14 @@ Format: 9:16, 1080x1920 (upscale the clips), 30 fps, about 3:10.
    - Clip 14 → put `vo_14_car_robot` on the 2-bar instrumental after "Connected. Tasha's phone." Duck the song about -6 dB under it. The beat does NOT stop.
    - Clip 49 → put `vo_49_kiki` then `vo_49_renee` on the 4-bar instrumental after "Son. Get out." Duck the song about -6 dB.
 5. Captions: burn in the sung lyrics, inspo style (bold, centered lower-middle, 1–2 lines at a time, synced word groups). No caption on clips 47–48 (instrumental). On 14 and 49, caption the spoken lines.
+   CAPTION SIZE: MEDIUM, NOT BIG (last time they were too big).
+   - On 1080x1920: font size 56–64 px. Text height is about 3% of the frame height.
+   - Max 2 lines and 4–6 words per line. The text block stays within ~80% of the frame width (about 860 px), with at least 110 px of side margin.
+   - Position: centered, baseline at ~68–72% of the frame height (lower-middle). Keep it above the bottom UI zone (bottom 20% / 380 px) and away from faces.
+   - Style: bold white sans-serif, thin black stroke (3–4 px) or soft shadow, no big background box.
+   - Check: a 6-word line should take up about 2/3 of the width, NOT the full width. If one word fills a third of the screen, it is too big.
+   - WEEK 1–4 labels: same size or slightly bigger (64–72 px), top-left inside the safe margin.
+   - Offer text on 53: the biggest text in the ad, but it stays inside the top empty third with margins.
 6. Text overlays:
    - 36 → "WEEK 1"
    - 37 → "WEEK 2"
