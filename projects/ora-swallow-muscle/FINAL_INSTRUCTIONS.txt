@@ -1,12 +1,13 @@
 ORA "YOU DIDN'T MEAN TO SWALLOW — MUSCLE (LEGS)" — EDIT INSTRUCTIONS
 
-FILES (21): 19 clips (01–19), 1 VO audio, 1 inspo style screenshot (inspo_style_ref.jpg).
+FILES (22): 19 clips (01–19), 1 VO audio, 1 background music (flawed - dramanine), 1 inspo style screenshot (inspo_style_ref.jpg).
 FORMAT: 9:16, 1080x1920 (upscale the clips), 30fps. Length = the length of the VO (about 3:30). All clips are SOUND OFF. Use them in number order.
 INSPO: copy the inspo screenshot for STYLE only (top text box, captions, labels, badges). Do not copy its product text or people.
 
 AUDIO
 - Use the attached VO as the main audio, from start to end.
-- Dramatic educational background music at about -20 dB, ducked under the VO. Builds up from clip 10 (the 30 gummies) on, warm and uplifting in clips 11–14, confident and urgent in clips 18–19.
+- BACKGROUND MUSIC: use the attached "flawed - dramanine" track under the whole ad, at about -20 dB, ducked under the VO so every word is clear.
+- The music is 2:52 and the ad is about 3:30. When the music runs out, loop it from a matching beat with a short crossfade (no gap, no hard jump). Fade the music out over the last 1 second at the end.
 - Light SFX (optional, low): swallow + fizz on 01, splash + fizz on 02, whoosh on 03, drip on 05, sealing click + shimmer on 06, squeeze/pump on 07, opening whoosh on 08, soft chime on 09 and 10, 2 stamp hits + 1 check chime on 15, chime on 16, 3 ingredient chimes + badge stamp on 17, stamp hits on 18, box crinkle + whoosh on 19.
 
 CLIPS
