@@ -1,3 +1,5 @@
 frames/
 frames_v1/
 clips/
+*.zip
+deliver/clips/
