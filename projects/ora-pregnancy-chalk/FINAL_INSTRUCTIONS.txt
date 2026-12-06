@@ -1,0 +1,46 @@
+ORA "PREGNANCY BELLY" CHALKBOARD AD — EDIT INSTRUCTIONS (3 HOOK VERSIONS)
+
+FILES (18): 14 clips (H1, H2, H3, 01–11), 3 VO audios (Hook 1 / Hook 2 / Hook 3 versions), 1 inspo style screenshot (inspo_style_ref.jpg).
+MAKE 3 VIDEOS:
+- VERSION 1 = H1 + 01–11 + VO Hook 1
+- VERSION 2 = H2 + 01–11 + VO Hook 2
+- VERSION 3 = H3 + 01–11 + VO Hook 3
+The body (01–11) is the same in all 3. Only the hook clip and the VO change.
+FORMAT: 9:16, 1080x1920 (upscale the clips), 30fps. Length = the length of the VO (about 1:00). All clips are SOUND OFF.
+INSPO: copy the inspo screenshot for STYLE only (chalkboard look and caption style). Do not copy its text or product.
+
+AUDIO
+- Use the attached VO as the main audio, start to end.
+- Background music: soft, light, calm educational track at about -22 dB, ducked under the VO.
+- SFX (low): soft chalk-scratch sound under the drawing in every clip (like a real chalkboard), a light tap on the red dots in 02 and 03, a quick "swipe" on the red X in 07 and 08, a soft chime on 05 and 09.
+
+CLIPS
+- Each clip shows a hand drawing with chalk from an empty or half-drawn board to the finished drawing. Keep the drawing motion; it must look like it is drawn live.
+- Trim heads and tails so each clip fits its line. Cut at the end of each phrase. No black frames.
+- If a line runs longer than its clip, slow the clip to 0.8x. If a line is shorter, speed the drawing up (up to 1.5x) so the drawing still finishes on the line. Do not freeze on an empty board.
+- If the hand covers the drawing at the very end, hold the last 0.3s where the drawing is visible.
+
+CAPTIONS (like the inspo screenshot)
+- Burn in the VO as captions: bold yellow lowercase sans-serif with a thin black outline, 2–4 words at a time, centered at about 78–82% of the height, synced to the voice.
+- MEDIUM size: 56–64 px on 1080x1920. Never the full width.
+- No other top text. The drawing is the visual.
+
+TEXT OVERLAYS
+- None needed. The chalk words are part of the drawing.
+- END: hard cut on "...give your body something to work with." No fade.
+
+CLIP → VO LINE MAP
+H1 (8s): Most women over 50 notice it when their pregnancy belly starts sticking out a little more each year.   [VERSION 1 only]
+H2 (9s): Most women over 50 with a C-section notice it when the belly above the scar starts hanging a little lower each year.   [VERSION 2 only]
+H3 (8s): Most women over 50 notice it when their old pregnancy belly starts coming back a little more each year.   [VERSION 3 only]
+01 (6s): The signs build, your clothes change, and nothing warns you it's staying.
+02 (8s): Here's the part nobody explains: pregnancy doesn't just stretch the belly; it's also what lets waste build up.
+03 (9s): Normal drainage starts slowing, waste starts pooling, the belly pushes out harder, and the buildup stays.
+04 (13s): One formula was made for exactly this: butcher's broom, pine bark, hesperidin and centella, chosen to get the drainage moving again at the source.
+05 (5s): One gummy every day, 100mg citrus hesperidin.
+06 (5s): A full month in the pouch.
+07 (4s): No routine to learn.
+08 (5s): No shelf full of products to keep up with.
+09 (6s): Ora Gummies, backed by a 60-day money back guarantee.
+10 (3s): Tap below.
+11 (6s): Start today and give your body something to work with.
