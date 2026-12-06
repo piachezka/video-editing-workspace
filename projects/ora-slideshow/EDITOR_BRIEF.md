@@ -11,6 +11,9 @@
 4. `SONG_INSTRUCTIONS.md`: lyrics + clip→line map + section times
 5. Inspo video: reference for pacing, caption style and cut rhythm
 6. Real ORA pouch image (optional): for the end card if needed
+7. editor_refs/caption_size_ref.jpg: CORRECT vs TOO BIG caption size
+8. editor_refs/overlay_ref.jpg: WEEK label + offer text placement
+9. clips_review_1-5.jpg: numbered contact sheets of all 54 clips
 
 ## INSTRUCTIONS
 
