@@ -1,0 +1,1388 @@
+[
+{
+"index": 0,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "a9d2305b-b410-468b-ad17-a27357e64650",
+"role": "start_image"
+},
+{
+"value": "71dff9f2-a3e0-4c6b-a4b7-1162968aa235",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 1,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "71dff9f2-a3e0-4c6b-a4b7-1162968aa235",
+"role": "start_image"
+},
+{
+"value": "11c338bc-e54b-44b8-ac85-a596fdb8dfa9",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "3d3d8111-24a7-4bf4-901f-8309a937366a",
+"role": "start_image"
+},
+{
+"value": "3d159910-addf-412c-b3c5-ad5458cb828c",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 3,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "3d159910-addf-412c-b3c5-ad5458cb828c",
+"role": "start_image"
+},
+{
+"value": "11c338bc-e54b-44b8-ac85-a596fdb8dfa9",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "48359076-c866-417d-8947-ad334590ce67",
+"role": "start_image"
+},
+{
+"value": "17d4ec33-1cd6-427b-8414-c074cbb68520",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "17d4ec33-1cd6-427b-8414-c074cbb68520",
+"role": "start_image"
+},
+{
+"value": "11c338bc-e54b-44b8-ac85-a596fdb8dfa9",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "11c338bc-e54b-44b8-ac85-a596fdb8dfa9",
+"role": "start_image"
+},
+{
+"value": "97c4c4e6-9baf-4fb4-8538-2bc793a35ee3",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 7,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "97c4c4e6-9baf-4fb4-8538-2bc793a35ee3",
+"role": "start_image"
+},
+{
+"value": "469889bc-b435-448c-94ef-4d73d4e10572",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 8,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "469889bc-b435-448c-94ef-4d73d4e10572",
+"role": "start_image"
+},
+{
+"value": "ecfc97e6-6970-4067-8462-610163dcea27",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "ecfc97e6-6970-4067-8462-610163dcea27",
+"role": "start_image"
+},
+{
+"value": "4ccb457f-1bd5-47dd-9d89-6af40289eb48",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "4ccb457f-1bd5-47dd-9d89-6af40289eb48",
+"role": "start_image"
+},
+{
+"value": "d0307d3e-d8a8-4bee-ac0a-bf9b22211d46",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 11,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "d0307d3e-d8a8-4bee-ac0a-bf9b22211d46",
+"role": "start_image"
+},
+{
+"value": "d866c15a-a379-4016-880a-cf322d81e55e",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 12,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "d866c15a-a379-4016-880a-cf322d81e55e",
+"role": "start_image"
+},
+{
+"value": "e5c1a993-e1e8-48bb-bce2-a5e350967120",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 13,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "e5c1a993-e1e8-48bb-bce2-a5e350967120",
+"role": "start_image"
+},
+{
+"value": "570ea51d-b7d8-4671-baad-1ab7de792278",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "570ea51d-b7d8-4671-baad-1ab7de792278",
+"role": "start_image"
+},
+{
+"value": "91a9bc89-8719-4ccb-bfd1-efe532a04e1c",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 15,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "91a9bc89-8719-4ccb-bfd1-efe532a04e1c",
+"role": "start_image"
+},
+{
+"value": "067feb62-fe57-40b8-b754-7c920df22ec2",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 16,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "067feb62-fe57-40b8-b754-7c920df22ec2",
+"role": "start_image"
+},
+{
+"value": "0ca755b0-d0d9-42a2-bbc4-0bbedde02247",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 17,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "0ca755b0-d0d9-42a2-bbc4-0bbedde02247",
+"role": "start_image"
+},
+{
+"value": "d34a21eb-3991-439b-8bae-5b0b8fbab5af",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "d34a21eb-3991-439b-8bae-5b0b8fbab5af",
+"role": "start_image"
+},
+{
+"value": "af6b6daf-1236-4240-8bd2-eaac8602df48",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 19,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "af6b6daf-1236-4240-8bd2-eaac8602df48",
+"role": "start_image"
+},
+{
+"value": "536b57d3-dfe3-48d3-b3ca-bc98366d1977",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "536b57d3-dfe3-48d3-b3ca-bc98366d1977",
+"role": "start_image"
+},
+{
+"value": "cd24b568-8114-420b-84b6-ac150260d7d5",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 21,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "cd24b568-8114-420b-84b6-ac150260d7d5",
+"role": "start_image"
+},
+{
+"value": "7dd456cd-4901-41cd-8124-50583bb16b2c",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "7dd456cd-4901-41cd-8124-50583bb16b2c",
+"role": "start_image"
+},
+{
+"value": "99e5cbe2-bd2a-478c-b830-647195c5f270",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "99e5cbe2-bd2a-478c-b830-647195c5f270",
+"role": "start_image"
+},
+{
+"value": "05537a40-8775-4a0a-8869-1e92ae7f589c",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 24,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "05537a40-8775-4a0a-8869-1e92ae7f589c",
+"role": "start_image"
+},
+{
+"value": "5dc5f1bf-0d86-4833-b230-d4299e5ce04f",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 25,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "5dc5f1bf-0d86-4833-b230-d4299e5ce04f",
+"role": "start_image"
+},
+{
+"value": "edeb34a4-2f54-442f-aa87-39b183225051",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "edeb34a4-2f54-442f-aa87-39b183225051",
+"role": "start_image"
+},
+{
+"value": "402d356a-2c0f-4c7c-a703-d8bc94e2166f",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 27,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "402d356a-2c0f-4c7c-a703-d8bc94e2166f",
+"role": "start_image"
+},
+{
+"value": "c5f8b93b-7836-4b89-85b2-ff3573cad53e",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 28,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "c5f8b93b-7836-4b89-85b2-ff3573cad53e",
+"role": "start_image"
+},
+{
+"value": "06d2725e-2442-48e9-9eae-4b3c69db45bd",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 29,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "06d2725e-2442-48e9-9eae-4b3c69db45bd",
+"role": "start_image"
+},
+{
+"value": "974e48d5-6824-4b68-9d43-ebd70f3464bd",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 30,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "974e48d5-6824-4b68-9d43-ebd70f3464bd",
+"role": "start_image"
+},
+{
+"value": "f0f1fac9-4f68-40e5-9a70-f3e6821b667e",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "f0f1fac9-4f68-40e5-9a70-f3e6821b667e",
+"role": "start_image"
+},
+{
+"value": "b812e22a-fa86-44da-82c3-d9dbc50f5cdd",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "b812e22a-fa86-44da-82c3-d9dbc50f5cdd",
+"role": "start_image"
+},
+{
+"value": "045dc8d4-970c-46c9-a50e-352ea58ab5a6",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 33,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "045dc8d4-970c-46c9-a50e-352ea58ab5a6",
+"role": "start_image"
+},
+{
+"value": "c587b160-ac40-41af-8ebe-646aa45a92a4",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 34,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "c587b160-ac40-41af-8ebe-646aa45a92a4",
+"role": "start_image"
+},
+{
+"value": "516c553d-08b0-4333-88e2-7b912de8a47e",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 35,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "516c553d-08b0-4333-88e2-7b912de8a47e",
+"role": "start_image"
+},
+{
+"value": "49f15ae9-ff6a-4b15-a484-776b6f87a581",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 36,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "49f15ae9-ff6a-4b15-a484-776b6f87a581",
+"role": "start_image"
+},
+{
+"value": "70272332-bff7-4889-a11b-37d31a789862",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 37,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "70272332-bff7-4889-a11b-37d31a789862",
+"role": "start_image"
+},
+{
+"value": "4bb2e9fa-cd0b-4641-bccf-edd8aebd7a7e",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 38,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "4bb2e9fa-cd0b-4641-bccf-edd8aebd7a7e",
+"role": "start_image"
+},
+{
+"value": "df050e9b-1c39-4836-a2ff-f82d576a667f",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 39,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "df050e9b-1c39-4836-a2ff-f82d576a667f",
+"role": "start_image"
+},
+{
+"value": "d2ea025a-38d3-425c-a620-0c71311eccdb",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "d2ea025a-38d3-425c-a620-0c71311eccdb",
+"role": "start_image"
+},
+{
+"value": "3b8922c8-ea0f-42eb-82ea-70926f8737b7",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 41,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "3b8922c8-ea0f-42eb-82ea-70926f8737b7",
+"role": "start_image"
+},
+{
+"value": "98669886-2811-486f-81ae-3a04e64721ac",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 42,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "98669886-2811-486f-81ae-3a04e64721ac",
+"role": "start_image"
+},
+{
+"value": "ca9ef324-a0d6-46be-9895-d9507e119652",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 43,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "ca9ef324-a0d6-46be-9895-d9507e119652",
+"role": "start_image"
+},
+{
+"value": "f7f4c19f-f71f-43ca-90f4-2c261de7b808",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 44,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "f7f4c19f-f71f-43ca-90f4-2c261de7b808",
+"role": "start_image"
+},
+{
+"value": "ba447eab-228b-42d6-a219-8dd738c53a66",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 45,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "ba447eab-228b-42d6-a219-8dd738c53a66",
+"role": "start_image"
+},
+{
+"value": "ed39ed1b-1777-40b4-ba8f-9708d517e9e1",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 46,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "ed39ed1b-1777-40b4-ba8f-9708d517e9e1",
+"role": "start_image"
+},
+{
+"value": "cdd59a74-9a16-4c12-9f19-8f99ad6e5aca",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 47,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "cdd59a74-9a16-4c12-9f19-8f99ad6e5aca",
+"role": "start_image"
+},
+{
+"value": "90f8f5b1-dab6-4a3d-bfe9-28d544014b72",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 48,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "90f8f5b1-dab6-4a3d-bfe9-28d544014b72",
+"role": "start_image"
+},
+{
+"value": "97cf6b12-2dec-4eaa-a3af-818a1198b9af",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 49,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "97cf6b12-2dec-4eaa-a3af-818a1198b9af",
+"role": "start_image"
+},
+{
+"value": "c44ab393-ec48-4fc5-8767-63300d90d6b6",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 50,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "c44ab393-ec48-4fc5-8767-63300d90d6b6",
+"role": "start_image"
+},
+{
+"value": "b7397fc9-9e75-4b7f-8bf5-6c1c0306f7c1",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 51,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "b7397fc9-9e75-4b7f-8bf5-6c1c0306f7c1",
+"role": "start_image"
+},
+{
+"value": "5241a56e-3711-4c23-90b7-4e4a502d76f1",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 52,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "5241a56e-3711-4c23-90b7-4e4a502d76f1",
+"role": "start_image"
+},
+{
+"value": "9b399277-2739-4f5e-b986-fd2d7770428d",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 53,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "9b399277-2739-4f5e-b986-fd2d7770428d",
+"role": "start_image"
+},
+{
+"value": "adf3ad6b-3a5e-4399-b9f8-3a9139953dc0",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 54,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "adf3ad6b-3a5e-4399-b9f8-3a9139953dc0",
+"role": "start_image"
+},
+{
+"value": "3497f467-e055-4fba-95c2-68ab672a1407",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 55,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "3497f467-e055-4fba-95c2-68ab672a1407",
+"role": "start_image"
+},
+{
+"value": "938c1cde-944c-479e-aaf5-f60badc6681c",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 56,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "938c1cde-944c-479e-aaf5-f60badc6681c",
+"role": "start_image"
+},
+{
+"value": "b781dbd0-4004-4a1e-b1ec-0b2c7764d832",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 57,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "b781dbd0-4004-4a1e-b1ec-0b2c7764d832",
+"role": "start_image"
+},
+{
+"value": "9994e23e-81f5-41cb-a33b-578268ad868d",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 58,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "9994e23e-81f5-41cb-a33b-578268ad868d",
+"role": "start_image"
+},
+{
+"value": "cb39d6cc-cdde-490e-9361-04f09d83e683",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 59,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The photo card slides out and the next collage photo card swaps in. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "cb39d6cc-cdde-490e-9361-04f09d83e683",
+"role": "start_image"
+},
+{
+"value": "1abc34c3-67a9-405e-be8e-6fba50ce66c3",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 60,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "1abc34c3-67a9-405e-be8e-6fba50ce66c3",
+"role": "start_image"
+},
+{
+"value": "e4c2a331-64de-44bd-9bab-04243d29ef68",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 61,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "e4c2a331-64de-44bd-9bab-04243d29ef68",
+"role": "start_image"
+},
+{
+"value": "0076fbb9-7775-4876-894e-8d06a177dd14",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 62,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "0076fbb9-7775-4876-894e-8d06a177dd14",
+"role": "start_image"
+},
+{
+"value": "025dbdfd-84b1-402f-be5a-0e0b0844b321",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 63,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The paper rips down the middle like a torn page, revealing the next collage scene underneath. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "025dbdfd-84b1-402f-be5a-0e0b0844b321",
+"role": "start_image"
+},
+{
+"value": "d4ff92e3-db7f-4035-9619-cb728c3f87bc",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 64,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. Elements peel off like stickers and new paper-cut stickers pop in with a playful bounce to form the next scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "d4ff92e3-db7f-4035-9619-cb728c3f87bc",
+"role": "start_image"
+},
+{
+"value": "c397bc9a-7d6c-4bc0-9f63-5ea1db912bde",
+"role": "end_image"
+}
+]
+}
+},
+{
+"index": 65,
+"params": {
+"model": "kling3_0",
+"mode": "pro",
+"sound": "off",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Vintage paper-cut collage stop-motion animation on textured cream paper. Stickers wiggle slightly with handmade stop-motion jitter, subtle paper shadows. The scene flips like a turning book page into the next collage scene. Smooth seamless transition ending exactly on the final frame. No text, no captions, no logos changing. Static camera.",
+"medias": [
+{
+"value": "c397bc9a-7d6c-4bc0-9f63-5ea1db912bde",
+"role": "start_image"
+},
+{
+"value": "41c0d03a-2cff-4145-99b3-c6bf47658c9d",
+"role": "end_image"
+}
+]
+}
+}
+]
