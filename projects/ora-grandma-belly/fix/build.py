@@ -12,15 +12,15 @@ for l in lines:
 for i,l in enumerate(lines):
     nxt=lines[i+1]['start'] if i+1<len(lines) else 1e9
     l['show_end']=min(nxt, l['end']+0.5)
-TITLES=[(0.0,4.73,[[("Why Grandma's ",None),("belly",(224,38,43))],[("won't go away",None)]],0.915),
-        (23.6,28.97,[[("Grandma's ",None),("jeans",(224,38,43))],[("stopped fitting",None)]],0.915),
-        (46.93,51.57,[[("Sit-ups didn't fix",None)],[("Grandma's ",None),("belly",(224,38,43))]],0.075)]
+TITLES=[(0.0,4.73,[[("Why Grandma's ",None),("belly",(224,38,43))],[("won't go away",None)]],0.715),
+        (23.6,28.97,[[("Grandma's ",None),("jeans",(224,38,43))],[("stopped fitting",None)]],0.715),
+        (46.93,51.57,[[("Sit-ups didn't fix",None)],[("Grandma's ",None),("belly",(224,38,43))]],0.715)]
 ovs=[]  # (png, t0, t1)
 n=0
 def add(im,a,b):
     global n; p=f"ov/{n:03d}.png"; im.save(p); ovs.append((p,a,b)); n+=1
 for a,b,parts,y in TITLES: add(title(parts,y),a,b)
-def in_bottom_title(t): return any(a<=t<b and y>0.5 for a,b,_,y in TITLES)
+def in_bottom_title(t): return False
 for l in lines:
     if l['text']=="Link below.": continue
     y=0.785 if in_bottom_title(l['start']) else 0.82

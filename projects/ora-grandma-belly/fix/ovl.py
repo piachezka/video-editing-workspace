@@ -55,7 +55,7 @@ def box_text(lines_parts,f,yc,bg,fg_default,pad=(28,16),radius=24,emoji=None,siz
 def hook_caption(text,yc,size=58):
     f=font(size); lines=wrap(text,f,800)
     return box_text([[(l,None)] for l in lines],f,yc,(224,38,43,255),"white",size=size)
-def title(parts,yc,size=54):
+def title(parts,yc,size=62):
     # parts: list of lines, each list of (text,color)
     return box_text(parts,font(size),yc,(255,255,255,245),(20,20,20),emoji="😩",size=size)
 def label(text,xc,yc,size=52,fg="white",bg=None,stroke=(20,20,20),sw=4):
