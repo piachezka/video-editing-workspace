@@ -2,6 +2,6 @@ TIBET UGC — FRAME USED PER CLIP
 H1 H2 H3 C01 C04 C05 C06 C07 C09 C19 C22 C27 C32 -> H2 frame (job 30eadda9-a378-4c71-a555-ba405d4e4021) — narrator at home telling story
 C30 C31 -> C31 frame (job 2188eee0-97a2-4baf-b4ea-ea81fbe0ac97)
 C33 -> own frame
-C12B -> over-the-shoulder reply to Pema, not selfie (job 37ae0061-a9a0-4bf8-b418-1255a6f14fa8)
+C12B -> v2 APPROVED (job 69ef5829-6c11-43ae-8631-26d723f4de60)
 C17 -> C16 frame (job a6d43766-5bf2-4095-b2e1-cf22a433c64e)
-Pema/B-roll -> own frames. PENDING: Pema option A/B
+Pema/B-roll -> own frames. Pema lip-sync on existing Pema frames (C17 uses C16)
