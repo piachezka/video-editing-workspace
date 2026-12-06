@@ -10,8 +10,8 @@ HOW THE CLIPS ARE BUILT
 - 11 clips are "talking heads": the little girl talks to the camera and has her OWN VOICE in the clip (sound on). They are marked [TALK] in the map. All other clips are silent.
 
 AUDIO
-1. Put the VO on the timeline. It is ONE file with the whole script (hook 1, hook 2, hook 3, body). Cut it per line and sync it to each clip.
-2. [TALK] clips: use the clip's own audio so her lips match. Mute the VO on those lines. If her clip voice sounds different from the VO, use the VO line instead and keep the lip sync as close as you can.
+1. Put the VO on the timeline. It is ONE file with all the B-ROLL lines (hook 1, hook 2, hook 3, body), in order. Cut it per line and sync it to each non-[TALK] clip.
+2. [TALK] clips: the VO does NOT have these lines. Use the clip's own audio (her voice is already in the clip and the lips match). Drop each [TALK] clip in between the VO lines, in map order.
 3. Trim these talking heads:
    - 04 (H1-9 part, 5–10s): she says "Oh, here's how." Cut the "Oh," and start on "here's how."
    - 28 (B34): she says "Aww c'mon! Yuck!" Start at about 2.0s so only "Yuck!" is used.
