@@ -51,7 +51,7 @@ END: hard cut on "Click below." No fade.
 
 Voice: warm, confident, mature American English female narrator (late 30s/40s), calm authoritative educational tone. Same voice for the whole ad. No long pauses.
 
-Pronunciation: Pine bark = "mary-time pine bark", Hesperidin = "hes-PEER-i-din", Centella = "sen-TELL-a".
+Pronunciation: Hesperidin = "hes-PEER-i-din", Centella = "sen-TELL-a".
 
 ```
 There's a specific kind of muscle ache that causes ninety seven percent of leg pain in women over fifty, and almost nobody ever explains it to them.
