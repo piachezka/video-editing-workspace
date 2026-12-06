@@ -1,0 +1,9 @@
+grandma_before	dab2728e-7738-4e64-8baf-864677d6c277
+mommy	5157bbdf-7e7a-4399-bcd3-918891836118
+kid	0aab4bff-a1fe-4dbe-bd7d-726340c81f99
+home_living	6e823107-2a00-4d24-8e49-694253e7eca4
+home_kitchen	e1284a48-a4c2-41a1-86a3-a32cef12b0cf
+notebook	09eb91a7-d7ec-4e6a-bb85-5e85feee557e
+doodle_grandma	4669afae-817c-4fd9-8bb6-9f12003d3402
+ora_pouch	b4b8b201-57bd-43de-8575-9ac0ec327b92
+ora_gummy	02937635-af4f-4bcb-82f6-c0c06d7e0539
