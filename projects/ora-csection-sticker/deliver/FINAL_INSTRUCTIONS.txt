@@ -121,3 +121,14 @@ BODY FILES (visual → VO cue)
   BODY30 ends on: pouch + gummy + badge hero, sunburst → VO: "tap below" — freeze last frame for the CTA.
 
 Full VO script: VO_SCRIPT.txt
+
+HOOK TEXT (see HOOKTEXT_mockups.jpg for exact size/placement + inspo_ss/inspo_hooktext_ref.png)
+  Style: black Inter ExtraBold ~58px on white highlight box per line, keyword in RED, centered.
+  Placement: TOP of frame, starting ~9.5% from top (y≈180px on 1080x1920), 2 lines max.
+  NEVER cover faces or tummies/midsections — keep text above the heads.
+  Duration: only while the hook visual is on screen (first clip of the hook, ~0–3s), then remove. Different per hook.
+  HOOK1: Both 31. Both had a [C-section.]  /  Only one got her flat stomach back
+  HOOK2: What a [C-section] does  /  to your body
+  HOOK3: Two new moms.  /  Only one lost the [belly fat.]
+  ([ ] = red word)
+  Regular captions: medium 56–64px, lower third, also never over faces/tummies.
