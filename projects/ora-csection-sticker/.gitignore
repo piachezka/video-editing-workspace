@@ -7,3 +7,5 @@ final/*.mp4
 *.zip
 frames_old/
 masters_v2/
+hooks_bc/*.mp4
+hooks_bc/*.wav
