@@ -36,19 +36,19 @@ Marcus on the couch, "between jobs" five months.
 I paid the mortgage, his truck, his phone.
 When Tasha's husband left, I gave her my guest room and paid her lawyer.
 Every time I said "I'm tired," he said, "Baby, you're strong.
-(low voice) That's why I married you."
+[low voice] That's why I married you."
 
 [Verse 2: full groove, drums hit hard]
 One Tuesday I drove his car to grab the kids.
 The screen lit up: "Connected. Tasha's phone."
 [Instrumental: 2 bars, beat keeps going]
-(sweet little girl voice) "Aunt Tasha sits in your seat. Daddy said it's our secret."
+[sweet little girl voice] "Aunt Tasha sits in your seat. Daddy said it's our secret."
 I didn't swerve. I didn't cry.
 I turned the radio up and sang with my baby.
 
 [Verse 3: same beat, slightly lighter]
 Sunday dinner, Tasha passed the cornbread:
-(sly voice) "Girl, you look tired."
+[sly voice] "Girl, you look tired."
 Marcus laughed. So did I.
 That night, our anniversary dress stopped at my hips.
 Belly pushing the seams, face puffed every morning.
@@ -58,10 +58,10 @@ Diets. Fasting. Internet gummies. Nothing moved.
 
 [Pre-Chorus: energy building back up]
 Saturday, crying in the garage, his mama got in my car.
-Gloria. Sixty-six, waist like forty. (warm older voice) "Tell me."
+Gloria. Sixty-six, waist like forty. [warm older voice] "Tell me."
 
 [Chorus: energy building, fuller]
-(warm older voice) "His daddy did the same to me in ninety-six.
+[warm older voice] "His daddy did the same to me in ninety-six.
 And baby, that's not fat. It's gunk.
 After forty, your tiny vessels leak trash into your tissue,
 and your lymph can't keep up.
@@ -69,23 +69,23 @@ You can't sweat it out. You seal it and you drain it.
 Hes-peer-i-din seals the walls.
 Your lymph drains the sludge. You pee it out.
 One a day. When's the anniversary?"
-Four weeks. (warm older voice) "Good. We've got work to do."
+Four weeks. [warm older voice] "Good. We've got work to do."
 
 [Verse 4: high energy, add a layer each week]
 Week one, bathroom every hour. The house? My name only.
 Week two, face down, jawline back. Moved my paycheck, left him forty dollars.
 Week three, belly going flat. Pulled the dashcam card from his car.
-(low voice) "Babe, send me our best pictures for the slideshow."
+[low voice] "Babe, send me our best pictures for the slideshow."
 Of course.
 Week four, the dress zipped. I wore gold anyway.
 
 [Bridge: peak energy, everything in]
-(low proud voice) "Fifteen years. To my rock."
+[low proud voice] "Fifteen years. To my rock."
 Slide forty. Silence. Then the whole room screamed.
 You asked for our best pictures. I sent them.
 Rocks don't move. I just did. Your bags are on the porch.
 Tasha, keep the car. You already know the seat.
-(fierce older voice) "Son. Get out."
+[fierce older voice] "Son. Get out."
 
 [Instrumental: 4 bars, high energy, beat keeps going]
 
@@ -105,7 +105,7 @@ Lyric changes vs the table (on purpose):
 - The `[Instrumental - 2 bars]` after clip 13 leaves room for the car robot line (clip 14)
 - The `[Instrumental - 4 bars]` covers clips 47–49 (Marcus on the porch, "No device connected", Kiki + Renee spoken lines)
 
-If Suno sings the bracket cues out loud, delete the `(voice)` notes and generate again.
+Voice cues use [ ] (not parentheses) so Suno reads them as directions, not lyrics.
 
 ---
 
