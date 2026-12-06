@@ -7,6 +7,6 @@ M6_xray_torso f6c08b06-3f6d-4829-9f6d-4f06729c3292
 M7_4layer_block 837d1a2b-5c1a-470f-9ac1-fb10d2865be3
 M8_xray_jeans ea6546cc-9b4d-41a3-b9e7-f35f7b5fcc00
 M9_pouch_hero e6291bdd-83c0-4021-a9b1-4cc6b394115f
-M10_gummy_hero dba1a803-0735-42f1-b6dd-29833d4a2dea
+M10_gummy_hero d678011b-6ece-4fe5-8420-361b44ee746d  (user fix, ref b76ec297-7f2c-424d-9419-10c0a32cf518)
 M11_ingredients fb7ac8e8-b1cd-41bb-8758-feb1f5435158
 M12_dial 72cf1edd-37fa-4c3c-be37-5ae84fbca603
