@@ -1,0 +1,85 @@
+ORA — BABY BELLY (AI B-ROLLS) — EDITOR INSTRUCTIONS
+
+ZIP CONTENTS
+  clips/            3 hooks + 10 body files, 9:16, NO SOUND
+  TEXT_mockups.jpg  hook text / layer tag / ingredient tag / caption / CTA size + placement
+  inspo_ss/         inspo reference (style, pacing, text style)
+  VO_SCRIPT.txt     full VO script
+
+BUILD (3 variations)
+  Variation 1 = HOOK1 + BODY01 → BODY10
+  Variation 2 = HOOK2 + BODY01 → BODY10
+  Variation 3 = HOOK3 + BODY01 → BODY10
+  Clips are chained (last frame of a file = first frame of the next), so cuts are seamless.
+  All 3 hooks end on the same side-profile frame where BODY01 starts.
+
+PACING
+  - Each file is 10s (2 clips x 5s). Trim / speed-ramp so each move lands on its VO line.
+  - Add whoosh SFX on camera dives/zooms + light tension music bed, product reveal hit at BODY07.
+
+HOOK TEXT (like inspo "83 vs 43 year old brain")
+  Line 1: black Inter ExtraBold ~58px on white rounded box
+  Line 2: white Inter ExtraBold ~44px on red rounded pill
+  Placement: TOP, ~5–11% from top (y≈100–230px), ABOVE heads/bodies. Never over faces or tummies.
+  Show only while the hook comparison is on screen (~0–4s).
+  HOOK1: Mom at 70 vs daughter at 45  /  [Watch this before it's you]
+  HOOK2: Before C-section vs 20 years after  /  [Please watch this]
+  HOOK3: 25 vs 50 year old belly  /  [Please listen to this]
+
+LAYER / INGREDIENT TAGS (like inspo "Layer 1 of 4", "Black pepper extract")
+  Dark translucent pill, white Inter ExtraBold ~44–48px.
+  Layer tags: TOP-center above the tissue block. Ingredient tags: lower area, above captions.
+  Never over the belly / problem area.
+
+CAPTIONS
+  White Inter ExtraBold 56–64px, black outline, ~85% from top (y≈1640px), below the belly. Never over faces or tummies.
+
+END CARD
+  Freeze last frame of BODY10. "Tap the link below" red pill + "60-day money back" white pill at y≈1450–1600px (empty space under pouch).
+
+HOOK FILES (visual → VO)
+  HOOK1_H1-0_to_B00
+     1st half: photoreal flat vs saggy belly → x-ray reveal
+        VO: If your mom kept her baby belly her whole life, you've probably wondered if you're next. Here's a mother's belly at 70, and her daughter's at 45.
+     2nd half: orbit to side profile
+        VO: What four ingredients drain the buildup behind a belly that never went back after pregnancy?
+  HOOK2_H2-0_to_B00
+     1st half: flat vs C-section belly → x-ray, scar + buildup above it
+        VO: If you had a C-section and your belly still hangs over the scar, you've probably wondered if it will ever go back. Here's a belly before a C-section, and the same belly 20 years after.
+     2nd half: VO: What four ingredients drain the buildup that settles right above the scar?
+  HOOK3_H3-0_to_B00
+     1st half: 25yo vs 50yo → x-ray scan
+        VO: If every baby left you with a bigger belly than the last, you've probably wondered why it never goes back. Here's a belly after one baby, after two, and after three.
+     2nd half: VO: What four ingredients drain the buildup each pregnancy leaves behind?
+
+BODY FILES (1st half / 2nd half → VO → TAG)
+  BODY01_B00_to_B02
+     1st: dive into belly → macro yellow     VO: Here they are, side by side. / See the yellow?
+     2nd: pull out to tissue block           VO: That's trapped waste. Layer one, the skin: stretched thin and loose, where it used to be tight.   [TAG: Layer 1 of 4]
+  BODY02_B02_to_B04
+     1st: green vessel layer lights up       VO: Layer two, the drain: the tiny lymph vessels under it, squeezed for nine months, barely moving.   [TAG: Layer 2 of 4]
+     2nd: yellow layer lights up             VO: Layer three: waste with nowhere to go, pooled and hardened right where the baby used to be.   [TAG: Layer 3 of 4]
+  BODY03_B04_to_B06
+     1st: red leaky layer + dial maxed       VO: Layer four: leaky vessel walls, letting more seep in every single day.   [TAG: Layer 4 of 4]
+     2nd: buildup spreads to hips/thighs     VO: For many women, it doesn't start with the belly.
+  BODY04_B06_to_B08
+     1st: jeans + red waistband band         VO: Jeans that only button lying down, a waistband mark every night. Same buildup.
+     2nd: slim young hologram, faint haze    VO: And right after the first baby, the same yellow is already there, just fainter.
+  BODY05_B08_to_B10
+     1st: close-up + dial mid                VO: Worth noticing early.
+     2nd: green stream wraps vessel          VO: Four ingredients: butcher's broom   [TAG: Butcher's broom]
+  BODY06_B10_to_B12
+     1st: POV inside vessel, flow            VO: and pine bark to get the drain moving,   [TAG: Pine bark]
+     2nd: citrus seals vessel wall           VO: citrus hesperidin to seal the leaky walls,   [TAG: Citrus hesperidin]
+  BODY07_B12_to_B14
+     1st: full body turns calm blue          VO: and centella to tighten the skin.   [TAG: Centella]
+     2nd: particles form the pouch           VO: Ora Gummies.
+  BODY08_B14_to_B16
+     1st: streams flow into pouch            VO: All four ingredients in one gummy.
+     2nd: single gummy floats                VO: 1 gummy a day.   [TAG: 1 a day]
+  BODY09_B16_to_B18
+     1st: gummies land by pouch              VO: They're running their biggest sale of the year right now, and you've got a full 60 days to try it.   [TAG: Biggest sale of the year]
+     2nd: pouch orbit                        VO: If your belly doesn't go down, you get every penny back. No questions asked.   [TAG: 60-day money back]
+  BODY10_B18_to_B20
+     1st: red heavy belly + dial maxed       VO: Don't wait until it gets this bad.
+     2nd: pouch + gummy end shot             VO: Tap the link below.   → END CARD
