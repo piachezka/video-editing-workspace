@@ -1,0 +1,80 @@
+ORA "MUSCLE ACHE" VSL — EDIT INSTRUCTIONS
+
+INSPO (pacing, caption style, overlays): https://one-radar.com/share/ads/1143795988084938?domain=www.hernovabottle.com
+Copy the inspo for STYLE only (captions, title box, red X, labels, CTA, zoom). Do not copy its product, brand name or characters.
+
+FILES (40): 38 clips (01–39; 33 and 34 are joined as "33-34"), 1 VO audio, 1 inspo style screenshot (inspo_style_ref.jpg).
+FORMAT: 9:16, 1080x1920 (upscale the clips), 30fps. Length = the length of the VO (about 3:05). All clips are SOUND OFF. Use them in number order.
+
+AUDIO
+- Use the attached VO as the main audio, from start to end.
+- Soft background music at about -20 dB, ducked under the VO. Darker for clips 1–19, brighter from clip 20 on.
+- Light SFX are optional: whoosh on 06, 4 stamp hits on 08, 3 stamp hits on 28, a soft chime on 22 and 29.
+
+CLIPS
+- Each clip covers its VO line (see the map). Trim heads and tails so each clip fits its line. Cut at the end of each phrase. No black frames.
+- Keep the hard cuts inside clips (many have 2–3 shots).
+- If a line runs longer than its clip, slow the clip to 0.8x. Do not freeze frames.
+- 06: if the 2nd shot looks off, use only the first ~2.5s.
+- 21: cut at ~3.5s, before the gold puddle forms at her feet.
+- 19: trim the 3rd shot short (her outfit changes).
+
+ZOOM EFFECT
+- On "It's not your age. It's not arthritis. It's sludge." (clip 06), add a fast punch-in zoom toward her leg, then cut into the inside-the-muscle shot, like the zoom into the body in the inspo. Make it hit on "sludge."
+
+STYLE — copy the inspo screenshot (inspo_style_ref.jpg)
+- CAPTIONS (panel 1): white text with a soft shadow, 1 short line at a time (4–6 words), centered at ~75% of the height, synced to the voice. MEDIUM size: 56–64 px on 1080x1920. Never the full width.
+- HOOK TITLE (panel 1): from 0:00 to the end of clip 06, a white rounded box near the middle-top with black text: "This is what's causing leg pain in women 😣", with "leg pain" in red.
+- RED X (panel 2): a big red X stamped over the person.
+- LABELS (panel 3): small tags with arrows, and a sign/banner at the bottom.
+- CTA (panel 4): a colorful arrow and a pill-shaped button.
+
+TEXT OVERLAYS
+- 08: a big red X, once on each word: magnesium / stretching / Epsom salt / ibuprofen.
+- 20: small labels "DRAIN" (gold, top) and "SEAL" (cyan, bottom).
+- 23–26: small ingredient tags with arrows, like panel 3: "BUTCHER'S BROOM" / "PINE BARK" / "CENTELLA" / "HESPERIDIN".
+- 27: top. "TAKE IT OUT" (white), then "KEEPS IT OUT" (yellow) on the second sentence.
+- 28: a big red X on each pane: tea / water pills / massage.
+- 38: top. "BUY 1 GET 1 FREE" (big yellow). Bottom: "SELLS OUT FAST" (red). Small badge: "60-DAY GUARANTEE".
+- 39: top. "60-DAY MONEY-BACK GUARANTEE" (white). Bottom: a "ORDER NOW" pill button + arrow, like panel 4.
+- END: hard cut on "Click below." No fade.
+
+CLIP → VO LINE MAP
+01: There's a specific kind of muscle ache that causes ninety seven percent of leg pain in women over fifty,
+02: and almost nobody ever explains it to them.
+03: It's that deep, heavy ache in your thighs and calves when you stand too long,
+04: the stiffness when you get out of bed,
+05: the burn halfway up the stairs.
+06: It's not your age. It's not arthritis. It's sludge. [ZOOM INTO THE LEG]
+07: This is how a woman over fifty can get rid of it in four weeks.
+08: Not magnesium. Not stretching. Not Epsom salt baths. Not ibuprofen.
+09: Every muscle you use dumps its trash into the tissue around it.
+10: Your lymph is supposed to haul it out.
+11: But after fifty, your tiny vessels leak more gunk in than your lymph can carry away.
+12: So your muscles end up sitting in a swamp of their own waste.
+13: That's why the ache gets worse every year.
+14: That's why it spreads from your calves to your thighs.
+15: That's why the stairs feel worse than they did last year.
+16: And everything you've tried only covers it up.
+17: Ibuprofen gives you a few hours, then the ache comes right back.
+18: Magnesium feeds the muscle, but it can't move the sludge around it.
+19: A massage pushes it out for an afternoon, and by Thursday it's back.
+20: So to actually get rid of it, you have to hit it from two directions at once.
+21: Drain the sludge out, and seal the leaks that keep refilling it.
+22: That's exactly what Ora does.
+23: Butcher's broom gets your vessels squeezing the sludge out.
+24: Pine bark opens the tiniest ones.
+25: Centella tightens the tissue it stretched.
+26: And hesperidin seals the leaks, so it doesn't come back.
+27: The first three take the trash out. The fourth one keeps it out.
+28: Most drainage products only do the first half. Teas, water pills, massages. That's why they wear off.
+29: Ora, from a small company called Feelora, is the only gummy that does both.
+30: One strawberry gummy a day.
+31: Women who take it say the heaviness lifts in the first week.
+32: Then the morning stiffness is gone.
+33-34: Then they're taking the stairs without stopping, back in the garden,
+35: back on the floor with their grandkids.
+36: Most feel the difference within the first two weeks.
+37: Every month you wait, more sludge piles up and the tissue stretches further.
+38: Right now it's buy one, get one free, and it won't last. They sell out every time.
+39: And if your legs don't feel lighter, you get sixty days to get every dollar back. Click below.
