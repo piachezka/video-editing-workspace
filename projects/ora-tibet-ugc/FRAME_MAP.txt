@@ -1,6 +1,7 @@
-TIBET UGC — FRAME USED PER CLIP (user rule: one home spot for all narrator talking heads = H2; sachet = C31)
-H1 H2 H3 C01 C04 C05 C06 C07 C22 C27 C32 -> H2 frame (job 30eadda9-a378-4c71-a555-ba405d4e4021)
+TIBET UGC — FRAME USED PER CLIP
+H1 H2 H3 C01 C04 C05 C06 C07 C09 C19 C22 C27 C32 -> H2 frame (job 30eadda9-a378-4c71-a555-ba405d4e4021) — narrator at home telling story
 C30 C31 -> C31 frame (job 2188eee0-97a2-4baf-b4ea-ea81fbe0ac97)
-C33 -> own frame (approved)
-C09 C12B C19 -> own frames (narrator in Tibet home)
-Pema/B-roll -> own frames. Redone: C12A fbee4b72, C16 a6d43766, C28 076fa987, C29 2e974d63
+C33 -> own frame
+C12B -> over-the-shoulder reply to Pema, not selfie (job 37ae0061-a9a0-4bf8-b418-1255a6f14fa8)
+C17 -> C16 frame (job a6d43766-5bf2-4095-b2e1-cf22a433c64e)
+Pema/B-roll -> own frames. PENDING: Pema option A/B
