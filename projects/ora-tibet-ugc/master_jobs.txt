@@ -4,3 +4,5 @@ NARR_C 96781757-da93-46a3-9df7-dbd856eb2e92 https://d8j0ntlcm91z4.cloudfront.net
 PEMA 55182e50-e57b-419d-9f3c-8911b082abef https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_220239_55182e50-e57b-419d-9f3c-8911b082abef.png
 MOM 001ce2fe-4e63-4ac9-bd58-f8257f7e1fcf https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_220241_001ce2fe-4e63-4ac9-bd58-f8257f7e1fcf.png
 SACHET 9001b4d2-6ccf-42c7-b691-11bad5a9672e (reuse; real ref e0fca2be-0594-4f15-b039-72e138e6d019)
+# PICKED: NARR_A (072dda5d)
+# inspo still media ids: t15 de145374 | t60 6232f213 | t75 2a57861c | t105 e1c78e70 | t150 e1722eff | t195 3a0a8e12 | t270 7c7b584c | t330 5e1df3be | t390 d35aa485
