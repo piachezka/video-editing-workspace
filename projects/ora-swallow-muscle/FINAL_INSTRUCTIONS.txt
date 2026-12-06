@@ -13,6 +13,8 @@ CLIPS
 - Each clip covers its VO line (see the map). Trim heads and tails so each clip fits its line. Cut at the end of each phrase. No black frames.
 - Keep the hard cuts inside clips (most have 2–4 shots).
 - If a line runs longer than its clip, slow the clip to 0.8x. Do not freeze frames.
+- 03: the last shot has a dark round "goggles" frame around it. If it looks off, end the clip before it (about 5.5s) and slow the rest to 0.8x.
+- 19: in the last shot the box shows an ORA label. Keep it, or cut it if it looks fake.
 - 04: the doctor talks on camera. Place the line "This is the same compound doctors in Europe have been prescribing..." on this clip so it looks like he is saying it.
 
 FIXED TOP TEXT (panel 1 of the inspo screenshot) — on EVERY clip, start to end, same position:
