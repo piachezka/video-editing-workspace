@@ -7,10 +7,12 @@ All 54 Kling clips are SOUND OFF. Audio = 1 Suno song (whole ad) + 2 separate vo
 ## STEP 1 — SUNO: Style of Music (copy)
 
 ```
-Upbeat pop R&B, 136 BPM, driving punchy drums, strong kick, confident female rap-singing storytelling, warm Southern Black American woman in her 40s, fast rhythmic flow about one word per beat right on the beat, clear diction, catchy hook energy, high energy throughout, no breakdowns, small tone shifts when she voices other characters, short instrumental gaps where marked, ends at its highest energy, no fade out
+Upbeat pop R&B, 136 BPM, 4/4, steady driving beat that never drops out, punchy drums, strong low-end kick, engaging and catchy, confident female rap-singing storytelling, warm Southern Black American woman early 40s, fast rhythmic flow about one word per beat right on the beat, clear diction, she voices other characters with small tone shifts, no slow moments, no breakdowns, energy builds section by section, ends at peak energy with no fade out
 ```
 
-Exclude styles (if available): `slow, ballad, fade out, choir, autotune heavy, male vocal`
+Exclude styles: `slow, ballad, breakdown, fade out, half-time, choir, male vocal`
+
+Energy map (same 136 BPM beat throughout, only intensity changes) is written into the lyric section tags below.
 
 Settings: latest Suno model · Custom mode · Title: `The Slideshow` · Target length ~3:10 (if it ends early, use Extend from the last section).
 
@@ -21,13 +23,13 @@ Generate 4+ takes. Pick the one with the clearest words and steady 136 BPM. Word
 ## STEP 2 — SUNO: Lyrics (copy)
 
 ```
-[Intro]
+[Intro: lighter drums, kick low in the mix, full tempo]
 Fifteen years married. Sixty people. Lights down.
 Slide one, our wedding. Slide two, our babies.
 Slide forty: my best friend, in my car, in my seat, kissing my husband.
 The whole room stopped breathing. I added that one.
 
-[Verse 1]
+[Verse 1: full groove, drums hit hard]
 Let me take you back.
 Doubles at the diner, feet on fire, couldn't feel my back.
 Marcus on the couch, "between jobs" five months.
@@ -36,15 +38,15 @@ When Tasha's husband left, I gave her my guest room and paid her lawyer.
 Every time I said "I'm tired," he said, "Baby, you're strong.
 (low voice) That's why I married you."
 
-[Verse 2]
+[Verse 2: full groove, drums hit hard]
 One Tuesday I drove his car to grab the kids.
 The screen lit up: "Connected. Tasha's phone."
-[Instrumental - 2 bars]
+[Instrumental: 2 bars, beat keeps going]
 (sweet little girl voice) "Aunt Tasha sits in your seat. Daddy said it's our secret."
 I didn't swerve. I didn't cry.
 I turned the radio up and sang with my baby.
 
-[Verse 3]
+[Verse 3: same beat, slightly lighter]
 Sunday dinner, Tasha passed the cornbread:
 (sly voice) "Girl, you look tired."
 Marcus laughed. So did I.
@@ -54,11 +56,11 @@ Tasha's thirty-eight and looks like me before the kids.
 She just never carried anybody.
 Diets. Fasting. Internet gummies. Nothing moved.
 
-[Pre-Chorus]
+[Pre-Chorus: energy building back up]
 Saturday, crying in the garage, his mama got in my car.
 Gloria. Sixty-six, waist like forty. (warm older voice) "Tell me."
 
-[Chorus]
+[Chorus: energy building, fuller]
 (warm older voice) "His daddy did the same to me in ninety-six.
 And baby, that's not fat. It's gunk.
 After forty, your tiny vessels leak trash into your tissue,
@@ -69,7 +71,7 @@ Your lymph drains the sludge. You pee it out.
 One a day. When's the anniversary?"
 Four weeks. (warm older voice) "Good. We've got work to do."
 
-[Verse 4]
+[Verse 4: high energy, add a layer each week]
 Week one, bathroom every hour. The house? My name only.
 Week two, face down, jawline back. Moved my paycheck, left him forty dollars.
 Week three, belly going flat. Pulled the dashcam card from his car.
@@ -77,7 +79,7 @@ Week three, belly going flat. Pulled the dashcam card from his car.
 Of course.
 Week four, the dress zipped. I wore gold anyway.
 
-[Bridge]
+[Bridge: peak energy, everything in]
 (low proud voice) "Fifteen years. To my rock."
 Slide forty. Silence. Then the whole room screamed.
 You asked for our best pictures. I sent them.
@@ -85,15 +87,15 @@ Rocks don't move. I just did. Your bags are on the porch.
 Tasha, keep the car. You already know the seat.
 (fierce older voice) "Son. Get out."
 
-[Instrumental - 4 bars]
+[Instrumental: 4 bars, high energy, beat keeps going]
 
-[Outro]
+[Outro: stays high energy, no fade]
 Maybe you're the strong one too, and your belly won't move.
 It's not you. It's gunk that never drained.
 One sugar-free gummy a day. It's called Ora.
 Buy one, get one free, with a sixty-day money-back guarantee.
 Fifteen years being his rock. Four weeks being mine.
-[End]
+[End: hard stop on the last word]
 ```
 
 Lyric changes vs the table (on purpose):
