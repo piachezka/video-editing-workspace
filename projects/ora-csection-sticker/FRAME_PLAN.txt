@@ -1,0 +1,73 @@
+ORA C-SECTION STICKER AD — CHAINED FRAME PLAN
+Clip N = frame N (start) -> frame N+1 (end). Kling 3.0 pro, 5s, sound off.
+Each hook = 2 clips ending on B00 (shared body start). Body = B00 -> B60 (60 clips).
+Stickers ~40-50% of frame, generous paper margins. No text anywhere.
+
+HOOK 1  (photo cards)      H1-0 Mom A photo card alone, hand on midsection
+                           H1-1 Mom A + Mom B photo cards side by side      -> B00
+HOOK 2  (anatomy/mystery)  H2-0 paper-cut abdominal cross-section w/ incision line
+                           H2-1 two photo cards, midsections covered by torn paper strips -> B00
+HOOK 3  (new moms)         H3-0 vintage pram + baby bottle + tiny baby socks stickers
+                           H3-1 two new moms each holding a swaddled baby   -> B00
+
+B00 genes .................. paper-cut DNA helix + small Mom A card
+B01 how hard you try ....... Mom A doing crunches on mat
+B02 one cut ................ vintage scissors cutting a paper strip
+B03 belly first ............ Mom A waist-up, hand on lower midsection, red sunburst
+B04 kitchen sink pipes ..... sink, scissors cutting the pipe
+B05 floor always wet ....... sink, puddle, two puzzled B&W people
+B06 skin and muscle ........ layered paper abdominal-wall strata
+B07 tiny drains, lymph ..... cross-section, green lymph tubes highlighted
+B08 stitch skin/muscle ..... needle + thread stitching paper layers
+B09 nobody stitches drains . cut green tube ends dangling, dripping
+B10 vessels leaking ........ paper vessel tubes leaking drops
+B11 dead cells/waste ....... grey cells, crumpled paper, specks floating
+B12 pools above scar ....... cross-section, yellow gunk pooling above stitch
+B13 that's the shelf ....... Mom A side profile, pouch over waistband
+B14 not fat, gunk .......... glass jar of yellow sludge
+B15 hesperidin citrus ...... green citrus + peel
+B16 seals vessel walls ..... vessel tube patched with green peel
+B17 start clearing ......... cross-section, gunk smaller, draining down
+B18 day you came home ...... mom carrying newborn through front door
+B19 week they send you home  blank wall calendar + baby bottle
+B20 back to 25, pizza ...... young woman (25) laughing w/ pizza slice
+B21 Saturday flat .......... young woman stretching by window, flat
+B22 salad all week ......... Mom A at table w/ salad, sad
+B23 blamed yourself ........ Mom A on vintage bathroom scale, looking down
+B24 it's the cut ........... scissors + cut line, red sunburst
+B25 warns you 3 times ...... three blank yellow warning triangles
+B26 warning 1 shelf ........ Mom A profile hand on pouch + 1 triangle
+B27 packed in there ........ cross-section, dense packed gunk
+B28 warning 2 face ......... framed B&W photo, puffy-faced mom w/ baby
+B29 jeans stop at thighs ... jeans sticker + scale needle going down
+B30 it spreads ............. paper body silhouette, yellow blobs face/thighs/belly
+B31 warning 3 grocery ...... grocery aisle, smiling older stranger + Mom A
+B32 baby in the cart ....... Mom A pushing cart w/ baby, embarrassed
+B33 2, 3, 5 years .......... stack of torn calendar pages + hourglass
+B34 what do we do, crunches  Mom A crunch on mat
+B35 waist trainer/tea/carbs  waist trainer, teacup, bread loaf stickers
+B36 muscle under gunk ...... cross-section, thick muscle, gunk on top
+B37 squeezes outside ....... waist trainer around torso silhouette, gunk inside
+B38 detox tea .............. teacup spilling water, sludge jar untouched
+B39 you weren't lazy ....... Mom A sitting on bed, gentle
+B40 seal leak, drain trash . patched pipe draining into bucket
+B41 orange in fridge ....... vintage fridge open with oranges
+B42 lives in the peel ...... paper bag overflowing with peels
+B43 needs partners ......... citrus alone + 3 empty torn-paper spots
+B44 butcher's broom ........ citrus + broom
+B45 pine bark .............. citrus + broom + pine bark
+B46 centella ............... all four ingredients
+B47 pee it out ............. paper-cut kidneys + bathroom door
+B48 that's Ora ............. ORA pouch + sunburst + 4 ingredients
+B49 one a day .............. one gummy on palm
+B50 one hand, feed baby .... mom bottle-feeding baby, gummy in other hand
+B51 no more crunches ....... mom relaxing on sofa, mat rolled up
+B52 bathroom trips ......... bathroom door + toilet paper roll
+B53 jeans close ............ Mom A (flat now) buttoning jeans, smiling
+B54 lighter in photos ...... framed photo, slim-faced happy mom w/ baby
+B55 nobody asks ............ Mom A (flat) pushing cart w/ baby, happy
+B56 buy one get one ........ two ORA pouches + sunburst
+B57 60-day guarantee ....... pouch + gold badge
+B58 keep calling it baby wt  Mom A sad pouch photo, faded paper
+B59 two warnings ........... two lit triangles, third grey
+B60 tap below .............. pouch + gummy + badge hero, sunburst
