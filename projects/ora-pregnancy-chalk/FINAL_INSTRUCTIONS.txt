@@ -17,8 +17,11 @@ AUDIO
 CLIPS
 - Each clip shows a hand drawing with chalk from an empty or half-drawn board to the finished drawing. Keep the drawing motion; it must look like it is drawn live.
 - Trim heads and tails so each clip fits its line. Cut at the end of each phrase. No black frames.
-- If a line runs longer than its clip, slow the clip to 0.8x. If a line is shorter, speed the drawing up (up to 1.5x) so the drawing still finishes on the line. Do not freeze on an empty board.
-- If the hand covers the drawing at the very end, hold the last 0.3s where the drawing is visible.
+- Most clips are LONGER than their VO line (so the drawing looks slow and real). SPEED UP the clip (1.2x–2x) so the drawing FINISHES right when the line ends. Do not cut the drawing short. Do not freeze on an empty board.
+- If a line runs longer than its clip, slow the clip to 0.8x.
+- 06: START the clip at about 5.0s (the pouch is already drawn; the calendar and red ticks get drawn live). Skip the first 5s.
+- 08: START the clip at about 3.5s (skip the part where the hand leaves the board). Shelf + bottles + red X are drawn after that.
+- Clips are mixed resolution (720p and 1080p). Upscale all to 1080x1920.
 
 CAPTIONS (like the inspo screenshot)
 - Burn in the VO as captions: bold yellow lowercase sans-serif with a thin black outline, 2–4 words at a time, centered at about 78–82% of the height, synced to the voice.
@@ -30,17 +33,17 @@ TEXT OVERLAYS
 - END: hard cut on "...give your body something to work with." No fade.
 
 CLIP → VO LINE MAP
-H1 (8s): Most women over 50 notice it when their pregnancy belly starts sticking out a little more each year.   [VERSION 1 only]
+H1 (10s): Most women over 50 notice it when their pregnancy belly starts sticking out a little more each year.   [VERSION 1 only]
 H2 (9s): Most women over 50 with a C-section notice it when the belly above the scar starts hanging a little lower each year.   [VERSION 2 only]
 H3 (8s): Most women over 50 notice it when their old pregnancy belly starts coming back a little more each year.   [VERSION 3 only]
 01 (6s): The signs build, your clothes change, and nothing warns you it's staying.
-02 (8s): Here's the part nobody explains: pregnancy doesn't just stretch the belly; it's also what lets waste build up.
-03 (9s): Normal drainage starts slowing, waste starts pooling, the belly pushes out harder, and the buildup stays.
+02 (9s): Here's the part nobody explains: pregnancy doesn't just stretch the belly; it's also what lets waste build up.
+03 (10s): Normal drainage starts slowing, waste starts pooling, the belly pushes out harder, and the buildup stays.
 04 (13s): One formula was made for exactly this: butcher's broom, pine bark, hesperidin and centella, chosen to get the drainage moving again at the source.
 05 (5s): One gummy every day, 100mg citrus hesperidin.
-06 (5s): A full month in the pouch.
-07 (4s): No routine to learn.
-08 (5s): No shelf full of products to keep up with.
-09 (6s): Ora Gummies, backed by a 60-day money back guarantee.
-10 (3s): Tap below.
-11 (6s): Start today and give your body something to work with.
+06 (9s): A full month in the pouch.
+07 (6s): No routine to learn.
+08 (8s): No shelf full of products to keep up with.
+09 (8s): Ora Gummies, backed by a 60-day money back guarantee.
+10 (5s): Tap below.
+11 (8s): Start today and give your body something to work with.

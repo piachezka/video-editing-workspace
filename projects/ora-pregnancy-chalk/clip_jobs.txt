@@ -2,13 +2,13 @@ H1 7b901afd-3d44-441a-a3cf-0d64bcb922d2 (pro v2; v1 708ab73f popped)
 H2 005fd776-1ff5-45b8-9080-cab701433430
 H3 ffdb8188-0fc5-4add-9cda-2bbd4264d75c
 01 ba014a21-c97c-4fbd-a6d2-6f684d292413
-02 4c580bb8-ea74-4d2c-bada-c28a7dd02767 (END 02E_v2 clothed)
-03 519101e6-e167-45b7-8441-1487da938787 (END 03E_v2 clothed)
+02 144d34e6-0ad0-47b0-b1f7-4e05d4997381 (pro, clothed END)
+03 cb2c18ab-6caa-4e29-9faa-94373d02e3e4 (pro, clothed END)
 04 932adb06-c8f2-45ad-8b66-3bedfd1ae830
 05 e803faaf-4c10-475c-adb5-712c78bb0be4
-06 d6d2ff03-33cf-48bd-a956-63548056b63b (pro v2)
+06 212a5523-b2d7-4826-9b36-0428cfb7b6ac (pro v3; start at 5.0s)
 07 0df4dd51-8025-4ff6-8aac-1f6020bf9c54 (pro v2)
-08 12829873-5390-4985-b53b-f0e07edb6ce5 (pro v2)
+08 18800dc3-2052-4812-baa7-debf3c3bd5f9 (pro v3)
 09 e91e8489-3c85-496a-8dae-6f5f470b5e5b (pro v2)
 10 259a5f47-4894-4fe1-a517-5d39e486fa17 (pro v2)
 11 74cc228e-a5df-408a-b9fd-5c7b6ee1dadf (pro v2)

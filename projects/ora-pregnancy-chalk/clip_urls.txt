@@ -19,3 +19,7 @@ H1	https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_2026
 09	https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_182846_e91e8489-3c85-496a-8dae-6f5f470b5e5b.mp4
 10	https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_182955_259a5f47-4894-4fe1-a517-5d39e486fa17.mp4
 11	https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_182935_74cc228e-a5df-408a-b9fd-5c7b6ee1dadf.mp4
+02_pro	https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_183449_144d34e6-0ad0-47b0-b1f7-4e05d4997381.mp4
+03_pro	https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_183450_cb2c18ab-6caa-4e29-9faa-94373d02e3e4.mp4
+08_pro	https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_183449_18800dc3-2052-4812-baa7-debf3c3bd5f9.mp4
+06_pro2	https://d8j0ntlcm91z4.cloudfront.net/user_36QRYf7SF1sWq9WPFwjX5YdoXtA/hf_20261206_183450_212a5523-b2d7-4826-9b36-0428cfb7b6ac.mp4
