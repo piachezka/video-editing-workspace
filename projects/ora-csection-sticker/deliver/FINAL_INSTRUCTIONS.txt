@@ -122,7 +122,7 @@ BODY FILES (visual → VO cue)
 
 Full VO script: VO_SCRIPT.txt
 
-HOOK TEXT (see HOOKTEXT_mockups.jpg for exact size/placement + inspo_ss/inspo_hooktext_ref.png)
+HOOK TEXT (see TEXT_mockups.jpg top row for exact size/placement + inspo_ss/inspo_hooktext_ref.png)
   Style: black Inter ExtraBold ~58px on white highlight box per line, keyword in RED, centered.
   Placement: TOP of frame, starting ~9.5% from top (y≈180px on 1080x1920), 2 lines max.
   NEVER cover faces or tummies/midsections — keep text above the heads.
@@ -132,3 +132,19 @@ HOOK TEXT (see HOOKTEXT_mockups.jpg for exact size/placement + inspo_ss/inspo_ho
   HOOK3: Two new moms.  /  Only one lost the [belly fat.]
   ([ ] = red word)
   Regular captions: medium 56–64px, lower third, also never over faces/tummies.
+
+ONE-WORD STICKER TAGS (like inspo "AGE? DRINKING?") — ready-made in LABELS_png.zip (27 transparent PNGs)
+  NOT in the frames — drop them on top in edit. Font = Bowlby One SC on torn-paper tag (matches inspo).
+  Size: ~45–55% of frame width (480–600px on 1080 wide). Pop in with a quick scale bounce + paper SFX on the keyword.
+  Placement: in the EMPTY paper area beside/under the sticker. NEVER over faces or tummies/midsections.
+  See TEXT_mockups.jpg bottom row for examples.
+  Which tag on which file (B-number = frame in the file name):
+    BODY01 B00 GENES? TRYING?      BODY02 B02 ONE CUT           BODY03 B04 THE PIPES
+    BODY04 B07 LYMPH               BODY05 B09 DRAINS CUT        BODY06 B11 TRASH
+    BODY07 B13 THE SHELF           BODY08 B14 NOT FAT. GUNK.    BODY08 B15 HESPERIDIN
+    BODY09 B16 SEALED              BODY10 B19 WEEK 1            BODY13 B24 IT'S THE CUT
+    BODY14 B26 WARNING #1          BODY15 B28 WARNING #2        BODY16 B31 WARNING #3
+    BODY18 B35 CRUNCHES? TEA? CARBS?   BODY20 B39 NOT LAZY      BODY21 B40 SEAL + DRAIN
+    BODY22 B42 THE PEEL            BODY23 B44 BUTCHER'S BROOM   BODY23 B45 PINE BARK
+    BODY24 B46 CENTELLA            BODY24 B47 PEE IT OUT        BODY25 B49 1 A DAY
+    BODY29 B56 BUY 1 GET 1 FREE    BODY29 B57 60-DAY MONEY BACK BODY30 B60 TAP BELOW
