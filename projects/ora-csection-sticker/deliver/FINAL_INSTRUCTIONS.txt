@@ -1,0 +1,123 @@
+ORA — HERE'S WHAT A C-SECTION DOES (ANIMATED STICKERS) — EDITOR INSTRUCTIONS
+
+FILES: 33 clips in /clips (3 hook files + 30 body files), 9:16 1080x1912, 24fps, NO SOUND.
+Each file = 2 Kling clips (5s + 5s = 10s). Clips are chained: last frame of a file = first frame of the next file, so they cut together seamlessly.
+Frames have NO text — add all captions, labels, arrows, circles and marker annotations in post (see inspo_ss).
+
+HOW TO BUILD EACH VARIATION
+  Variation 1 = HOOK1 file + BODY01..BODY30
+  Variation 2 = HOOK2 file + BODY01..BODY30
+  Variation 3 = HOOK3 file + BODY01..BODY30
+  (All 3 hooks end on frame B00, which is exactly where BODY01 starts.)
+
+PACING
+  - Each file is 10s but VO lines are shorter: trim/speed-ramp the static holds so each transition lands on the next VO line.
+  - Transitions inside the clips: paper tear, page turn, sticker pop-in, photo card swap. Keep them, cut the holds.
+  - Add paper rustle / sticker pop SFX on every transition + light music bed.
+
+TEXT STYLE (like inspo)
+  - Captions: medium (56–64px), bold, lower third. Never cover faces or tummies.
+  - Keyword labels as torn-paper sticker tags + red marker circles/arrows: LYMPH, NOT FAT, IT'S GUNK, HESPERIDIN, WARNING #1/#2/#3, BUY 1 GET 1 FREE, 60-DAY MONEY BACK, TAP BELOW.
+
+HOOK FILES
+  HOOK1_H1-0_to_B00 — single mom photo card → both moms side by side → DNA (body start)
+     VO: Watch what a C-section does to your belly. / Take a look at these women. Both 31...
+  HOOK2_H2-0_to_B00 — paper cross-section with incision → two moms with torn paper over midsection → DNA
+     VO: Watch what happens to your body after a C-section. / Take a look at these women...
+  HOOK3_H3-0_to_B00 — pram, bottle, baby socks → two new moms holding babies → DNA
+     VO: Have you seen what happens to your belly after giving birth? / Take a look at these two new moms...
+
+BODY FILES (visual → VO cue)
+  BODY01_B00_to_B02
+     1st half: paper-cut DNA helix + small Mom A card  → VO: "genes"
+     2nd half: Mom A doing crunches on mat  → VO: "how hard you try"
+  BODY02_B02_to_B04
+     1st half: vintage scissors cutting a paper strip  → VO: "one cut"
+     2nd half: Mom A waist-up, hand on lower midsection, red sunburst  → VO: "belly first"
+  BODY03_B04_to_B06
+     1st half: sink, scissors cutting the pipe  → VO: "kitchen sink pipes"
+     2nd half: sink, puddle, two puzzled B&W people  → VO: "floor always wet"
+  BODY04_B06_to_B08
+     1st half: layered paper abdominal-wall strata  → VO: "skin and muscle"
+     2nd half: cross-section, green lymph tubes highlighted  → VO: "tiny drains, lymph"
+  BODY05_B08_to_B10
+     1st half: needle + thread stitching paper layers  → VO: "stitch skin/muscle"
+     2nd half: cut green tube ends dangling, dripping  → VO: "nobody stitches drains"
+  BODY06_B10_to_B12
+     1st half: paper vessel tubes leaking drops  → VO: "vessels leaking"
+     2nd half: grey cells, crumpled paper, specks floating  → VO: "dead cells/waste"
+  BODY07_B12_to_B14
+     1st half: cross-section, yellow gunk pooling above stitch  → VO: "pools above scar"
+     2nd half: Mom A side profile, pouch over waistband  → VO: "that's the shelf"
+  BODY08_B14_to_B16
+     1st half: glass jar of yellow sludge  → VO: "not fat, gunk"
+     2nd half: green citrus + peel  → VO: "hesperidin citrus"
+  BODY09_B16_to_B18
+     1st half: vessel tube patched with green peel  → VO: "seals vessel walls"
+     2nd half: cross-section, gunk smaller, draining down  → VO: "start clearing"
+  BODY10_B18_to_B20
+     1st half: mom carrying newborn through front door  → VO: "day you came home"
+     2nd half: blank wall calendar + baby bottle  → VO: "week they send you home"
+  BODY11_B20_to_B22
+     1st half: young woman (25) laughing w/ pizza slice  → VO: "back to 25, pizza"
+     2nd half: young woman stretching by window, flat  → VO: "Saturday flat"
+  BODY12_B22_to_B24
+     1st half: Mom A at table w/ salad, sad  → VO: "salad all week"
+     2nd half: Mom A on vintage bathroom scale, looking down  → VO: "blamed yourself"
+  BODY13_B24_to_B26
+     1st half: scissors + cut line, red sunburst  → VO: "it's the cut"
+     2nd half: three blank yellow warning triangles  → VO: "warns you 3 times"
+  BODY14_B26_to_B28
+     1st half: Mom A profile hand on pouch + 1 triangle  → VO: "warning 1 shelf"
+     2nd half: cross-section, dense packed gunk  → VO: "packed in there"
+  BODY15_B28_to_B30
+     1st half: framed B&W photo, puffy-faced mom w/ baby  → VO: "warning 2 face"
+     2nd half: jeans sticker + scale needle going down  → VO: "jeans stop at thighs"
+  BODY16_B30_to_B32
+     1st half: paper body silhouette, yellow blobs face/thighs/belly  → VO: "it spreads"
+     2nd half: grocery aisle, smiling older stranger + Mom A  → VO: "warning 3 grocery"
+  BODY17_B32_to_B34
+     1st half: Mom A pushing cart w/ baby, embarrassed  → VO: "baby in the cart"
+     2nd half: stack of torn calendar pages + hourglass  → VO: "2, 3, 5 years"
+  BODY18_B34_to_B36
+     1st half: Mom A crunch on mat  → VO: "what do we do, crunches"
+     2nd half: waist trainer, teacup, bread loaf stickers  → VO: "waist trainer/tea/carbs"
+  BODY19_B36_to_B38
+     1st half: cross-section, thick muscle, gunk on top  → VO: "muscle under gunk"
+     2nd half: waist trainer around torso silhouette, gunk inside  → VO: "squeezes outside"
+  BODY20_B38_to_B40
+     1st half: teacup spilling water, sludge jar untouched  → VO: "detox tea"
+     2nd half: Mom A sitting on bed, gentle  → VO: "you weren't lazy"
+  BODY21_B40_to_B42
+     1st half: patched pipe draining into bucket  → VO: "seal leak, drain trash"
+     2nd half: vintage fridge open with oranges  → VO: "orange in fridge"
+  BODY22_B42_to_B44
+     1st half: paper bag overflowing with peels  → VO: "lives in the peel"
+     2nd half: citrus alone + 3 empty torn-paper spots  → VO: "needs partners"
+  BODY23_B44_to_B46
+     1st half: citrus + broom  → VO: "butcher's broom"
+     2nd half: citrus + broom + pine bark  → VO: "pine bark"
+  BODY24_B46_to_B48
+     1st half: all four ingredients  → VO: "centella"
+     2nd half: paper-cut kidneys + bathroom door  → VO: "pee it out"
+  BODY25_B48_to_B50
+     1st half: ORA pouch + sunburst + 4 ingredients  → VO: "that's Ora"
+     2nd half: one gummy on palm  → VO: "one a day"
+  BODY26_B50_to_B52
+     1st half: mom bottle-feeding baby, gummy in other hand  → VO: "one hand, feed baby"
+     2nd half: mom relaxing on sofa, mat rolled up  → VO: "no more crunches"
+  BODY27_B52_to_B54
+     1st half: bathroom door + toilet paper roll  → VO: "bathroom trips"
+     2nd half: Mom A (flat now) buttoning jeans, smiling  → VO: "jeans close"
+  BODY28_B54_to_B56
+     1st half: framed photo, slim-faced happy mom w/ baby  → VO: "lighter in photos"
+     2nd half: Mom A (flat) pushing cart w/ baby, happy  → VO: "nobody asks"
+  BODY29_B56_to_B58
+     1st half: two ORA pouches + sunburst  → VO: "buy one get one"
+     2nd half: pouch + gold badge  → VO: "60-day guarantee"
+  BODY30_B58_to_B60
+     1st half: Mom A sad pouch photo, faded paper  → VO: "keep calling it baby wt"
+     2nd half: two lit triangles, third grey  → VO: "two warnings"
+  BODY30 ends on: pouch + gummy + badge hero, sunburst → VO: "tap below" — freeze last frame for the CTA.
+
+Full VO script: VO_SCRIPT.txt
