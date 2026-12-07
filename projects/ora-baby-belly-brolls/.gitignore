@@ -3,3 +3,9 @@ frames_v1/
 clips/
 *.zip
 deliver/clips/
+v2/*.mp4
+v2/*.wav
+v2/*.mp3
+v2/*.npy
+v2/stems/
+v2/*.png
