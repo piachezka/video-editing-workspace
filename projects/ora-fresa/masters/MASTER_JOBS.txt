@@ -8,3 +8,4 @@ GUMMY REF (dome, user-approved): 56aa3f2b-8db1-46ee-9647-9a2f2369f018
 6 FRESA SLIM d78dffb6-b16c-461e-9aaf-d8c47524c5a0
 7 MANSION FOYER ddd858cb-8351-4e69-b9ca-95df4ecf5a33
 REDO v2 (pending review): FRESA belly 3d4ac3f1-100a-43aa-94c5-5751d9685b11 | BROCCOLI full top 09f17b33-eae5-47df-a5b4-7ceb4bb45dba | HESPERIDIN leaf 56fc4897-b4c2-4627-97eb-7885d75c44c9
+REDO v2 sheet built: m1v2 m4v2 m5v2 (REDO_sheet.jpg)
