@@ -1,0 +1,7 @@
+INSPO media: t020 doctor-lab e94b7e9e-f2d2-453c-aaf4-714a8b0ee081 | t074 doctor-desk 3be93668-6b99-496a-b6c5-a6317169e3f5 | t070 lab-tube 318959df-bfbd-48f1-a1ef-01a591172623 | t061 product-counter 96dca3ac-9eb9-48f0-890d-2068ab9e247c | t042 pills-bottle d71dc9a5-c1d4-493d-b8c4-7fc77dcfbf51 | t080 older-couple-home 81418772-76b5-4088-8d59-03ad1dfee4bf
+1 DOCTOR A Ellen e45e0ac0-80c0-41fe-9e69-0218c2e2bb1b
+2 DOCTOR B Margaret 5c6f1bb7-3549-4366-98b3-45cca7e4c87f
+3 DOCTOR C Sheila 7dbfca0a-45ba-41a0-8f8e-f97eac188950
+4 OLDER WOMAN 65 3ac1ef97-47ff-4783-ab03-bb7cf412e051
+5 COMPETITOR DROPS eb33c7a1-45a8-4c7f-bb4e-6a1e1ccffa37
+6 LAB TEST 44a6f330-4ffe-4864-8d9a-26057f587ea1
