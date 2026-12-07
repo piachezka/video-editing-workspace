@@ -1,0 +1,6 @@
+ORA "EASIEST FIX" doctor-authority leaky bladder VSL (Noverly-style fast cut)
+- 6 new masters: DOCTOR A (Ellen) / B (Margaret) / C (Sheila) -> Sylvia picks ONE; OLDER WOMAN 65; COMPETITOR DROPS BOTTLE; LAB TEST SCENE
+- 3 hooks + 19 body = 22 first frames / 22 vids. Doctor clips = lip-sync <=10s; b-roll = ambient, doctor VO overlaid
+- Reuse bladder-VSL masters: SLUDGE WRAP b41dfcbd-a80b-48d6-896b-ab12c76878cc, SEALING cc721bb9-c675-48e8-9669-abcd7cb2cc13, BLOOD d612f1ce-657a-4712-a57a-595945b312cc, HARVEST 4ecc71a7-6c46-4eb3-a723-1a4b6fef8d5f
+- Sachet real ref e0fca2be-0594-4f15-b039-72e138e6d019 on clips 11,12,18,19
+- WAITING: inspo video from Sylvia (easiest_inspo) -> extract doctor talking-head, lab test, product on counter, competitor drops
