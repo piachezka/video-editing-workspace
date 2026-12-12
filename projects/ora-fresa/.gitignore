@@ -1,3 +1,6 @@
 clips/
 FINAL/*.mp4
 *.zip
+frames/**/*.png
+frames/*.png
+masters/*.png
