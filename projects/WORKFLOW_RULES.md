@@ -14,3 +14,4 @@
 - Follow inspo format: if inspo has no talking heads, do VO + b-roll montage.
 - VIDEO MODEL (team rule from Kevin): ORA PRODUCT b-rolls only (pouch/sachet/gummy product shots) use Grok 1.5 Imagine = `grok_video_v15` (start_image, 720p) to save credits. Everything else (lifestyle, 3D anatomy, talking heads, characters) stays on kling3_0 pro.
 - NO music in editor instructions (user adds music + cuts the 3 hooks manually herself). Still put attached VO in instructions.
+- SCRIPT = plain lines only, no labels/headings/cues (no HOOKS/BODY, no H1:, no (sfx)). Hooks still first.
