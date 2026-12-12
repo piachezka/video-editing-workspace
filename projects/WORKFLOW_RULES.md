@@ -8,3 +8,4 @@
 ## Music + VO (Dec 12)
 - User always attaches a song per ad (different song each ad), EXCEPT UGC talking heads (no music).
 - Put attached music + VO into FINAL/AUDIO and reference them by filename in INSTRUCTIONS.
+- Hook variations ALWAYS back-to-back everywhere: one merged hooks vid, hooks first and together in SCRIPT, VO and instructions. User cuts manually.
