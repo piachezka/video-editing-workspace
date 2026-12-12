@@ -19,3 +19,5 @@
 - VO over lip-sync clips: editor must align mouth to VO using clip audio as guide; cover off-sync with b-roll.
 - REUSE relevant clips/frames across ALL ads as much as possible (same lines, same characters, product shots, b-rolls) before generating new.
 - Tier List thighs (#10) = DIFFERENT guy from Tier List belly (#9); can still reuse b-rolls/product shots.
+- FIRE REPLY ORDER: FIRST say if ElevenLabs VO is needed + the exact lines (copyable, plain). Then zip/instructions/script.
+- Talking head + b-rolls: always send a voice sample of the talking head (min 10s, max 10MB) built from their clips.
