@@ -1,5 +1,8 @@
 ORA – "FRESA'S BELLY" ANIMATED DRAMA – EDIT INSTRUCTIONS
 
+OUTPUT
+- ONE video only. Start with ALL 3 hooks back-to-back (H1, then H2, then H3), then the full body 01-16. I will cut the hook versions myself.
+
 FILES
 - 00_HOOKS_H1-H2-H3.mp4 = 3 hooks back-to-back (H1 0-5s, H2 5-10s, H3 10-15s). I cut the hooks myself.
 - 01-16 = body clips in order (file name shows clip number, e.g. 01_1a).
@@ -25,4 +28,4 @@ PACING / OVERLAYS
 - 16_7b: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓".
 
 EXPORT
-- 9:16, 1080x1920, 30fps. 3 versions (H1, H2, H3) + body.
+- 9:16, 1080x1920, 30fps. One video (3 hooks + body). No music (I add it myself).
