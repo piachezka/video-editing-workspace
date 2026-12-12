@@ -1,0 +1,33 @@
+ORA – "PLEASE DON'T TAKE" ANIMATED SKELETON – EDIT INSTRUCTIONS v2
+
+OUTPUT
+- ONE video only. Start with ALL 3 hooks back-to-back (H1, then H2, then H3), then the full body 01-14. I will cut the hook versions myself.
+
+FILES
+- 00_HOOKS_H1-H2-H3.mp4 = 3 hooks back-to-back (H1 0-5s, H2 5-10s, H3 10-20s).
+- 01-14.mp4 = body clips in order.
+- AUDIO/VO_full_script_ElevenLabs.mp3 = the ONLY voice (3 hook lines first, then body).
+- ref_1_caption_style.jpg = caption style reference.
+
+LIP-SYNC (most important)
+- MUTE all clip audio, but use each clip's original audio as a guide track: line up the moment the skeleton starts talking with the start of the same line in the VO.
+- Mouth must move only while the VO is speaking. Trim off any part where the mouth moves with no VO, or the VO plays with a closed mouth.
+- If a clip's line is shorter/longer than the VO line, speed the clip 0.85x-1.2x to match, then trim. No freeze frames.
+- Lip-sync clips: hooks, 01, 02, 04, 07, 08, 09, 10, 12, 13, 14.
+- B-roll clips (no mouth to match): 03, 05, 06, 11. Use these to cover any gap or bad sync.
+- If a talking clip still can't be synced, cut to the closest b-roll for that part instead of showing an off-sync mouth.
+
+CAPTIONS (follow ref_1_caption_style.jpg)
+- White, sentence case, clean bold sans font, thin black outline / soft shadow. No box.
+- 2-5 words per caption, synced word by word to the VO.
+- Position: middle-lower of the frame (about 65-70% down), must be visible in a square crop.
+- Never cover the skeleton's face or the product.
+
+PACING / OVERLAYS
+- Fast cuts, no gaps between clips.
+- Clip 09: keep the 3-pane split as is.
+- Clip 13: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" badge.
+- Clip 14: add "Link Below ↓" on the last frame.
+
+EXPORT
+- 9:16, 1080x1920, 30fps. No music (I add it myself).
