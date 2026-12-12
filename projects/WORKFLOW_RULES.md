@@ -12,7 +12,7 @@
 - Normal b-rolls ALWAYS super realistic, organic iPhone-cam quality ("Real unedited iPhone photo, not a render…").
 - Reuse clips from previous vids when they fit before generating new ones.
 - Follow inspo format: if inspo has no talking heads, do VO + b-roll montage.
-- VIDEO MODEL (team rule from Kevin): ORA PRODUCT b-rolls only (pouch/sachet/gummy product shots) use Grok 1.5 Imagine = `grok_video_v15` (start_image, 720p) to save credits. Everything else (lifestyle, 3D anatomy, talking heads, characters) stays on kling3_0 pro.
+- VIDEO MODEL (team rule from Kevin): ORA PRODUCT b-rolls only (pouch/sachet/gummy product shots) use Grok Imagine Video 1.5 LITE = `grok_video_v15_lite` (start_image, 720p, 9:16; 5cr per 5s vs kling 10cr; full grok_video_v15 is 22.5cr = MORE expensive, do not use). Everything else (lifestyle, 3D anatomy, talking heads, characters) stays on kling3_0 pro.
 - NO music in editor instructions (user adds music + cuts the 3 hooks manually herself). Still put attached VO in instructions.
 - SCRIPT = plain lines only, no labels/headings/cues (no HOOKS/BODY, no H1:, no (sfx)). Hooks still first.
 - Editor OUTPUT = ONE video with all 3 hooks back-to-back at the start, then body. User cuts hook versions.
