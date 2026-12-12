@@ -1,0 +1,27 @@
+ORA – "MAMIE'S CONTEST" ANIMATED DRAMA – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video only. Start with ALL 3 hooks back-to-back (H1, then H2, then H3), then the full body 01-31. I will cut the hook versions myself.
+
+FILES (2 zips)
+- 00_HOOKS_H1-H2-H3.mp4 = 3 hooks back-to-back (H1 0-5s, H2 5-10s, H3 10-20s).
+- 01-31 = body clips in order (file name shows clip number, e.g. 03_03a1).
+- ref_1_caption_style.jpg = caption style reference.
+
+AUDIO
+- KEEP the characters' own voices on all clips (all dialogue is already in the clips). Trim dead air.
+- No-dialogue clips, keep SFX only: 17_15 (Day 1), 18_16 (Day 12), 20_18 (Day 30 gasp), 23_21 (cushion falls), 27_24 (butler bows), 31_27 (ending).
+
+CAPTIONS (follow ref_1_caption_style.jpg)
+- ALL CAPS, white bold font with black outline. No box.
+- 2-3 words per caption. The word being spoken turns YELLOW.
+- Position: center-lower of the frame (about 70-75% down), must be visible in a square crop.
+- Never cover faces, the belly or the prize check.
+
+PACING / OVERLAYS
+- Fast TikTok-drama pacing, no gaps, trim dead air at clip start/end.
+- Day labels at the top: 17_15 "DAY 1", 18_16 "DAY 12", 20_18 "DAY 30".
+- 31_27: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓".
+
+EXPORT
+- 9:16, 1080x1920, 30fps. One video (3 hooks + body). No music (I add it myself).

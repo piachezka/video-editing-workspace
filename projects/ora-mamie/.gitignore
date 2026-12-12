@@ -2,3 +2,10 @@ inspo/*.mp4
 frames/
 masters/*.png
 clips/
+clips/
+FINAL/*.mp4
+*.zip
+inspo/*.mp4
+frames/**/*.png
+frames/*.png
+masters/*.png
