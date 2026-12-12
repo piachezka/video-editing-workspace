@@ -1,0 +1,28 @@
+ORA – "PLEASE DON'T TAKE" ANIMATED SKELETON – EDIT INSTRUCTIONS
+
+FILES
+- 00_HOOKS_H1-H2-H3.mp4 = 3 hooks back-to-back (H1 0-5s, H2 5-10s, H3 10-20s). Cut into 3 separate versions: Hook + body 01-14.
+- 01-14.mp4 = body clips in order.
+- ref_1_caption_style.jpg = caption style reference.
+
+AUDIO
+- Lip-sync clips (hooks, 01, 02, 04, 07, 08, 09, 10, 12, 13, 14): KEEP the skeleton's own voice. Trim dead air/extra sounds.
+- VO clips (03, 05, 06, 11): MUTE clip audio, use the attached ElevenLabs VO (03, 05, 06, 11 lines from SCRIPT.txt).
+- If any skeleton voice sounds noticeably different between clips, flag it to me.
+- Music: use the music I attach. Keep it under the voice (about -20dB), upbeat and playful.
+
+CAPTIONS (follow ref_1_caption_style.jpg)
+- White, sentence case, clean bold sans font, thin black outline / soft shadow. No box.
+- 2-5 words per caption, synced word by word to the voice.
+- Position: middle-lower of the frame (about 65-70% down), must be visible in a square crop.
+- Never cover the skeleton's face or the product.
+- No hook title box. Hook = captions only, same style.
+
+PACING / OVERLAYS
+- Fast cuts, no gaps between clips. Trim each clip to the spoken line.
+- Clip 09: keep the 3-pane split as is.
+- Clip 13: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" badge.
+- Clip 14: add "Link Below ↓" on the last frame.
+
+EXPORT
+- 9:16, 1080x1920, 30fps. 3 versions (H1, H2, H3), each about 75-85s.
