@@ -1,0 +1,77 @@
+ORA "LEAKY BLADDER" ANIMATED VSL — EDIT INSTRUCTIONS
+
+INSPO (pacing, captions, hook title): https://www.vantagehub.ai/brands/ethiopian-black-seed-oil-9e1c2e-2?ad=4ff0
+Copy the inspo for STYLE only. Do not copy its product, brand name or wording.
+
+FILES (32): 00_HOOKS_H1-H2-H3.mp4 (the 3 hooks back to back), clips 01–29, ref_1_hook_title_and_captions.jpg, ref_2_caption_yellow_word.jpg.
+ATTACHED SEPARATELY: the VO audio (ElevenLabs) and the background music.
+FORMAT: 9:16, 1080x1920 (upscale the clips), 30fps. Length = the length of the VO (about 2:50).
+
+HOOKS
+- 00_HOOKS_H1-H2-H3.mp4 = H1 (0–5s), H2 (5–10s), H3 (10–15s). Make 3 versions of the ad: one per hook. Each version = 1 hook + clips 01–29.
+- The VO has the 3 hook lines first, back to back, then the body. Cut the matching hook line for each version.
+
+AUDIO
+- Use the attached VO as the main audio, start to end.
+- Use the attached music under the VO, about -20 dB, ducked under the voice.
+- Mute the clips' own sound.
+
+CLIPS
+- Use them in number order. Each clip covers its VO line (see the map below). Trim heads and tails so each clip fits its line. Cut at the end of each phrase. No black frames, no long pauses.
+- Keep the cuts inside clips (some have 2 shots).
+- 10-second clips (08, 09, 14, 23, 25, 29): use only the part that fits the line.
+- If a line runs longer than its clip, slow the clip to 0.8x. Do not freeze frames.
+- Default = hard cut. No slow transitions.
+
+HOOK TITLE (copy ref_1 exactly)
+- From 0:00 to the end of the hook: a white rounded box near the top, 2 lines, bold rounded font, red text with the key words in yellow, and the 😳 emoji at the end.
+- H1: "What Bitter Orange Peel / Does To A Leaky Bladder 😳"  (yellow: "Leaky Bladder")
+- H2: "What Citrus Hesperidin / Does To A Leaky Bladder 😳"  (yellow: "Leaky Bladder")
+- H3: "How To Stop / A Leaky Bladder 😳"  (yellow: "Leaky Bladder")
+
+CAPTIONS (copy ref_1 and ref_2)
+- ALL CAPS, heavy bold font, white text with a thick black outline, no box.
+- 2–3 words at a time, synced to the voice.
+- The word being spoken turns YELLOW; the other words in the group stay white.
+- Medium size: 56–64 px on 1080x1920. Centered, lower-middle (about 65–70% down).
+- Never cover the woman's face or the bladder/body part. On those clips, move the caption a little lower.
+
+TEXT LABELS (same caption font, white with black outline, top-center)
+- 06: "HOUR 12"   12: "HOUR 24"   13: "HOUR 48"   16: "HOUR 72"
+- 19: "DAY 3"   20: "DAY 7"   21: "DAY 10"   22: "DAY 14"
+- 27: top "BUY 1 GET 1 FREE" (big yellow), small badge "60-DAY MONEY-BACK GUARANTEE".
+- END: hard cut on the last word. No fade.
+
+CLIP → VO LINE MAP
+H1: Watch what bitter orange peel does to a bladder that has been leaking for 20 years.
+H2: This is what citrus hesperidin does to a 65 year old with a leaky bladder.
+H3: Watch how you can stop your leaky bladder from soiling your granny panties.
+01: It starts with one small gummy.
+02: In the first second, you chew it, it tastes like strawberry, and it slides down into your stomach.
+03: Within minutes, the gummy melts away and what's inside is out.
+04: A few hours later, hesperidin, the active compound in that peel, is in your bloodstream.
+05: It goes after the tiniest vessels in your body, the ones most supplements never reach. The tissue around your bladder is packed with them.
+06: By hour 12, it's working its way into that tissue, and it runs into what's been piling up in there for years: sludge, gunk and chronic inflammation, one layer on top of another.
+07: That sludge wraps around your bladder like a heavy wet towel.
+08: The wall gets swollen and stiff, so it can't stretch anymore. It squeezes at the smallest amount, and that's the leak when you laugh, cough or stand up from the couch.
+09: At night it gets worse. The gunk that sank into your ankles all day floods back up when you lie down and gets dumped straight into your bladder.
+10: That's why you're up three times a night.
+11: Hesperidin starts sealing the tiny leaky vessels that keep feeding that sludge.
+12: By hour 24, the inflammation starts to settle, and the sludge goes soft. What's been squeezing your bladder for years starts to let go.
+13: And your body starts treating it like what it is: trash. By hour 48, it's on the move.
+14: Think of a balloon stuffed inside a soaking wet sponge. It can't stretch, so the second you put a little in, it squirts right back out.
+15: Now that sponge is starting to wring out. Your bladder finally gets room to breathe, and the muscle starts to hold again.
+16: By hour 72, the flush is underway. The sludge is starting to drain. The pressure comes off.
+17: That rush to the bathroom starts to fade, and your bladder isn't fighting against a layer that never should have been there.
+18: All of that from just one gummy. Now imagine 21 days of taking one before bed.
+19: Day three, you get up once at night instead of three times.
+20: Day seven, you wake up and the pad is dry.
+21: Day 10, you sneeze in the grocery store and you don't cross your legs.
+22: Day 14, the swelling in your ankles is gone.
+23: And you sit through a whole movie with your grandkids without checking where the bathroom is. Not because you stopped drinking after 6 p.m., because your bladder finally has room again.
+24: Keep seeing your doctor if the leaks keep showing up. Get yourself checked. This goes alongside that, not instead of it.
+25: It's called Ora. Citrus hesperidin with butcher's broom, French maritime pine bark and centella, in one sugar-free strawberry gummy.
+26: One gummy before bed.
+27: Right now, it's buy one get one free with a 60-day money-back guarantee.
+28: The hesperidin only comes in once a harvest, and it sells out.
+29: You're going to wake up at 3 a.m. tonight with that same rush. Either way, tonight's the night you can start changing it.

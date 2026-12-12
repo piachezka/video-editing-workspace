@@ -3,3 +3,4 @@
 - All video gens: sound ON (talking heads and drama ads included).
 - Video prompts: give some clips 2-3 shots (e.g. wide -> hard cut to close-up -> reaction), not all single static shots.
 - Prize checks always show the amount clearly, same single design across ads (Fresa $100,000 / Mamie $1,000,000). Explain planned changes to user before generating.
+- "fire final (title)" = send: zip of vids (hooks H1+H2+H3 merged back-to-back in ONE file, user cuts manually), copyable instructions, copyable script-only, reference screenshots, and say whether ElevenLabs VO is needed.
