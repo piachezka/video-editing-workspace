@@ -1,0 +1,16 @@
+VSL rework (no talking heads) - new b-roll frames
+H1  b6a15b4a-a5f7-4093-8775-6909f21cbab1  3D glowing bladder
+H2  34e4037f-2709-40b6-a9ce-2d9dc419ea91  orange peel macro
+H3  1eec1b50-c0d7-456a-879e-101b1f50086b  woman laughing cafe
+01  ca641f4b-699d-43e4-8c0f-8f8d809c155d  3D vessel sealing
+04  ca92c3b0-b6b8-467e-a79c-80fab82ab0f3  EU pharmacy doctor
+05  3c73a7ef-1718-432d-9f39-3171ba29e835  3D sludge flush
+06  7f5248f0-da4e-4a74-9ea2-ece2cdbda1b3  pills blister + pads
+07  b7d446ba-4425-43f0-8a6b-489e0d26a163  gummy in palm
+08  683fd190-2875-43a4-bed1-2ef34e5d4867  gummies on table
+09  eb4da0fb-9a08-4de5-9910-880fb81d5eba  3D bladder squeezed
+11  730fda78-0d38-4a88-85f0-bc48279b6d57  hand points at pouch
+14  1e7a1875-fb35-46ce-90a2-9d6b034a6790  doctor at desk laptop
+16  FAILED (out of credits)               woman awake at night
+17  0bf57da4-1f96-4d21-9da2-dab43d17ce56  hand grabs pouch
+19  FAILED (out of credits)               woman tapping phone

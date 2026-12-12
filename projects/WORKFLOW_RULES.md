@@ -9,3 +9,6 @@
 - User always attaches a song per ad (different song each ad), EXCEPT UGC talking heads (no music).
 - Put attached music + VO into FINAL/AUDIO and reference them by filename in INSTRUCTIONS.
 - Hook variations ALWAYS back-to-back everywhere: one merged hooks vid, hooks first and together in SCRIPT, VO and instructions. User cuts manually.
+- Normal b-rolls ALWAYS super realistic, organic iPhone-cam quality ("Real unedited iPhone photo, not a render…").
+- Reuse clips from previous vids when they fit before generating new ones.
+- Follow inspo format: if inspo has no talking heads, do VO + b-roll montage.
