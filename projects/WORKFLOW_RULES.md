@@ -17,3 +17,5 @@
 - SCRIPT = plain lines only, no labels/headings/cues (no HOOKS/BODY, no H1:, no (sfx)). Hooks still first.
 - Editor OUTPUT = ONE video with all 3 hooks back-to-back at the start, then body. User cuts hook versions.
 - VO over lip-sync clips: editor must align mouth to VO using clip audio as guide; cover off-sync with b-roll.
+- REUSE relevant clips/frames across ALL ads as much as possible (same lines, same characters, product shots, b-rolls) before generating new.
+- Tier List thighs (#10) = DIFFERENT guy from Tier List belly (#9); can still reuse b-rolls/product shots.
