@@ -12,3 +12,4 @@
 - Normal b-rolls ALWAYS super realistic, organic iPhone-cam quality ("Real unedited iPhone photo, not a render…").
 - Reuse clips from previous vids when they fit before generating new ones.
 - Follow inspo format: if inspo has no talking heads, do VO + b-roll montage.
+- VIDEO MODEL (team rule from Kevin): for vids that need no specific model (b-roll, product shots, 3D anatomy, no lip-sync), use Grok 1.5 Imagine = `grok_video_v15` (start_image role, 720p, duration 2-15) instead of kling, to save credits. Kling only for lip-sync/talking heads/character-heavy acting.
