@@ -15,3 +15,10 @@ RULES:
 - No music in this edit. Mute the clips' own sound. VO only.
 - OUTPUT: ONE video = the 3 hooks back to back (00_HOOKS) at the start, then the full body.
 - Everything else (captions, hook titles, VO map) stays the same as INSTRUCTIONS.txt.
+
+HOOKS + HOOK TEXT (one video, 3 hooks back to back)
+- 0–5s = H1 with H1 hook text, 5–10s = H2 with H2 hook text, 10–15s = H3 with H3 hook text. Then the body (01 onward) with no hook text.
+- Each hook text shows only during its own hook, then switches at the cut.
+- Hook text is ALWAYS bigger than the captions: about 1.5–2x the caption size (around 90–110 px on 1080x1920 when captions are 56–64 px).
+- Never cover a face. Put the hook text in empty space (usually the top 25%). If a face is there, move the box down or up until the face is clear.
+- Captions also never cover faces; drop them lower on those clips.
