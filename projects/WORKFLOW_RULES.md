@@ -32,3 +32,7 @@
 
 ## ORA hero shots = Grok (reconfirmed by Kevin)
 - Any clip where the ORA pouch/sachet/gummy is the hero and no specific model is needed -> grok_video_v15 (Grok 1.5 Imagine), not Kling, to save credits.
+
+## Sound (REPLACES "all video gens sound ON")  [SUPERSEDED: see "Sound" section below]
+- sound ON only for talking-head UGC and drama ads (clips with dialogue/lip-sync).
+- Everything else (b-roll, anatomy, product, VSL montage): sound OFF.
