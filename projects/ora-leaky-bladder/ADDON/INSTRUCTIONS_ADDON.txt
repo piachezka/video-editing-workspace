@@ -1,0 +1,17 @@
+ORA "LEAKY BLADDER" — ADD-ON FOOTAGE (fix for "not enough footage")
+
+9 NEW CLIPS: 05b, 06b, 12b, 13b, 15b, 16b, 17b, 18b, 24b (5s each, +45s total).
+Each "Xb" clip goes RIGHT AFTER clip X and covers the rest of clip X's VO line.
+
+ORDER:
+01 02 03 04 05 05b 06 06b 07 08 09 10 11 12 12b 13 13b 14 15 15b 16 16b 17 17b 18 18b 19 20 21 22 23 24 24b 25 26 27 28 29
+
+RULES:
+- Xb continues the same shot as X (it starts on X's last frame), so the cut X → Xb should look seamless.
+- Trim X and Xb together so they fill X's VO line exactly. Use only the part you need.
+- Keep the text labels on the same lines as before: "HOUR 12" on 06 + 06b, "HOUR 24" on 12 + 12b, "HOUR 48" on 13 + 13b, "HOUR 72" on 16 + 16b.
+- Do not slow clips below 0.8x and do not freeze frames.
+- If a line is still short of footage, reuse a matching earlier anatomy clip (min 4s), never a 1-second flash.
+- No music in this edit. Mute the clips' own sound. VO only.
+- OUTPUT: ONE video = the 3 hooks back to back (00_HOOKS) at the start, then the full body.
+- Everything else (captions, hook titles, VO map) stays the same as INSTRUCTIONS.txt.
