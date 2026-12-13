@@ -23,3 +23,4 @@
 - Talking head + b-rolls: always send a voice sample of the talking head (min 10s, max 10MB) built from their clips.
 - EVERY fire: FIRST thing in the reply = VO needed? yes/no + exact lines to generate (copyable, no numbering). Then the rest.
 - Talking head + b-roll ads: ALWAYS send a voice sample of the talking head (min 10s, max 10MB) built from the lip-sync clips, for ElevenLabs voice matching.
+- Approvals ONE VIDEO AT A TIME. Finish first-batch fixes before new ads.
