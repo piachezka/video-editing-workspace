@@ -29,3 +29,6 @@
 - Hook title text must ALWAYS be bigger than the captions (about 1.5–2x the caption size).
 - Hook text must never cover a character's face. Place it in empty space (usually the top); move it lower or higher per clip if needed.
 - With the 3 hooks back to back, each hook shows its own hook text only for its own 5s, then switches to the next hook's text.
+
+## ORA hero shots = Grok (reconfirmed by Kevin)
+- Any clip where the ORA pouch/sachet/gummy is the hero and no specific model is needed -> grok_video_v15 (Grok 1.5 Imagine), not Kling, to save credits.
