@@ -1,0 +1,51 @@
+IF A WOMAN WITH – SKELETON. Chars: W_B a448bd53 (green saree), DOC fbd2e25a. All VO narrator (like inspo).
+Style refs: skel woman 047aee71, skel doc 8bde6f9f, knee glossy e5294941, knee inflamed 1254a0bc, stairs 98f15c00, family door e7b7f284
+H1 doctor shows knee x-ray to W in clinic | If a woman's knee has had two injections, and now the doctor says replacement, that's not just age.
+H2 W alone in clinic waiting room, worried | If your mom's knee has had two injections, and her doctor just said the word "replacement," watch this before her next appointment.
+H3 W on stairs, knee glowing red | If a 67 year old woman's knee's hurting because the injections wore off, here's how to fix it before your next appointment.
+01 W on clinic bed, doctor with syringe near knee | Her first knee injection felt like a miracle.
+02 W climbing stairs happily | For a few weeks, she took the stairs like before.
+03 W waking in bed, knee glows red | Then one morning, the pain was back.
+04 doctor holds gel syringe | The second time, the doctor gave her the gel injection, the one that's supposed to last up to about six months.
+05 W walking in living room smoothly | For a while, the knee felt smoother. Then that wore off too.
+06 W in clinic waiting room again | And every few months, she's back at the same clinic. The knee calms down, then it doesn't.
+07 W at wall calendar with marked dates | She started counting the weeks till the next injection.
+08 W coming down stairs holding rail | Look at her on the stairs. Last month, she came down holding the rail.
+09 W stopped on stair landing | This month, she stops on the landing, and the injection was just a few weeks ago.
+10 family + friend at doorway with W | Everyone tells her it's just age. Her family says it. Her friends say it. Now even she says it.
+11 W sitting, staring at knee | But if it's just age, why does every injection wear off?
+12 knee anatomy, fluid going thin | Because something inside her knee keeps changing. The fluid inside her knee is going thin.
+13 anatomy, needle adds glow that fades | The injection only helps for a while. It can't stop what's thinning the fluid.
+14 W in pharmacy aisle, unsure | So how do you get the fluid in your knee back, the natural way? Not fish oil, not painkillers, not calcium, not another injection.
+15 glossy knee, golden synovial fluid | Inside your knee is a fluid. Doctors call it synovial fluid. It keeps the knee slippery, so the bones glide.
+16 honey-thick fluid turning watery | It should be thick, like honey. But slowly, it turns thin, like water.
+17 swollen lining, leaky vessels | Here's why. With osteoarthritis, the lining around your knee swells up, and the tiny vessels in it start leaking. Watery gunk seeps into the joint, all day long.
+18 clogged lymph, gunk trapped | Your lymphatic system is supposed to drain that gunk back out. But it's clogged. So the gunk stays trapped in the joint and waters down the good fluid.
+19 bone on bone glow | Less slip. Bone rubs on bone.
+20 grey cartilage, lining glowing red | And cartilage itself has no nerves. So the pain you feel comes from that swollen, waterlogged lining.
+21 W rising from sofa, hand on wall | This is why, after sitting, you hold the wall a full minute before the first step.
+22 W cooking in kitchen, knee swelling | This is why your knee aches and swells after five minutes in the kitchen.
+23 W going down stairs in pain | This is why the stairs feel harder every month, and coming down is a lot worse.
+24 two used syringes on clinic tray | This is why one injection became two. Because none of it unclogs the drain, and none of it stops the leak.
+25 anatomy, steroid calms red briefly | And here's the part nobody tells you. A steroid injection calms the swelling for a few weeks.
+26 anatomy, gel adds fluid | A gel injection adds some fluid for up to about six months.
+27 anatomy, leak keeps watering fluid | But the leak keeps going and the drain stays clogged, so the gunk keeps watering your fluid down, over and over.
+28 W at gate watching evening walkers | Every walk gets a little shorter. The 6 p.m. walk goes on without her.
+29 doctor with knee implant model | And one day, the doctor stops saying "injection" and starts saying "replacement."
+30 anatomy, clogged drain | Your knee fluid doesn't come back on its own. Not while the drain is clogged.
+31 anatomy, flush + seal | You need two things: something that flushes the gunk out, and something that seals the leak so it doesn't come right back.
+32 butcher's broom squeezing vessels | Butcher's broom gets your vessel walls squeezing again, so the gunk starts moving.
+33 pine bark opens capillaries | French maritime pine bark opens up the tiniest vessels, right around the joint.
+34 centella firms tissue | Centella firms up the tissue that got stretched by all that swelling.
+35 citrus seals vessels, gunk flushed | And hesperidin seals the leaky vessels. The first three move the gunk out. The fourth is the reason it stays out.
+36 researcher with joint fluid vial | And it gets right where it needs to go. In 2017, researchers gave pine bark to people with knee arthritis, then took fluid straight out of their knee. The compounds were sitting right there, inside the joint fluid.
+37 anatomy, thick golden fluid restored | When the gunk drains out and the leak is sealed, the swelling calms down, and your fluid gets its thickness back.
+38 W relaxed on sofa | That's the natural way to get your fluid back. Drain what's watering it down. No needle, no steroid.
+39 shelf of plain bottles | But here's the thing. Most drainage products on the shelf only drain. No seal. So the leak keeps going, and the gunk comes right back.
+40 ORA pouch + gummies on W's table | Ora is different. Four drainage plants plus hesperidin, the seal, in one strawberry gummy a day.
+41 W eating gummy, rising easily | Most people feel the first change around week two. The first step after sitting comes easier.
+42 W walking up stairs lightly | The knee moves smoother. The stairs feel lighter.
+43 ointment + pill bottle pushed aside | Ointments, painkillers and injections only quiet the pain for a while. They don't stop what's leaking in.
+44 W on balcony at sunset with pouch | If you have this knee pain, you have to get your fluid back. No injection is going to do that for you.
+45 anatomy, fluid drop thinning | Every month you wait, the fluid gets thinner.
+46 daughter hugging W, pouch on table | If you're watching this for your mother, show her this. Link below.
