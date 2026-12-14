@@ -1,0 +1,54 @@
+ORA – "TIMELINE HUSBAND POV" ANIMATED SKELETON – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video only. Start with the 3 hooks back-to-back (01, then 02, then 03), then the body 04-14. I will cut the hook versions myself.
+- It must feel like one continuous animated UGC video: every clip flows straight into the next, no gaps, no dead air.
+
+FILES
+- 01_H1_hook, 02_H2_hook, 03_H3_wife_hook = 3 hook versions (03 is the wife talking).
+- 04-14 = body clips in order.
+- ref_1_caption_style.jpg = caption style reference.
+
+AUDIO
+- All voices are already in the clips (lip-synced). KEEP the clip audio. Do NOT speed up.
+- No VO file, no music (I add music myself).
+
+TRIM POINTS (exact – measured on each clip's voice)
+Use these IN/OUT points. They cut the silence before the first word and after the last word without cutting any word.
+Do not cut earlier than IN or later than OUT.
+CLIP              | IN (start) | OUT (end) | first word -> last word
+01_H1_hook        | 2.40s      | 9.90s     | "My wife..." -> "...dress."
+02_H2_hook        | 2.65s      | 9.85s     | "I bought..." -> "...every night."
+03_H3_wife_hook   | 0.35s      | end 5.04s | "My husband..." -> "...Christmas party."
+04_4weeks         | 1.85s      | end 10.03s| "Four weeks..." -> "...menopause,"
+05_gym_keto       | 0.25s      | end 5.04s | "for two years..." -> "...holy grail."
+06_3weeks         | 1.70s      | 9.85s     | "Three weeks..." -> "...Sundays."
+07_2weeks         | 1.05s      | 9.85s     | "Two weeks..." -> "...tried it on once."
+08_bigger_size    | 0.85s      | 4.75s     | "I asked..." -> "...got it covered." (skip the "Hmm" at the start)
+09_stairs         | 1.30s      | 9.65s     | "The day of the party..." -> "...made for her."
+10_boss           | 0.20s      | 9.70s     | "I didn't..." -> "...everything she does."
+11_party          | 0.40s      | 4.95s     | "At the party..." -> "...her secret."
+12_hesperidin     | 2.45s      | 9.75s     | "She said..." -> "...out of her bag."
+13_ora_pouch      | 0.35s      | end 5.04s | "It's called Ora..." -> "...for your body."
+14_gummy_cta      | 0.70s      | end 10.03s| "One gummy a day..." -> "...still in stock."
+- Between clips: hard cut, the next clip's first word starts right after the previous clip's last word (about 0.1s gap max).
+- 10_boss: there is a ~1s pause after "I" (1.35s-2.30s). Leave it if cutting it breaks the lip-sync; otherwise jump-cut it.
+- 13_ora_pouch: the voice says "Ora" a bit like "aura" – caption must say "ORA".
+
+HOOK TEXT (bigger than captions, about 1.5-2x, top third of the frame, never over the skeleton's face; only during its own hook)
+- 01: "I BOUGHT HER A $500 DRESS / THEN SHE QUIT THE GYM"
+- 02: "$500 DRESS… / THEN PASTA EVERY NIGHT"
+- 03: "MY HUSBAND PANICKED"
+
+CAPTIONS (follow ref_1_caption_style.jpg)
+- White, sentence case, clean bold sans font, thin black outline / soft shadow. No box.
+- 2-5 words per caption, synced word by word to the voice.
+- Position: middle-lower of the frame (about 65-70% down), must be visible in a square crop.
+- Never cover the skeleton's face, the wife's belly or the product.
+
+OVERLAYS
+- 04: "4 WEEKS BEFORE" at the top. 06: "3 WEEKS BEFORE". 07: "2 WEEKS BEFORE". 09: "PARTY DAY".
+- 14: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓" on the last 2 seconds.
+
+EXPORT
+- 9:16, 1080x1920, 30fps. One video (3 hooks + body 04-14). No music.
