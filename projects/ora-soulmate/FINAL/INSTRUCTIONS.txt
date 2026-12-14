@@ -1,0 +1,35 @@
+ORA – "FRESA'S SOULMATE" ANIMATED DRAMA – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video only. ONE hook only = 01_s01 (Mom at the kitchen table). Start at 01_s01, then 02 to 24 in order.
+
+FILES
+- 01-21 = story clips in order (dialogue already in the clips).
+- 22_pouch.mp4 = real Ora pouch (no audio).
+- 23_gummy_hand.mp4 = hand popping the red gummy into the mouth (no audio).
+- 24_endcard.mp4 = end card (same characters as Fresa's Belly).
+- VO_narrator.mp3 = narrator line for 22 + 23 (deep male).
+- ref_1_caption_style.jpg = caption style reference.
+
+AUDIO
+- KEEP the characters' own voices on 01-21. Speed up dialogue about 1.2x (cartoon voices), keep lip-sync matching.
+- Cut ALL pauses and dead air. Very fast pacing.
+- 04_s04 (Hesperidinio walks, women faint): no dialogue, add swoon / faint SFX.
+- 10_s10 (waist trainer): keep the grunts, short.
+- 13_s13 (Fresitina blows out candles): no dialogue, keep short.
+- 17_s17 (Ozempinabubulo winks, guests gasp): add gasp SFX.
+- 22 + 23: play VO_narrator.mp3 over them. 24: no dialogue.
+
+CAPTIONS (follow ref_1_caption_style.jpg)
+- ONE word at a time, ALL CAPS, white bold font with thin black outline. No box.
+- Synced word by word to the voice.
+- Position: center-lower of the frame (about 70-75% down), must be visible in a square crop.
+- Never cover faces or bellies.
+
+OVERLAYS
+- 05_s05 (lettuce vs pizza): add "12 MONTHS LEFT" at the top is OPTIONAL, skip if it slows the pace.
+- 13_s13: add "ONE WEEK LATER" at the top.
+- 24_endcard: add "ONE GUMMY A DAY" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓".
+
+EXPORT
+- 9:16, 1080x1920, 30fps. One video (01 to 24). No music (I add it myself).
