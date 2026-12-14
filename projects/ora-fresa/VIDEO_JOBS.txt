@@ -14,3 +14,4 @@ REPL 013034_ee9415ad-0434-47c9-b57f-8af32a2178e8.mp4
 REPL 013034_2b37ca11-5e4d-42f3-a09a-44d760ec3c0b.mp4
 REPL 013034_baa688ec-ddb3-4e89-b533-9985e6833b21.mp4
 REGEN 6a (belly fix, no spin): 79795b6e-6eea-4cb4-932b-362fddc32d6e
+REGEN 6a v3 (new static frame, daddy looks at Fresa): 76d9150f-ace0-4948-aa45-aa662b1e778a
