@@ -20,6 +20,15 @@ AUDIO
 - 17_s17 (Ozempinabubulo winks, guests gasp): add gasp SFX.
 - 22 + 23: play VO_narrator.mp3 over them. 24: no dialogue.
 
+MUSIC + SFX (all parts)
+- Music relevant to each part, always UNDER the voices (about -20 to -24 dB, duck under dialogue). SFX short, never louder than voices.
+- 01-03 family/wedding: sweet romantic strings + sparkle SFX on the vanishing spots.
+- 04-09 Hesperidinio + Boubou's diet: sexy sax when he walks, faint/swoon SFX; motivational workout beat in the rain (rain SFX); sad trombone on the lettuce; drawer slam SFX.
+- 10-12 Boubou's party: party pop music, crowd cheer on "He's her soulmate!"; music stops on "I don't feel anything" (cricket SFX).
+- 13-17 Fresitina's party: magical sparkle/whoosh on the transformation, knife slam + record scratch, dramatic dun-dun-DUN on "Ozempinabubulo", crowd gasp.
+- 18-21 water + cake + Carrotambani: water splash, cake splat, romantic harp when Carrotambani walks in, happy upbeat ending.
+- 22-24 product + end card: warm feel-good music, chime on the gummy.
+
 CAPTIONS (follow ref_1_caption_style.jpg)
 - ONE word at a time, ALL CAPS, white bold font with thin black outline. No box.
 - Synced word by word to the voice.
@@ -32,4 +41,4 @@ OVERLAYS
 - 24_endcard: add "ONE GUMMY A DAY" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓".
 
 EXPORT
-- 9:16, 1080x1920, 30fps. One video (01 to 24). No music (I add it myself).
+- 9:16, 1080x1920, 30fps. One video (01 to 24) WITH music + SFX.

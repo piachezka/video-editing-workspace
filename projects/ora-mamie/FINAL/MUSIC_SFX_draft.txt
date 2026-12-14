@@ -1,0 +1,28 @@
+ORA – "MAMIE'S CONTEST" – MUSIC + SFX PASS (on the attached draft)
+
+ONLY add music + sound effects. Do NOT change cuts, captions, text or timing.
+
+VOLUME (very important)
+- Voices are #1. Music sits well under the dialogue: about -20 to -24 dB (≈15-20% volume), auto-duck under every spoken line.
+- SFX short and punchy, never louder than the voices.
+- Music can come up a bit only where nobody is talking (montage, gasps, ending).
+
+MUSIC + SFX BY PART (timestamps from the draft)
+0:00-0:07  Rainy market. Music: soft sad piano / strings. SFX: rain + light thunder, market ambience.
+0:07-0:13  Mansion door ("Cleaning ladies…"). Music switches to sneaky / sassy pizzicato. SFX: door creak, heels on marble.
+0:13-0:20  Contest announcement. Music: big dramatic "dun-dun-DUN" sting on "takes the million", then tense drum roll. SFX: crowd gasp after "you pay me the million".
+0:20-0:30  Influencer + crunches + footrest. Music: upbeat comedic TikTok beat. SFX: phone notification pings, crunch "boing" counts, crowd laugh on "lovely footrest".
+0:30-0:38  Liposuction doctor + vacuum. Music: chaotic comedy. SFX: vacuum whirr, loud SUCK + pop, crash/clank when it gets eaten.
+0:38-0:46  "Nobody can do it?" / "Me." Music: stops for a beat, then a hero sting on "Me". SFX: record scratch on "Me", crowd gasp.
+0:46-0:56  "A candy?" + the deal. Music: tense suspense strings. SFX: mocking crowd laugh on "even bigger", handshake whoosh/thud on "Deal".
+0:56-1:03  Grandmother story. Music: warm nostalgic acoustic guitar / soft piano. SFX: gentle birds / orchard breeze.
+1:03-1:08  Day montage (DAY 1 / 12 / 30). Music comes up a bit: hopeful build. SFX: clock tick + whoosh on each day label, gasp on DAY 30.
+1:08-1:15  Live "2 million watching". Music: hype build. SFX: live-stream chime, "Woo!" crowd cheer.
+1:15-1:19  "It's still there / the candy did nothing". Music: sneaky villain. SFX: evil gloat sting.
+1:19-1:25  Cushion exposed. Music: cuts out. SFX: record scratch, cushion "plop", big crowd gasp + "Oh!".
+1:25-1:38  Husband story + apology + "Here's your million". Music: emotional soft strings / piano. SFX: soft sparkle on "Here's your million", light applause at the end.
+1:38-1:44  Bakery queue ("Is it still long?"). Music: cozy happy bakery jazz / ukulele. SFX: shop bell, cash register.
+1:44-1:58  "Number 40" + Ora + "tastes like strawberry" + end card. Music: warm feel-good, light lift into the end card. SFX: sparkle/chime on the gummy, soft "ding" on the end card.
+
+EXPORT
+- 9:16, 1080x1920, 30fps. Same video, same length (1:58), music + SFX added.

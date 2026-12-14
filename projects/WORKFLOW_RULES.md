@@ -41,3 +41,8 @@
 - Non-human characters (fruit/object heads), absurd plots, sped-up voices, NO filler shots, cut every pause.
 - Inspo: TikTok fruit AI dramas (links in the Fresa's Belly brief).
 - Hooks: the brief has ONE hook sequence (SEQ 1). Don't invent 3 hook variants unless asked; confirm with the user.
+
+## Music + SFX on drama ads (from 2026-12-14)
+- ALL drama ads get music + sound effects, relevant to each part (mood changes per scene).
+- Music sits under the voices (~-20 to -24 dB, ducked under dialogue). SFX short, never louder than voices.
+- Drama ad INSTRUCTIONS must include a MUSIC + SFX section (no more "No music" for dramas).
