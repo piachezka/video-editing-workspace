@@ -1,0 +1,8 @@
+Style refs uploaded (inspo frames): mascot fbcf1370-08cc-49b9-86cf-4384e18b917b, blobs 276f6bc1-9e7f-47b9-b2e1-2ce2bd04f66c, woman 57c79fd6-627b-4c55-86ae-d92d42722f7f, man c1fa061f-acf3-44f2-8e35-a322bfbe1738, couple walk bb3454b9-c136-4735-a0bd-e6cd090d2b65
+MASCOT A pouch  acdc886c-9377-4b36-9688-b31f21d0e521
+MASCOT B gummy  4b16a339-4b95-4fa5-92c3-2c982559c9d9
+WOMAN A         83349a23-f94b-445e-8846-368a25f2943c
+WOMAN B         18bbbbe0-cc3e-42ee-be5a-32dc2fc7dbc2
+MAN A           5f298188-d421-4f36-8a0e-1225ab803e21
+MAN B           b09f7874-4e15-450b-8051-04a6354b35f6
+GUNK            24483133-1b5f-4215-9c40-97788272addb
