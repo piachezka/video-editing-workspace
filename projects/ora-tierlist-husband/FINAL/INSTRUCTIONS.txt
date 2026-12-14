@@ -12,7 +12,7 @@ FILES
 
 AUDIO
 - Talking heads: keep the clip audio, do NOT speed up the video.
-- B-rolls: mute the clip audio, put the matching VO file on top.
+- B-rolls: mute the clip audio, put the matching VO line on top.
 - No music. Background stays clean (UGC).
 
 TRIM POINTS – TALKING HEADS (measured on the voice; no word gets cut)
