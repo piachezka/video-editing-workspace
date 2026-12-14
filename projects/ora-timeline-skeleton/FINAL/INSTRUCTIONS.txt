@@ -22,10 +22,10 @@ CLIP              | IN (start) | OUT (end) | first word -> last word
 03_H3_wife_hook   | 0.35s      | end 5.04s | "My husband..." -> "...Christmas party."
 04_4weeks         | 1.85s      | end 10.03s| "Four weeks..." -> "...menopause,"
 05_gym_keto       | 0.25s      | end 5.04s | "for two years..." -> "...holy grail."
-06_3weeks         | 1.70s      | 9.85s     | "Three weeks..." -> "...Sundays."
+06_3weeks         | 1.70s      | end 10.03s| "Three weeks..." -> "...Sundays."
 07_2weeks         | 1.05s      | 9.85s     | "Two weeks..." -> "...tried it on once."
 08_bigger_size    | 0.85s      | 4.75s     | "I asked..." -> "...got it covered." (skip the "Hmm" at the start)
-09_stairs         | 1.30s      | 9.65s     | "The day of the party..." -> "...made for her."
+09_stairs         | 1.30s      | 9.95s     | "The day of the party..." -> "...made for her."
 10_boss           | 0.20s      | 9.70s     | "I didn't..." -> "...everything she does."
 11_party          | 0.40s      | 4.95s     | "At the party..." -> "...her secret."
 12_hesperidin     | 2.45s      | 9.75s     | "She said..." -> "...out of her bag."
