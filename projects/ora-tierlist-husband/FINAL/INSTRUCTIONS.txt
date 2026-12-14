@@ -1,0 +1,76 @@
+ORA – "TIER LIST HUSBAND POV" (BELLY) – UGC – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video only. Start with the 3 hooks back-to-back (01, then 02, then 03), then the body 04-24 in order. I will cut the hook versions myself.
+- FAST. NO PAUSES. It must feel like one guy talking non-stop: jump cuts on every pause, the next line starts right after the last word (max ~0.1s gap).
+
+FILES
+- 01-03 = 3 hook versions (talking head, voice in clip).
+- TH = talking head clips (voice + lip-sync already in the clip, KEEP clip audio).
+- broll = silent b-roll clips. The VO for these comes from VO_01 ... VO_08 (I generate them in ElevenLabs and send them with this zip).
+- ref_1_caption_style.jpg = caption style reference.
+
+AUDIO
+- Talking heads: keep the clip audio, do NOT speed up the video.
+- B-rolls: mute the clip audio, put the matching VO file on top.
+- No music. Background stays clean (UGC).
+
+TRIM POINTS – TALKING HEADS (measured on the voice; no word gets cut)
+Use these IN/OUT points. Do not cut earlier than IN or later than OUT.
+CLIP              | IN     | OUT       | first word -> last word
+01_H1_hook        | 1.95s  | 9.85s     | "Here are the top three..." -> "...very angry."
+02_H2_hook        | 0.75s  | 4.88s     | "I did three things..." -> "...my wife's favorite."
+03_H3_hook        | 1.55s  | 9.70s     | "I'm 63 and retired..." -> "...controversial."
+04_TH_number1     | 1.05s  | 4.98s     | "Number one..." -> "...for 60 days."
+07_TH_Btier       | 0.65s  | 4.72s     | "B tier..." -> "...for a month."
+10_TH_Ztier       | 1.60s  | 2.72s     | "Z tier!"
+11_TH_number3     | 3.00s  | end 10.03s| "Number three..." -> "...Hear me out."
+23_TH_Stier       | 1.85s  | 4.72s     | "S tier..." -> "...not even close."
+24_TH_CTA_sachet  | 0.50s  | end 10.03s| "It's called Ora..." -> "...thank me later."
+
+PAUSES TO JUMP-CUT INSIDE THE TALKING HEADS (times = original clip time; keep ~0.08s before/after the words)
+- 01_H1_hook: 5.56s-6.11s
+- 03_H3_hook: 3.66s-4.38s and 7.02s-7.91s
+- 04_TH_number1: 1.84s-2.33s (after "Number one")
+- 07_TH_Btier: 1.42s-2.36s (after "B tier")
+- 11_TH_number3: 5.72s-6.55s and 8.65s-9.32s
+- 23_TH_Stier: 2.78s-3.66s (after "S tier")
+- 24_TH_CTA_sachet: 1.43s-1.99s (after "It's called Ora")
+
+B-ROLL + VO MAP (cut each b-roll to the length of its VO part; if the VO is longer than the clip, slow the clip to 80% max – never freeze or show black)
+05_broll_calendar + 06_broll_traffic   -> VO_01 "By week four the bra section at Target was enough to set me off."
+08_broll_2am_phone + 09_broll_wife_doorway -> VO_02 "Number two: I bought a penis pump at 2 a.m. After three beers. It worked, sort of, until my wife walked in on me using it, and didn't let me touch her for a week."
+   (08 = "Number two ... three beers. It worked, sort of,"  /  09 = "until my wife walked in ... for a week.")
+12_broll_lights_off                    -> VO_03 "When menopause hit, her body changed fast, and in bed she started covering her whole top half. And it's always "lights off"."
+13_broll_belly_mirror                  -> VO_04 part 1 "I didn't notice anything different, but her belly had gotten bigger, and apparently to her it was a huge deal."
+14_broll_salad                         -> VO_04 part 2 "She tried dieting,"
+15_broll_pilates                       -> VO_04 part 3 "Pilates three times a week,"
+16_broll_waist_trainer                 -> VO_04 part 4 "even those waist trainers from TikTok. Nothing touched it."
+17_broll_reading_phone                 -> VO_05 part 1 "Then I read that it isn't even fat. When menopause hits, your body stores all the trash from cells, that's 5 to 7 pounds of gunk you're carrying around."
+18_broll_hands_sachet                  -> VO_05 part 2 "So I got her what can flush it out. One strawberry gummy a day."
+19_broll_kitchen_bra                   -> VO_06 "Two weeks in, she was walking around the kitchen in just her bra, and my johnson was having a field day in my pants."
+20_broll_stairs (use ONLY the first 1.5s) + 21_broll_couch_remote -> VO_07 "Now we're like rabbits. The kitchen counter, the laundry room, the stairs, the car in the garage. I came home Tuesday and she was waiting on the couch wearing nothing but the TV remote."
+   (20 = "Now we're like rabbits ... the car in the garage."  /  21 = "I came home Tuesday ... the TV remote.")
+   If 20's 1.5s is too short for its part, start 21 earlier – do not use 20 after 1.5s (the wife walks past the camera).
+22_broll_red_dress                     -> VO_08 "Her belly's flatter, sure, but what she really got back was her confidence."
+- Trim the silence at the start/end of every VO file too. No gaps between VO and the next talking head.
+
+HOOK TEXT (bigger than captions, about 1.5-2x, top third of the frame, never over the face; only during its own hook)
+- 01: "TOP 3 THINGS I DID TO C*M FASTER"
+- 02: "3 THINGS I DID TO F*CK MORE"
+- 03: "I'M 63 & GOT MY WIFE BACK IN BED"
+
+CAPTIONS (follow ref_1_caption_style.jpg)
+- White, sentence case, clean bold sans font, thin black outline / soft shadow. No box.
+- 2-5 words per caption, synced word by word to the voice (talking heads AND VO).
+- Censor in captions: c*m, f*ck, p*rn, p*nis.
+- Position: middle-lower of the frame (about 65-70% down), must be visible in a square crop.
+- Never cover the face, the wife's belly or the product.
+
+OVERLAYS (tier list style)
+- 04: "#1" big at the top. 07: "B TIER" badge (yellow). 08: "#2". 10: "Z TIER" badge (grey). 11: "#3". 23: "S TIER" badge (red/gold).
+- Badges pop in on the word, top third, same size as hook text, never over the face.
+- 24: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓" on the last 2 seconds.
+
+EXPORT
+- 9:16, 1080x1920, 30fps. One video (3 hooks + body 04-24). No music.
