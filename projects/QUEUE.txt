@@ -1,0 +1,8 @@
+ORA NEW VIDEO QUEUE (2026-12-14) – process in order. Scripts are in each project's SCRIPT_INPUT.txt.
+Process: inspo frames collage -> characters (approve) -> frames (approve, use relevant inspo frames as STYLE ref) -> videos -> FIRE.
+
+1. ora-30days-animated       "What I do in 30 days" – Animated Character (product mascot talks as "I")   [IN PROGRESS: characters]
+2. ora-ifawoman-skeleton     "If a woman with" – Animated Skeleton – keep character INDIAN like inspo
+3. ora-knees-marionette      "Knees pain secret" – Animated Marionette – NOT a song, normal talking marionette
+4. ora-thisishowfast-ugc     "This is how fast" – Animated UGC
+5. ora-clay-hip              "This is what I'm using" – Animated Clay (no inspo; high quality clay, movie color grading)
