@@ -15,26 +15,28 @@ AUDIO
 - B-rolls: no audio, put the matching VO line on top.
 - No music. Background stays clean (UGC).
 
-TRIM POINTS – TALKING HEADS (measured on the voice; no word gets cut)
-Use these IN/OUT points. Do not cut earlier than IN or later than OUT.
+TRIM POINTS – TALKING HEADS (checked word by word: every cut below was rendered and re-transcribed, no word is cut)
+!!! NO CUT WORDS. Never cut into a word – not the first sound, not the last sound (s, t, k, f endings are quiet but MUST stay).
+!!! Use EXACTLY these points. Do not cut earlier than IN, later than OUT, or wider than the pause ranges below.
+!!! If a cut sounds clipped, move it 0.1s outward (keep more), never inward. Listen to every cut before export.
 CLIP              | IN     | OUT       | first word -> last word
-01_H1_hook        | 1.58s  | 9.89s     | "Here are the top three..." -> "...very angry."
-02_H2_hook        | 0.68s  | 4.91s     | "I did three things..." -> "...my wife's favorite."
-03_H3_hook        | 1.17s  | 9.71s     | "I'm 63 and retired..." -> "...controversial."
-04_TH_number1     | 1.31s  | end 5.04s | "Number one..." -> "...for 60 days."
-07_TH_Btier       | 0.72s  | 4.91s     | "B tier..." -> "...for a month."
-10_TH_Ztier       | 3.85s  | end 5.04s | "Z tier!"
-11_TH_number3     | 1.47s  | end 10.04s| "Number three..." -> "...Hear me out."
-23_TH_Stier       | 0.96s  | 4.53s     | "S tier..." -> "...not even close."
-24_TH_CTA_sachet  | 0.57s  | end 10.04s| "It's called Ora..." -> "...thank me later."
+01_H1_hook        | 1.52s  | 9.95s     | "Here are the top three..." -> "...very angry."
+02_H2_hook        | 0.68s  | end 5.04s | "I did three things..." -> "...my wife's favorite."
+03_H3_hook        | 0.90s  | end 10.04s| "I'm 63 and retired..." -> "...controversial."
+04_TH_number1     | 1.25s  | end 5.04s | "Number one..." -> "...for 60 days."
+07_TH_Btier       | 0.54s  | end 5.04s | "B tier..." -> "...for a month."
+10_TH_Ztier       | 3.80s  | end 5.04s | "Z tier!"
+11_TH_number3     | 1.40s  | end 10.04s| "Number three..." -> "...Hear me out."
+23_TH_Stier       | 0.34s  | 4.67s     | "S tier..." -> "...not even close."
+24_TH_CTA_sachet  | 0.29s  | end 10.04s| "It's called Ora..." -> "...thank me later."
 
-PAUSES TO JUMP-CUT INSIDE THE TALKING HEADS (times = original clip time; keep ~0.08s before/after the words)
-- 01_H1_hook: 8.29s-8.87s
-- 03_H3_hook: 3.80s-4.61s and 7.04s-8.03s
-- 07_TH_Btier: 1.48s-2.40s (after "B tier")
-- 11_TH_number3: 2.47s-3.41s, 5.02s-5.58s and 8.20s-9.12s
-- 23_TH_Stier: 2.12s-3.21s (after "S tier")
-- 24_TH_CTA_sachet: 1.52s-2.35s (after "It's called Ora")
+PAUSES TO JUMP-CUT INSIDE THE TALKING HEADS (original clip time; these ranges are pure silence, already with safety margin – cut exactly these, not wider)
+- 03_H3_hook: 3.94s-4.48s and 7.25s-7.90s
+- 07_TH_Btier: 1.60s-2.30s (after "B tier")
+- 11_TH_number3: 2.67s-3.30s and 8.45s-9.01s
+- 23_TH_Stier: 2.25s-3.10s (after "S tier")
+- 24_TH_CTA_sachet: 1.66s-2.22s (after "It's called Ora")
+- 01, 02, 04, 10: no pause cut needed.
 
 B-ROLL + VO MAP (cut each b-roll to the length of its VO part; if the VO is longer than the clip, slow the clip to 80% max – never freeze or show black)
 Clips 12, 13, 17, 19, 20, 21 are 10s long, the other b-rolls are 5s.
@@ -52,7 +54,8 @@ Clips 12, 13, 17, 19, 20, 21 are 10s long, the other b-rolls are 5s.
 20_broll_stairs                            -> VO line 7 part 1 "Now we're like rabbits. The kitchen counter, the laundry room, the stairs, the car in the garage."
 21_broll_couch_remote                      -> VO line 7 part 2 "I came home Tuesday and she was waiting on the couch wearing nothing but the TV remote."
 22_broll_jeans_after                       -> VO line 8 "Her thighs are slimmer and her jeans button again, sure, but what she really got back was her confidence."
-- Trim the silence at the start/end of every VO line too. No gaps between VO and the next talking head.
+- Trim the silence at the start/end of every VO line too, but NEVER cut into a word: leave ~0.1s before the first word and ~0.15s after the last word. No gaps between VO and the next talking head.
+- When splitting a VO line between 2 b-rolls (08/09, 13-16, 17/18, 20/21), cut the VIDEO at the split – the VO audio keeps playing continuously over the cut, never cut the audio mid-word.
 - BEFORE/AFTER must read clearly: 12-16 show her full thighs (before), 19-22 show her slim thighs (after). Do not crop her legs out of these shots.
 
 HOOK TEXT (each hook has its own text, shown for its whole hook only; bigger than captions, about 1.5-2x)
