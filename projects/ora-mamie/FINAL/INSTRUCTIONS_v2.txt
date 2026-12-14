@@ -25,4 +25,4 @@ PACING / OVERLAYS
 - 31_27: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓".
 
 EXPORT
-- 9:16, 1080x1920, 30fps. One video (01-31 only, no extra hooks). No music (I add it myself).
+- 9:16, 1080x1920, 30fps. One video (01-31 only, no extra hooks). WITH music + SFX (follow MUSIC_SFX_draft.txt: music under voices, SFX at exact moments).
