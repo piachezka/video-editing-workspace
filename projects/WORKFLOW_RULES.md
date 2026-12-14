@@ -46,3 +46,4 @@
 - ALL drama ads get music + sound effects, relevant to each part (mood changes per scene).
 - Music sits under the voices (~-20 to -24 dB, ducked under dialogue). SFX short, never louder than voices.
 - Drama ad INSTRUCTIONS must include a MUSIC + SFX section (no more "No music" for dramas).
+- Music/SFX notes must be SPECIFIC: per timestamp/clip give music genre + instruments + BPM + library search words, and each SFX with its exact moment. Not vague moods.

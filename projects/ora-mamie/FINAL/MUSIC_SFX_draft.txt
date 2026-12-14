@@ -1,28 +1,71 @@
-ORA – "MAMIE'S CONTEST" – MUSIC + SFX PASS (on the attached draft)
+ORA – "MAMIE'S CONTEST" – MUSIC + SFX PASS (on the attached draft, 1:58)
 
-ONLY add music + sound effects. Do NOT change cuts, captions, text or timing.
+MAIN TASK: ADD BACKGROUND MUSIC + SOUND EFFECTS. The draft has NO music. The output MUST have music playing from 0:00 to the end + every SFX listed below at its timestamp.
+Do NOT change cuts, captions, text or timing.
 
-VOLUME (very important)
-- Voices are #1. Music sits well under the dialogue: about -20 to -24 dB (≈15-20% volume), auto-duck under every spoken line.
-- SFX short and punchy, never louder than the voices.
-- Music can come up a bit only where nobody is talking (montage, gasps, ending).
+VOLUME
+- Dialogue = 100%. Music = about 15-20% (-20 to -24 dB), auto-duck under every line, back up to 25-30% only where nobody talks.
+- SFX = 40-60%, short (under 1.5s), never louder than voices.
+- Crossfade every music change (0.3-0.5s). No silence between tracks unless written "MUSIC CUTS".
 
-MUSIC + SFX BY PART (timestamps from the draft)
-0:00-0:07  Rainy market. Music: soft sad piano / strings. SFX: rain + light thunder, market ambience.
-0:07-0:13  Mansion door ("Cleaning ladies…"). Music switches to sneaky / sassy pizzicato. SFX: door creak, heels on marble.
-0:13-0:20  Contest announcement. Music: big dramatic "dun-dun-DUN" sting on "takes the million", then tense drum roll. SFX: crowd gasp after "you pay me the million".
-0:20-0:30  Influencer + crunches + footrest. Music: upbeat comedic TikTok beat. SFX: phone notification pings, crunch "boing" counts, crowd laugh on "lovely footrest".
-0:30-0:38  Liposuction doctor + vacuum. Music: chaotic comedy. SFX: vacuum whirr, loud SUCK + pop, crash/clank when it gets eaten.
-0:38-0:46  "Nobody can do it?" / "Me." Music: stops for a beat, then a hero sting on "Me". SFX: record scratch on "Me", crowd gasp.
-0:46-0:56  "A candy?" + the deal. Music: tense suspense strings. SFX: mocking crowd laugh on "even bigger", handshake whoosh/thud on "Deal".
-0:56-1:03  Grandmother story. Music: warm nostalgic acoustic guitar / soft piano. SFX: gentle birds / orchard breeze.
-1:03-1:08  Day montage (DAY 1 / 12 / 30). Music comes up a bit: hopeful build. SFX: clock tick + whoosh on each day label, gasp on DAY 30.
-1:08-1:15  Live "2 million watching". Music: hype build. SFX: live-stream chime, "Woo!" crowd cheer.
-1:15-1:19  "It's still there / the candy did nothing". Music: sneaky villain. SFX: evil gloat sting.
-1:19-1:25  Cushion exposed. Music: cuts out. SFX: record scratch, cushion "plop", big crowd gasp + "Oh!".
-1:25-1:38  Husband story + apology + "Here's your million". Music: emotional soft strings / piano. SFX: soft sparkle on "Here's your million", light applause at the end.
-1:38-1:44  Bakery queue ("Is it still long?"). Music: cozy happy bakery jazz / ukulele. SFX: shop bell, cash register.
-1:44-1:58  "Number 40" + Ora + "tastes like strawberry" + end card. Music: warm feel-good, light lift into the end card. SFX: sparkle/chime on the gummy, soft "ding" on the end card.
+=====================================================================
+TIME        | MUSIC (search words for the library)              | SFX (exact moment)
+=====================================================================
+0:00-0:07   | "sad piano rain" – slow solo piano, 70 BPM,        | 0:00 rain loop (continuous until 0:07)
+            | melancholic                                         | 0:01 distant thunder rumble
+            |                                                     | 0:05 apron toss "whoosh"
+---------------------------------------------------------------------
+0:07-0:13   | "sneaky pizzicato comedy" – plucked strings +       | 0:07 big wooden door creak
+            | bassoon, 100 BPM, cheeky                            | 0:07-0:09 high-heel steps on marble
+            |                                                     | 0:11 "sassy" cartoon slide whistle up on "I'm here for my million"
+---------------------------------------------------------------------
+0:13-0:20   | "epic dramatic orchestra tension" – timpani +       | 0:16 "DUN-DUN-DUNNN" dramatic sting on "takes the million"
+            | brass, 90 BPM                                       | 0:20 crowd gasp "ooooh"
+---------------------------------------------------------------------
+0:20-0:30   | "funny upbeat tiktok beat" – bouncy synth + claps,  | 0:20 phone "live" notification ding
+            | 120 BPM                                             | 0:24-0:27 3x cartoon "boing" on the crunches
+            |                                                     | 0:27 crowd cheer "Let's go!"
+            |                                                     | 0:30 crowd laugh (short) on "lovely footrest"
+---------------------------------------------------------------------
+0:30-0:38   | "chaotic circus comedy" – fast brass/clarinet,      | 0:31 vacuum machine turning on (whirr)
+            | 140 BPM                                             | 0:35 big vacuum SUCK + "pop"
+            |                                                     | 0:37 metal crash / clank (machine eaten)
+---------------------------------------------------------------------
+0:38-0:42   | same chaotic track fades down                       | 0:40 murmuring crowd
+---------------------------------------------------------------------
+0:42-0:46   | MUSIC CUTS on "Me" (1 beat silence), then          | 0:42 record scratch on "Me"
+            | "heroic orchestral hit" sting                       | 0:43 heroic brass hit
+---------------------------------------------------------------------
+0:46-0:56   | "suspense strings pizzicato" – tense, 95 BPM        | 0:46 crowd mocking laugh on "A candy?"
+            |                                                     | 0:52 handshake "slap/thud" on "Deal"
+            |                                                     | 0:55 cash register "ka-ching" on "the million"
+---------------------------------------------------------------------
+0:56-1:03   | "nostalgic acoustic guitar warm" – soft, 80 BPM     | 0:56 birds chirping + light breeze (orchard)
+            |                                                     | 1:01 soft "sparkle" on "gentle with it"
+---------------------------------------------------------------------
+1:03-1:08   | "hopeful build inspirational" – piano + strings     | 1:03 clock tick + whoosh (DAY 1)
+            | rising, music UP to 30% here                        | 1:05 clock tick + whoosh (DAY 12)
+            |                                                     | 1:07 whoosh + gasp (DAY 30)
+---------------------------------------------------------------------
+1:08-1:15   | "hype energetic edm build" – 128 BPM                | 1:08 livestream "ding" + chat pop sounds
+            |                                                     | 1:12-1:14 crowd cheer "Woo!"
+---------------------------------------------------------------------
+1:15-1:19   | "villain sneaky comedy" – low bassoon, tuba         | 1:15 evil "mwahaha" sting (short)
+---------------------------------------------------------------------
+1:19-1:25   | MUSIC CUTS at 1:19                                  | 1:19 record scratch
+            |                                                     | 1:21 cushion falls "plop / poof"
+            |                                                     | 1:24 big crowd gasp + "Oh!"
+---------------------------------------------------------------------
+1:25-1:38   | "emotional piano strings sad to hopeful" –          | 1:36 soft magical sparkle on "Here's your million"
+            | 70 BPM, starts soft, grows                          | 1:37 light applause (2s)
+---------------------------------------------------------------------
+1:38-1:44   | "cozy bakery jazz ukulele" – happy, 105 BPM         | 1:38 shop door bell "ding-a-ling"
+            |                                                     | 1:41 cash register "ka-ching"
+---------------------------------------------------------------------
+1:44-1:58   | "feel good warm uplifting" – acoustic + light       | 1:48 sparkle chime on the gummy
+            | glockenspiel, 110 BPM, lifts into end card          | 1:53 soft "pop" on "strawberry"
+            |                                                     | 1:55 end card "ding" + music button ending
+=====================================================================
 
 EXPORT
-- 9:16, 1080x1920, 30fps. Same video, same length (1:58), music + SFX added.
+- 9:16, 1080x1920, 30fps. Same video, same length (1:58), with music + SFX.
