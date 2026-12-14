@@ -20,7 +20,8 @@ H2 a72f9c8a-6a9c-49e0-a6cf-12b80f0f7bd6
 H3 c6ad98a4-8cb9-477f-8399-d8b0b45d136b
 T1_number1 7988ff1b-7183-46e2-87cf-8a889f277d57
 T2_Btier 3f9447bc-6ed1-4a0c-a32d-6f3dba5260dd
-T3_number2 f39f46b3-6a98-4b63-baa8-0a5c324f17ae
+T3_number2 9847c6c4-5ff8-4f61-895a-92a3e9cecd05
+# T3 first try f39f46b3 never completed
 T4_Ztier 0ab4dc6e-b2c4-4032-be1c-3d8e3593e9be
 T5_number3 ff2efcf8-7ef9-4bf8-96f4-4d2b005649a9
 T6_Stier 79b34d01-5318-434e-8acb-52f734852abe
