@@ -3,3 +3,19 @@ TH1 husband B selfie (approved master)     3dd41c5f-3f16-4b4e-915b-f7d3da603b45
 TH2 husband B selfie holding ORA sachet    d3e8b2f6-a739-4f44-9557-992b69ca8186
 # B-rolls: TBD (VO by user in ElevenLabs over b-rolls)
 TH2 v2 bigger sachet, matched lighting     728f3fd9-da04-424d-b8be-ffc8ad907589
+# B-roll frames (husband = B 3dd41c5f, wife = WOMAN master c26098ae)
+b01 calendar crossing days                 6ef4033d-1bd6-4462-9b42-5f98e7f7991a
+b02 grumpy in traffic                      0ee5e2e4-1b5b-4c8e-b286-dd5559f80d1f
+b03 2am beers ordering on phone            e57d3072-8916-49bc-9732-ef31828aef84
+b04 wife shocked in doorway                08e972c1-05db-43df-a236-0b700ea7e4ba
+b05 wife duvet + lights off                47613cd5-2fa7-403f-af04-d000a4a637e9
+b06 wife pinching belly mirror             49bfb9c8-78f4-4a38-bbc6-aca227c46350
+b07a salad                                 29ab3813-9b0e-4000-9ff1-a7abaabf7da9
+b07b pilates                               bf02413d-4894-4808-be93-d1ce72969d80
+b07c waist trainer                         308b5a2e-06be-4204-9370-0d6b8101d27f
+b08 husband reading phone in bed           0c4e4052-248b-415f-8615-63b3bb77308a
+b09 hands her sachet                       3e117b24-996c-4de4-91b3-6cc8ef951132
+b10 kitchen sports bra, coffee spill       6e3c4286-f6ec-498f-961b-c87c1fd696c5
+b11 running up stairs                      90cce5e6-37e6-4631-b5a4-1e0fd157c571
+b12 couch blanket + remote                 d0cd04bc-63e0-48ff-bb61-4895d31385f9
+b13 red dress twirl mirror                 eaef55bb-1235-4d83-9278-804ee0ad794f
