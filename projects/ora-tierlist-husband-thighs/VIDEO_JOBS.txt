@@ -1,0 +1,26 @@
+# Talking heads (sound on) – husband D. T3 (penis pump) skipped: flagged twice before -> VO over b03+b04
+H1 fafbae1c-d19a-4b0d-a11a-acf7f7ad4479
+H2 18cf0521-f214-4513-8350-6ed2eb77a26a
+H3 7db5639b-72b7-4a63-a016-ad59fe789b0e
+T1_number1 24b78790-d13a-4a86-a6ff-eb5882937285
+T2_Btier 00e94b0e-c211-40ec-9702-b5d4dc67dd46
+T4_Ztier 072ab901-2493-48e2-8d5e-cbeede14bfc6
+T5_number3 b7682c0b-6ec6-4d73-8bf4-854695d724e1
+T6_Stier e0e5f355-9742-4f6e-a814-0f8db9d0cadf
+T7_CTA_sachet 28345eda-c7db-49f8-bdb5-32aadac9ae44
+# B-rolls (sound off)
+b01 4833577c-9592-4f1f-b48b-d52a3591b8d0
+b02 10b5775e-bbb3-4e62-bf59-1b9dc3b616b0
+b03 6f081c91-9b4f-4689-9aca-d9a0580ebd5e
+b04 5d5573cb-8cb9-4ebf-8adb-05e4e4097748
+b05 b90a6a54-dee1-488c-9be6-6cab711c1fe3
+b06 af9965a0-6391-4e0d-a8ee-8803581272b7
+b07a dbb7a344-2834-4a65-bb3d-9b99ec098e31
+b07b 05ab2090-670f-45ae-b582-3270bd564acf
+b07c dca125ef-eedf-4995-9d5d-7af2fb367127
+b08 5121736d-17fd-421d-9255-d3f241f27042
+b09 c298f64b-9e1c-49ef-8776-08c57818c3a7
+b10 8d53d664-4a00-40be-a3b1-24bf61937648
+b11 dc375f23-b10f-4ba0-ae85-eb99a733c44f
+b12 7f7dec3b-2342-42a6-8931-a54ec10c3911
+b13 bc4553df-b71a-4baf-9fa8-7177c2583d37
