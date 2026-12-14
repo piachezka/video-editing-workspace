@@ -26,3 +26,8 @@ T4_Ztier 0ab4dc6e-b2c4-4032-be1c-3d8e3593e9be
 T5_number3 ff2efcf8-7ef9-4bf8-96f4-4d2b005649a9
 T6_Stier 79b34d01-5318-434e-8acb-52f734852abe
 T7_CTA_sachet abc79dac-3674-493c-84e1-23713ddb5ca9
+# 10s extensions (editor: footage too short for VO lines 3,5,6,7)
+b05_10s b10c3d27-8732-4ef4-b1a2-4790c8fd0151
+b08_10s b46d7ab4-0c56-49a9-a7c4-d3ac71324d5a
+b10_10s 4d7edc3a-7c32-421e-b182-cf9c7280904d
+b12_10s c2754036-f2f4-49ca-abcb-ca9827f12631

@@ -9,7 +9,7 @@ b05 BEFORE duvet over legs           c0b80952-67fb-4662-a123-cd6f21da70f1
 b06 BEFORE jeans won't button        9f2e1de1-2224-40f0-808f-adf6356d3699
 b07a BEFORE salad                    3fa16bfa-dc36-4d19-be88-623eea2adb64
 b07b BEFORE pilates                  c253a9fe-5b31-43be-adcd-455eb5341a17
-b07c BEFORE compression leggings     e1051fbb-e822-4f90-b371-d7901d56a48c
+b07c BEFORE shapewear leggings (retry, 1st flagged) 1260e44c-76d0-4f77-ae8a-dafc82a83b8f
 b08 husband reads phone in bed       00b7a9bd-d55a-4d50-a7fe-75623e056e58
 b09 hands her sachet                 ea0d0708-6978-4544-80cd-5aca0a5c7ae9
 b10 AFTER kitchen oversized shirt    0d13de79-ddad-4f28-8a3c-f13223661d3f
