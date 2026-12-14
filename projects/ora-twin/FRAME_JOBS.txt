@@ -16,3 +16,4 @@
 15 Mangolino hose chase                     edb832b2-cae9-4a0a-8f0c-b3befed687e7
 16 Hesperidonio holds gummy                 65bf3bb8-63fc-4d3e-b509-4e11a8b30984
 # pouch / gummy hand / end card = REUSE (Fresa 7a, Soulmate 23, Fresa 7b)
+03v3 frame chest-up (no belly in shot)       e1737767-2f5b-407f-9df2-49ecb3f2ce76
