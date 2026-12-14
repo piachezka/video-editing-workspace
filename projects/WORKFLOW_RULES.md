@@ -36,3 +36,8 @@
 ## Sound (REPLACES "all video gens sound ON")  [SUPERSEDED: see "Sound" section below]
 - sound ON only for talking-head UGC and drama ads (clips with dialogue/lip-sync).
 - Everything else (b-roll, anatomy, product, VSL montage): sound OFF.
+
+## Fruit/object TikTok dramas batch (Fresa's Belly, Soulmate, Twin, etc.)
+- Non-human characters (fruit/object heads), absurd plots, sped-up voices, NO filler shots, cut every pause.
+- Inspo: TikTok fruit AI dramas (links in the Fresa's Belly brief).
+- Hooks: the brief has ONE hook sequence (SEQ 1). Don't invent 3 hook variants unless asked; confirm with the user.
