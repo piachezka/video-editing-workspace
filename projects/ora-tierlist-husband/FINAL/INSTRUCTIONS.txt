@@ -55,7 +55,9 @@ B-ROLL + VO MAP (cut each b-roll to the length of its VO part; if the VO is long
 22_broll_red_dress                     -> VO line 8 "Her belly's flatter, sure, but what she really got back was her confidence."
 - Trim the silence at the start/end of every VO line too. No gaps between VO and the next talking head.
 
-HOOK TEXT (bigger than captions, about 1.5-2x, top third of the frame, never over the face; only during its own hook)
+HOOK TEXT (each hook has its own text, shown for its whole hook only; bigger than captions, about 1.5-2x)
+- POSITION: his head starts at about 20% from the top of the frame, so put the hook text in the TOP 5-18% band (above his head), max 2 lines.
+- It must NEVER touch his face or head. If it does not fit above his head, make the font smaller – do not move it down onto the face.
 - 01: "TOP 3 THINGS I DID TO C*M FASTER"
 - 02: "3 THINGS I DID TO F*CK MORE"
 - 03: "I'M 63 & GOT MY WIFE BACK IN BED"
@@ -69,7 +71,7 @@ CAPTIONS (follow ref_1_caption_style.jpg)
 
 OVERLAYS (tier list style)
 - 04: "#1" big at the top. 07: "B TIER" badge (yellow). 08: "#2". 10: "Z TIER" badge (grey). 11: "#3". 23: "S TIER" badge (red/gold).
-- Badges pop in on the word, top third, same size as hook text, never over the face.
+- Badges pop in on the word, same TOP 5-18% band as the hook text (above his head), never over the face. On b-rolls, keep them away from faces too.
 - 24: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓" on the last 2 seconds.
 
 EXPORT
