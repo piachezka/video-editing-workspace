@@ -1,4 +1,4 @@
-# Timeline Husband POV THIGHS – Animated Skeleton. Reuse from ora-timeline-skeleton: 01, 05, 10, 11, 12, 13, 14 clips.
+# Timeline Husband POV THIGHS – Animated Skeleton. Reuse from ora-timeline-skeleton: 05, 10, 13, 14 clips.
 02t pasta, thick thighs          e4f720c8-9be7-4f44-8b24-6cc69516d501
 03t wife hook, thick thighs      857bf778-8619-439d-82c1-683c36ab94dc
 04t sofa, thick thighs           d3e146d4-ec8d-4c82-942d-16cd48c34f59
@@ -6,3 +6,8 @@
 07t short dress panic            7583d1eb-08eb-4a62-88ba-b575550c36d1
 08t bigger size, thick thighs    6e5288d3-015d-49d3-854c-c7ada75647df
 09t stairs short dress bare legs e954d8b0-c35c-45be-a755-3670238ede74
+# short-dress replacements (old 01/11/12 had a long gown)
+01t hook husband holds short dress 61b52d07-f901-44e1-8265-9ed669ef73e6
+11t party short dress              d6b57267-d8a7-477d-bac0-117ed58e9353
+12t pouch short dress              62c38d73-663a-4097-ac7b-8ddf75151adc
+# Reuse from ora-timeline-skeleton: 05, 10, 13, 14
