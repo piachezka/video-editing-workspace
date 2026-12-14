@@ -13,3 +13,9 @@
 12 only hesperidin + pouch                       e28a6d10-fb1f-4984-b1e8-40be44af7011 | "She said, "Not Pilates, not keto. Only hesperidin," and she pulled a red pouch out of her bag."
 13 it's called Ora (pouch)                       dfdd1768-c816-476d-8a88-0e7af1e27164 | "It's called Ora, the only product with hesperidin, thought and made for your body."
 14 one gummy / BOGO / link (gummy)               aae1fca1-de70-4c18-80c5-4ab999fba8f4 | "One gummy a day, and right now it's buy one, get one free, with a sixty-day money-back guarantee. If the link still works, they're still in stock."
+# v2 before-states with visible belly (replace 02,03,04,06,08)
+02v2 b3c3a715-f7f6-46ea-8b88-ac86ac7fe363
+03v2 06094e5d-1ee9-4631-b5d8-3211f178fe7a
+04v2 1ff12701-7900-493b-9525-39525f6ad90b
+06v2 011a3a13-040e-4310-a9f6-a58600b41e12
+08v2 8703b00a-3714-4ece-99a0-ba2ec2cb2bec
