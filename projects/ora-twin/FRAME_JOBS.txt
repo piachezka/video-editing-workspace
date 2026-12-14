@@ -1,0 +1,18 @@
+# Fresa's Twin scene first frames (gpt_image_2_6). Masters: FRESOTA 6eead545, MANGOLINO 820a24ea, HESPERIDONIO 9c25c9ae, FRESA 5ad8f8ad, FRESA SLIM d78dffb6
+01 split screen Fresota pool / Fresa farm   1868dfd1-5ddd-4e32-9153-ac009fb7925c
+02 Fresota phone by pool                    36cc15bf-af63-405a-a32e-9b798a25f4d8
+03 Fresa arrives, Mangolino kiss            7f0bd4ac-1e32-4ce3-b16b-d5ff6986b866
+04 Fresa bathroom whisper phone             6f919aa3-92d0-4bc1-937a-d1f759284af7
+05 Fresota farm kitchen chips               51dbfaa4-245a-469f-a97a-8892c74e7c59
+06 Hesperidonio garden hedges               6566f442-4bf4-4555-a682-9d5fdce4b02e
+07 Fresa looks left right swallows          325087e7-37f0-4f8d-ba87-f9c823f6c16b
+08 greenhouse night fog                     bf605ec9-9e6f-4be2-97f0-4019a291c6b4
+09 morning exit greenhouse                  b1e2fa90-81d5-4ada-8cd5-16b374a7fca4
+10 breakfast slim Fresa, croissant drop     e0059ecb-fa20-4d8e-93b8-e24a0b863d0f
+11 Fresota back bloated drops suitcase      151a8c3a-63d1-420a-9ecf-68ca52f24d77
+12 Hesperidonio walks in basket             1b8a14c8-f6dc-417c-bc2c-350934de38a2
+13 Mangolino turns "Senoras?!"              20c9b961-542c-4ab8-a586-2cb479914dc5
+14 Fresota points / Fresa mean girl         57826e90-2658-4cee-a9c7-db67374c8e75
+15 Mangolino hose chase                     edb832b2-cae9-4a0a-8f0c-b3befed687e7
+16 Hesperidonio holds gummy                 65bf3bb8-63fc-4d3e-b509-4e11a8b30984
+# pouch / gummy hand / end card = REUSE (Fresa 7a, Soulmate 23, Fresa 7b)
