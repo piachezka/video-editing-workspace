@@ -17,3 +17,5 @@
 03v2a 41313e49-b144-445e-9bf1-1bed8310e287
 03v2b 6dba20bc-a777-4fc8-ba4c-088b4fc57a01
 # 03v2a/03v2b: still pregnant-looking, rejected
+03v3a 5f0152bc-44db-43f0-a0b3-132d265e7654
+03v3b 839e4ea9-71e4-422d-9ae6-9749cfb0ecad
