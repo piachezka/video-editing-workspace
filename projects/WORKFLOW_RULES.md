@@ -47,3 +47,8 @@
 - Music sits under the voices (~-20 to -24 dB, ducked under dialogue). SFX short, never louder than voices.
 - Drama ad INSTRUCTIONS must include a MUSIC + SFX section (no more "No music" for dramas).
 - Music/SFX notes must be SPECIFIC: per timestamp/clip give music genre + instruments + BPM + library search words, and each SFX with its exact moment. Not vague moods.
+
+## B-roll vs talking head prompts (from 2026-12-14)
+- B-roll clips: sound OFF, and NEVER put the script line in the prompt (avoids lip-syncing). Describe only natural action.
+- Talking-head clips: sound ON, line included in the prompt for lip-sync, speak fast with no pauses.
+- All clips must look and move natural (real iPhone feel, no AI-weird motion).
