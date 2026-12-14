@@ -1,0 +1,47 @@
+KNEES PAIN SECRET – MARIONETTE. Approved: MAN aa84c4db, WOMAN afaa957e, GUNK 72676435. Style refs: full 46fc8301, close 5948e4a8, gunk 109b7171
+AUDIO (user chose A): ALL sound on. TALK = MAN lip-syncs on camera. VO = MAN off-screen narrator, same voice desc. No ElevenLabs needed.
+NOTE: "Celebrex" written phonetically in prompt (no brand names in prompts).
+idx shot type line
+0 H1 TALK There's a reason why your knees hurt past 60 that nobody talks about, and it's reversible.
+1 H2 TALK Would you believe me if I told you knee pain is reversible?
+2 H3 TALK If you're over 60, knees pain is no secret, but my solution is.
+3 01 TALK What's the best way to relieve it after age 60?
+4 02 TALK Cortisone shots? Nope. Celebrex? Nope. Ibuprofen? Definitely not.
+5 03 TALK Here's what actually works.
+6 04 VO Now, most people try to relieve their knee pain by reducing the inflammation with physical therapy, pills or injections.
+7 05 VO But the problem is, inflammation is just a symptom, not the root cause.
+8 06 VO Which means most people spend years, sometimes decades, managing their pain instead of ending it.
+9 07 TALK Ever wonder why they call it pain management? It's because you're expected to just manage the pain, not end it.
+10 08 TALK The question you should be asking is not "how do I reduce the inflammation?"
+11 09 TALK The real question is: what is causing the inflammation in the first place?
+12 10 VO Fortunately, top joint scientists have recently discovered something remarkable:
+13 11 VO a toxic gunk that builds up around the knee and causes the swelling and the deep, aching knee pain so many people over 60 live with.
+14 12 VO When your body drains this gunk out, your knees stay calm and pain-free.
+15 13 VO But after age 60, especially if you're post-menopausal,
+16 14a VO the tiny vessels around your knee start leaking,
+16 14b VO (same frame) and the drain that's supposed to flush everything out slows down. So the gunk stays trapped around the knee.
+17 15a VO It builds up faster than your body can clear it.
+18 15b VO The lining around your knee swells up, it presses on the nerves, and every step sends that deep, aching pain through your knee.
+19 16 TALK And here's the terrifying part: once this gunk settles in around your knee, most doctors say you'll be stuck with the pain forever.
+20 17 VO And according to recent research, knee pain is one of the leading reasons people lose their independence as they age.
+21 18 VO Getting out of bed hurts.
+22 19 VO Climbing stairs hurts.
+23 20 VO Standing up from a chair hurts.
+24 21 VO Even lying down often offers no relief.
+25 22 VO Many stop doing simple household chores.
+26 23 VO Many stop their fitness hobbies.
+27 24 VO Many stop visiting family.
+28 25 VO And the next thing you know, they're in a nursing home, all because of this gunk trapped around their knees.
+29 26 VO Meanwhile, doctors keep prescribing pills and injections, and tell you to just manage the pain.
+30 27 VO But pills don't drain the gunk, and injections don't stop the leak.
+31 28 VO Which means you need more and more treatments that never actually fix the problem.
+32 29 VO But everything changed when a little-known compound from citrus peel was discovered
+33 30 VO to seal the leaking vessels and start flushing the gunk out from around the knee right away.
+34 31a TALK With this simple compound, you can relieve your deep, aching, swollen knee discomfort,
+35 31b VO drain what's been pressing on your knee, and regain the mobility and freedom that has been stolen from you.
+36 32 TALK Tap below now to see how this citrus peel method works.
+37 33 VO Don't let another day pass while this gunk keeps building up around your knees, stealing your strength and putting your independence at risk.
+38 34 TALK Tap below now to discover this citrus peel method that has already helped thousands of people.
+39 35 VO No more dreading getting out of a chair.
+40 36 VO No more fear of the stairs. No more living around pain.
+41 37 TALK You've got this. Tap below now.
