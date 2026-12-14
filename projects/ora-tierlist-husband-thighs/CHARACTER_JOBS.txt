@@ -1,0 +1,10 @@
+# New characters for Tier list THIGHS (user: must be new characters, not husband B / old wife)
+H_A garage quarter-zip       9a5ee742-9634-4e3b-b34b-0701710dfb0c
+H_B car flannel mustache     c12cc7bc-eb72-4e8f-901e-7e12d279f241
+H_C porch beard glasses      ac824943-ba34-43bf-a621-928a3ea98ad5
+H_D kitchen silver hair      140b0d34-d632-4b36-b318-8a6af06f433d
+W_A blonde cream sweater     e3fadfe3-e472-4918-853b-0f2dad9eca67
+W_B dark wavy coral blouse   7c4a2cf7-5ccd-4ed7-8fe7-2bd8a53f5199
+W_C silver pixie cardigan    85924b39-255d-47ec-80b4-6a4fb82b2106
+W_D curly mustard top        fa2b4929-cda8-49ca-b37c-54d4f64ddb74
+# NOTE: b05t/b06t/b07ct/b10t/b13t in FRAME_JOBS used the OLD wife -> regen with the new wife once picked.
