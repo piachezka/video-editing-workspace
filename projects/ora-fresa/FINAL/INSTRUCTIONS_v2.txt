@@ -1,0 +1,33 @@
+ORA – "FRESA'S BELLY" ANIMATED DRAMA – EDIT INSTRUCTIONS (V2)
+
+OUTPUT
+- ONE video only. There is only ONE hook: clips 01_1a + 02_1b are the hook (Fresa on the stairs + Daddy's $100,000 offer).
+- Start the video directly at 01_1a, then 02_1b, then continue in order to 16_7b.
+- DO NOT use 00_HOOKS_H1-H2-H3.mp4 (it repeats the lines of 01_1a and 02_1b).
+
+FILES
+- 00_HOOKS_H1-H2-H3.mp4 = NOT USED in V2.
+- 01-16 = body clips in order (file name shows clip number, e.g. 01_1a).
+- ref_1_caption_style.jpg = caption style reference.
+- VO_7a_narrator.mp3 = narrator line for clip 15_7a (attached separately).
+
+AUDIO
+- KEEP the characters' own voices on all lip-sync clips. Speed up dialogue clips about 1.2x (cartoon voices), keep lip-sync matching.
+- 10_5c: add door slam SFX + chandelier shake effect.
+- 14_6d: cartoon party / celebration SFX.
+- 15_7a: MUTE clip audio, use VO_7a_narrator.mp3 (deep male narrator). Bleep the "f***".
+- 16_7b: end card, no dialogue.
+
+CAPTIONS (follow ref_1_caption_style.jpg)
+- ONE word at a time, ALL CAPS, white bold font with thin black outline. No box.
+- Synced word by word to the voice.
+- Position: center-lower of the frame (about 70-75% down), must be visible in a square crop.
+- Never cover faces, the belly or the prize check.
+
+PACING / OVERLAYS
+- Fast TikTok-drama pacing, no gaps, trim dead air at clip start/end.
+- 07_4b: add "3 WEEKS LATER" text at the top.
+- 16_7b: add "BUY 1 GET 1 FREE" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓".
+
+EXPORT
+- 9:16, 1080x1920, 30fps. One video (01_1a to 16_7b). No music (I add it myself).
