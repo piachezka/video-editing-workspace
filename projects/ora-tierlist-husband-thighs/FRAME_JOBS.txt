@@ -17,3 +17,5 @@ b11 AFTER pulls him up stairs        dce8c4b9-9f1b-40a8-8c73-27b4af0f423e
 b12 AFTER couch blanket remote       46cb53f3-e7ad-4646-8f8d-89bc2501ea84
 b13 AFTER jeans button mirror        2d1243c3-91ff-4935-a8f4-ae3eb27bf3a0
 # (old b05t-b13t with the old wife are discarded)
+T5 3-fingers regen A                952a0099-d61f-415a-900b-c6929360ee2e
+T5 3-fingers regen B                a02059e0-0611-4eb1-830d-2b65d7d28f9f
