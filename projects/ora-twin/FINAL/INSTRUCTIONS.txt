@@ -4,7 +4,7 @@ OUTPUT
 - ONE video only. ONE hook only = 01_split_intro. Start at 01, then 02 to 19 in order.
 
 FILES
-- 01-16 = story clips in order (all dialogue already in the clips).
+- 01-16 = story clips in order (all dialogue already in the clips). 03_mangolino_belly is sent separately.
 - 17_pouch.mp4 = real Ora pouch (no audio).
 - 18_gummy_hand.mp4 = hand popping the red gummy into the mouth (no audio).
 - 19_endcard.mp4 = end card.
