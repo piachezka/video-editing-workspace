@@ -1,0 +1,52 @@
+ORA – "FRESA'S TWIN" ANIMATED DRAMA – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video only. ONE hook only = 01_split_intro. Start at 01, then 02 to 19 in order.
+
+FILES
+- 01-16 = story clips in order (all dialogue already in the clips).
+- 17_pouch.mp4 = real Ora pouch (no audio).
+- 18_gummy_hand.mp4 = hand popping the red gummy into the mouth (no audio).
+- 19_endcard.mp4 = end card.
+- ref_1_caption_style.jpg = caption style reference.
+
+AUDIO
+- KEEP the characters' own voices on 01-16. Speed up dialogue about 1.2x (cartoon voices), keep lip-sync matching.
+- Cut ALL pauses and dead air. Very fast pacing.
+- 13_senoras: the line "Señoras?!" starts at about 3.6s – cut the first 3.4s.
+- 08 + 09: no dialogue, keep short (2-3s each).
+
+CAPTIONS (follow ref_1_caption_style.jpg)
+- ONE word at a time, ALL CAPS, white bold font with thin black outline. No box.
+- Synced word by word to the voice.
+- Position: center-lower of the frame (about 70-75% down), must be visible in a square crop.
+- Never cover faces or bellies.
+
+OVERLAYS
+- 10_breakfast_flat: add "ONE WEEK LATER" at the top.
+- 19_endcard: add "ONE GUMMY A DAY" + "60-DAY MONEY-BACK GUARANTEE" + "Link Below ↓".
+
+MUSIC + SFX (REQUIRED – music plays from start to end)
+VOLUME: dialogue 100%. Music about 15-20% (-20 to -24 dB), auto-duck under every line, up to 25-30% only where nobody talks. SFX 40-60%, short, never louder than voices. Crossfade each music change (0.3-0.5s).
+
+CLIP | MUSIC (library search words) | SFX (exact moment)
+01 split_intro | "country banjo comedy" – banjo + fiddle, 110 BPM | start: chickens clucking + mud squish; on "all the good things": luxury "bling" sparkle
+02 fresota_call | "luxury lounge jazz" – smooth sax + piano, 95 BPM | start: pool water splash + ice in glass clink; on "it's amazing": sunglasses "ding" wink
+03 mangolino_belly | same lounge jazz, then MUSIC CUTS on "since when do you have a belly?" | cheek kiss "mwah"; record scratch on "belly"
+04 bathroom | "suspense pizzicato tension" – plucked strings, 100 BPM | door lock "click" at start; heartbeat thump under the whisper
+05 fresota_chips | "sneaky villain comedy" – bassoon + tuba, 100 BPM | loud chip crunch at start; evil giggle on "That's all I'm saying"
+06 gardener_hello | "spanish guitar romantic" – flamenco guitar, 105 BPM | hedge clippers "snip-snip" at start; sparkle "ting" on his smile
+07 same_time | same spanish guitar, softer | big cartoon "GULP" right before "Yes"; small "boing" eyebrow raise at the end
+08 greenhouse_night | "sexy sax comedy" – slow saxophone, 70 BPM, music UP to 30% | fruits bouncing "bonk-bonk-bonk" on the glass roof; sprinkler "pssshhh" turning on
+09 morning_after | same sax fades into "happy morning birds acoustic" | rooster crow at start; hat wave "whoosh"
+10 breakfast_flat | "glamour pop strut" – funky bass + claps, 115 BPM | croissant drop "plop"; jaw drop "boing"; wolf whistle after "There's my wife!"
+11 fresota_back | MUSIC CUTS at start, then "dramatic orchestra tension" – timpani + brass | front door slam; suitcase drop "thud"; "DUN-DUN-DUNNN" sting on "What did you do?!"
+12 gardener_returns | "spanish guitar romantic" comes back, upbeat | door creak; cheerful whistle as he walks in
+13 senoras | MUSIC CUTS on "Señoras?!" | record scratch; mustache twitch "boing-oing"
+14 our_gardener | "dramatic telenovela strings" – violins stab, 120 BPM | crowd-style gasp "ooooh" after "Our gardener"; hair flip "whoosh"
+15 hose_chase | "chaotic chase comedy" – fast brass + xylophone, 150 BPM | hose water spray loop; splash; running footsteps; angry yelling stays
+16 gummy_line | "latin romantic guitar" – warm, 100 BPM | out-of-breath panting at start; sparkle "ting" on the gummy; wink "ding"
+17-19 pouch/gummy/endcard | "feel good warm uplifting" – acoustic + glockenspiel, 110 BPM, lifts into end card | soft "pop" when the gummy goes in the mouth; end card "ding" + music button ending
+
+EXPORT
+- 9:16, 1080x1920, 30fps. One video (01 to 19) WITH music + SFX.
