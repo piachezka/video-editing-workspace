@@ -1,0 +1,40 @@
+JOINT FIX LIST – ANIMATED PIXAR (talking heads). MOM_B 1ec5b778 (main), DAUGHTER_A 78a67f49 (H3 only). Pouch b4b8b201, gummy 56aa3f2b.
+TALK = selfie talking head to camera. VO = MOM off-screen over b-roll. Vary pose/location every frame.
+idx shot type line | visual
+0 H1 TALK I'm 68, and I've tried every joint fix you've ever seen an ad for. | sofa selfie, coffee table crowded w/ unlabeled jars/creams
+1 H2 TALK I tried every hip pain fix so you don't have to. | kitchen island, arm sweeping over pile of remedies
+2 H3 TALK(DAUGHTER) My mom is 72 and deals with knee pain, she finally found a solution. | daughter kitchen selfie, mom blurred behind
+3 01 TALK Let me save you some time and tell you what each one actually does. | dining table, products lined up in a row
+4 02 TALK Glucosamine and collagen are supposed to rebuild your cartilage. I took them for two years. | holding two unlabeled jars
+5 03 VO But worn cartilage isn't what keeps my fingers too stiff to open a jar in the morning, so nothing changed. | struggling with jar lid, morning
+6 04 TALK Turmeric and fish oil calm inflammation a little. | holding golden latte mug + capsule bottle
+7 05 TALK But inflammation is your body reacting to something, and that something was still sitting in my joints. | close-up, serious, armchair
+8 06 TALK Cortisone shots work for about six weeks. | waiting room selfie
+9 07 VO Then you're back in the doctor's office, and your knee is right where it was. | exam table, doctor w/ syringe, she sighs
+10 08 TALK Creams and gels sit on your skin. | rubbing cream on knee on sofa
+11 09 VO The swelling is inside the joint, three layers under. | cutaway knee: cream on surface, swelling deep inside
+12 10 TALK I wore compression gloves to bed for a whole year. | in bed, gloved hands up
+13 11 TALK My hands were just as stiff, and now they were sweaty too. | peeling glove off, grimace
+14 12 TALK Lymphatic drainage massage was the first one that made sense to me, because it finally went after the swelling. | car seat selfie after session
+15 13 VO My knees felt lighter walking out of every session. | walking out of spa door, light steps
+16 14 VO And by the next morning, they had filled right back up. | bed morning, puffy knees, frown
+17 15 TALK That's when I finally understood what was going on. | window seat, thoughtful
+18 16 VO Your joints make gunk every single day: worn-out bits, waste, and the stuff that makes them swell. | inside joint, gunk particles
+19 17 VO Your lymphatic system is supposed to haul it all out every night. | tiny vessel pipes carrying gunk away, moonlit
+20 18 VO But as we get older, the tiny vessels around our joints start to leak, and they pour sludge back in faster than the drain can clear it. | vessels leaking sludge, drain overflowing
+21 19 TALK So the massage was emptying a bucket that was still being filled. Nobody was fixing the leak. | kitchen, bucket under ceiling drip
+22 20 TALK Then my daughter sent me an article about hesperidin. | holding phone, screen facing away
+23 21 VO It's a compound from citrus peel, and it seals those leaky vessels. | glowing citrus peel seals vessels
+24 22 VO Pair it with butcher's broom, a plant that gets the drain moving again, and the gunk goes out and stays out. | broom plant sweeps gunk down clear drain
+25 23 TALK I found both in one gummy called Ora. | holding pouch
+26 24 TALK One a day, strawberry, no sugar, and no pills to swallow, which at my age matters. | holding gummy, pill bottle pushed away
+27 25 VO The first week, I could make a fist the moment I woke up. | bed morning, makes fist, smiling
+28 26 VO By week two, I took the stairs at my son's house without the railing, and he noticed before I said a word. | climbing stairs, son surprised at top
+29 27 VO By week four, my wedding ring slid back on. | close-up ring sliding on
+30 28 VO I got down on the floor to play with my grandson, and I got back up without anyone pulling me. | on floor with toddler + blocks
+31 29 VO And last weekend, I danced at my granddaughter's wedding. Three songs in a row. | dancing at reception
+32 30 VO My husband had to sit down before I did. | husband slumped in chair, she laughing
+33 31 TALK Ora is buy one, get one free right now, so I gave the second pouch to my sister. | holding 2 pouches, porch
+34 32 TALK And you get 60 days to feel it, or your money back. | garden selfie
+35 33 TALK If you've already tried everything on this list, this is the one that fixes the leak. | table: old remedies pushed aside, pouch front
+36 34 TALK Tap below while it's still in stock. | pointing down, living room

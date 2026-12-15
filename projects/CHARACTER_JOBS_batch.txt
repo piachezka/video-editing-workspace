@@ -3,4 +3,4 @@ Style refs: skel woman 047aee71-9d11-468f-91c6-2b97dbb2380d, skel doctor 8bde6f9
 #3 ora-knees-marionette   MAN aa84c4db-3585-4d9c-acfb-7b5e0804793b | WOMAN afaa957e-d128-47fd-8a4d-8c3fda99fd79 | GUNK 72676435-7d4b-4022-9a15-70cd74a3fd56
 #4 ora-thisishowfast-ugc  W_A da7cd38f-09b6-4dde-a708-d06eb2949e5d | W_B f5b9f9db-8224-412d-bd1b-6322fb70c9c8
 #5 ora-clay-hip           W_A 9438d822-70a3-4b8a-833d-5c6e93cb61fa | W_B d805c256-5c97-4dc3-815d-c7e123fdede1 >> PICKED: W_A (vary poses)
-#7 ora-jointfix-pixar     MOM_A 9a23744f-64c0-4865-a99f-e2ecbde650bf | MOM_B 1ec5b778-2264-4337-a5d3-ab153b2e0f04 | DAUGHTER_A 78a67f49-f47e-40aa-9f41-ba70343cc231 | DAUGHTER_B 959bb439-e869-45e0-9322-92d4f0d5686a
+#7 ora-jointfix-pixar     MOM_A 9a23744f-64c0-4865-a99f-e2ecbde650bf | MOM_B 1ec5b778-2264-4337-a5d3-ab153b2e0f04 | DAUGHTER_A 78a67f49-f47e-40aa-9f41-ba70343cc231 | DAUGHTER_B 959bb439-e869-45e0-9322-92d4f0d5686a >> PICKED: MOM_B + DAUGHTER_A
