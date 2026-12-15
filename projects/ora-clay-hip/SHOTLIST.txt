@@ -1,0 +1,30 @@
+THIS IS WHAT I'M USING – ANIMATED CLAY. Character: W_A 9438d822 (picked). Rule: vary her pose every frame, never repeat the hand-on-hip standing pose.
+Refs: pouch b4b8b201, gummy 56aa3f2b. TALK = W_A to camera. VO = W_A off-screen narration.
+idx shot type line | visual
+0 H1 TALK This is the only thing I've been using for my hip pain, and it's completely gone. | kitchen table, holding pouch, smiling
+1 H2 TALK This strawberry gummy is made for hip pain. Let me show you why. | close-up, holding one gummy up
+2 H3 TALK There's this compound I've been using for hip pain and it completely changed my life. | garden bench, pouch in lap
+3 01 TALK I'm 69, and for three years I couldn't sleep on my right side. | sitting on bed edge, daylight
+4 02 VO That deep ache in my hip would wake me up every night around two. | awake in bed at night, red glow hip, analog clock at 2
+5 03 TALK I tried everything. | kitchen counter, shrug palms up
+6 04 VO Ibuprofen, | hand shaking pills from unlabeled amber bottle
+7 05 VO physical therapy, | on PT table, therapist stretches her leg
+8 06 VO a pillow between my knees. | lying on side, pillow between knees, unimpressed
+9 07 VO I even got a cortisone shot in my hip, | exam table, doctor with syringe, she winces
+10 08 VO and six weeks later the ache was back. | garden path, stops mid-walk clutching hip
+11 09 TALK Then my physical therapist told me the pain wasn't coming from my bones. | armchair, leaning forward confiding
+12 10 VO It was gunk building up around my hip. | therapist shows clay hip model with green gunk, she stares
+13 11 VO As we get older, the tiny vessels around our joints start leaking, | macro clay hip joint, tiny tubes leaking
+14 12 VO and the drain that should flush it all out slows down. | clogged drain grate, gunk piling
+15 13 VO So the gunk pools around the hip and presses on the nerves. | gunk blobs squeezing glowing nerve strands
+16 14 TALK That's why it hurts most at night, when you're lying still. | sitting up in bed, lamp on
+17 15 VO Pills and shots don't drain the gunk, and they don't stop the leak. | pills/syringe bounce off smug gunk pile
+18 16 TALK That's how I found Ora, from a small company called Feelora. | holding pouch beside face, sunny kitchen
+19 17 VO Butcher's broom and pine bark drain the gunk out, | tiny broom sprig + pine bark sweep gunk out of joint
+20 18 VO and hesperidin from citrus peel seals the leak, so it stays out. | glowing citrus peel ribbon seals tubes
+21 19 TALK One strawberry gummy a day. | holding gummy near smile, pouch on table
+22 20 VO By week two, I was sleeping through the night. | asleep on right side, peaceful smile, moonlight
+23 21 VO By week six, I walked the whole outlet mall with my daughter, | brisk walk w/ daughter in outdoor shopping plaza, bags
+24 22 VO and she was the one who needed to sit down. | daughter slumped on bench, W_A standing laughing
+25 23 TALK Right now it's buy one, get one free, with a 60-day money-back guarantee. | holding two pouches, living room
+26 24 TALK It's sold out before, so tap below while it's still in stock. | porch, pointing down, smiling
