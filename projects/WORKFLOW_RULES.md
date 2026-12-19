@@ -52,3 +52,8 @@
 - B-roll clips: sound OFF, and NEVER put the script line in the prompt (avoids lip-syncing). Describe only natural action.
 - Talking-head clips: sound ON, line included in the prompt for lip-sync, speak fast with no pauses.
 - All clips must look and move natural (real iPhone feel, no AI-weird motion).
+
+## Hook text on every fire (Dec 19)
+- Scripts WITH hook variations: all hooks back to back in ONE video, and EACH hook gets its own hook text (switches per hook).
+- Scripts WITHOUT hook variations: do NOT invent hook variations. Still add ONE hook text on the opening.
+- Hook text always bigger than captions; never covers a face or the body part the ad talks about (move it top/bottom per clip).
