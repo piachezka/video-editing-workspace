@@ -1,0 +1,84 @@
+ORA "THIS IS HOW FAST" UGC – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video. It starts with the 3 hooks back to back, then the body clips 01 → 33 in order. I cut the hook versions myself.
+- 9:16, 1080x1920, 30fps. No music (I add it myself).
+
+FILES
+- 00_HOOKS_H1-H2-H3.mp4 = H1 (0:00–0:05.0), H2 (0:05.0–0:10.1), H3 (0:10.1–0:15.1).
+- 01.mp4 → 33.mp4 = one clip per body line, in filename order (map at the bottom). All 5s, except 25 (10s).
+- ref_1_hook_text_and_captions.jpg = hook text + caption size and placement.
+- VO.mp3 = attached separately (ElevenLabs). The 3 hook lines first, back to back, then the body.
+
+AUDIO
+- The VO is the only audio. The clips have no sound.
+- Each clip covers its VO line (map below). Trim heads and tails so each clip fits its line. Cut at the end of each phrase. No black frames, no long pauses.
+- If a line runs longer than its clip, slow the clip to 0.8x. Do not freeze frames.
+- Hard cuts everywhere. No slow transitions. End = hard cut on "Shop Ora today."
+
+HOOK TEXT (EVERY hook has its own text. Bigger than the captions, about 1.5x. Red rounded box, white bold text, like ref_1)
+- H1: "HOW FAST CLOGGED LYMPH / STEALS YOUR FREEDOM" → BOTTOM, about 78% down (on the feet). Never on the red knees.
+- H2: "FROM MORNING STIFFNESS / TO A WALKER" → BOTTOM, about 78% down (on the walker legs and feet).
+- H3: "HOW FAST STIFF JOINTS / STEAL YOUR INDEPENDENCE" → TOP, about 3% down (above her face, on the hair only). Never on her face or her red hands.
+- Each hook text shows only during its own hook, then switches to the next one. No hook text on the body.
+
+CAPTIONS
+- White, bold, sentence case, thin black outline + soft shadow. No box. Smaller than the hook text.
+- 2–4 words at a time, synced word by word to the VO.
+- Default: LOW, about 88% down (feet/floor). Never cover a face, a glowing joint, or the ORA name.
+- Hooks: H1 about 62% (shins, under the red knees). H2 about 45% (her hips, between face and knees). H3 about 89% (under her hands).
+- 05: about 30% (the ankles are low).
+- 06: about 15% (the fingers fill the frame).
+- 09: about 40% (chest; the red glow is on the legs).
+- 10: about 35% (chest; the red knee is at the bottom).
+- 15: about 38% (chest; the red knees are low).
+- 21: about 60% (on the blanket; the bandaged knee is at the bottom right).
+- 28: TOP, about 12% (the green knee fills the frame).
+- 29: TOP, about 15% (the hands are low).
+- 27, 33: keep it under the ORA pouch (about 88%). Never on the ORA name.
+- Spellings: "Ora", "hesperidin", "lymph", "lymphatic".
+
+LABELS (same caption font, bigger, white with black outline, top-center, never over a face or the hair line)
+- 01: "YEAR 1"   03: "YEAR 2"   05: "YEAR 3"   09: "YEAR 4"   15: "YEAR 5". Each shows for its whole clip.
+- 33: "SHOP ORA ↓" on the last 2 seconds (above the pouch, never on the ORA name).
+
+CLIP → VO LINE MAP
+H1: This is how fast a clogged lymphatic system can steal your freedom.
+H2: This is how fast a little morning stiffness can put you in a walker.
+H3: This is how fast a clogged drain in your joints can steal your independence.
+01: Year one: your lymph starts slowing down, and your joints feel a little stiff in the morning.
+02: You barely notice it.
+03: Year two: the gunk your lymph can't haul out starts piling up inside your joints, and the stiffness turns into an ache.
+04: Your knees feel like they're packed with wet sand.
+05: Year three: the swelling creeps in.
+06: Your wedding ring won't come off.
+07: You can't kneel down anymore.
+08: You grab the railing on every stair.
+09: Year four: the swelling starts to spread.
+10: It used to be just your knees and your fingers.
+11: Now it's in your hips.
+12: Your shoulders, your back, maybe even your neck.
+13: You can't grip things like you used to.
+14: You can't even get out of a chair without pushing off the armrests.
+15: Year five: your joints have locked up.
+16: You can't bend your knees.
+17: You can't do the stairs, so you sleep downstairs.
+18: You can't drive because you can't turn your head to check your mirrors.
+19: So you stay home all day, every day.
+20: Your muscles deteriorate.
+21: Your risk of falling and joint replacements skyrocket.
+22: And just like that, your freedom is gone.
+23: This isn't a scare story.
+24: This is what happens when you leave your lymph clogged.
+25: If your joints still loosen up once you get moving, if the swelling comes and goes, then you still have time.
+26: The fix?
+27: Take one Ora gummy every morning.
+28: The hesperidin seals the leaky vessels around your joints, so your lymph can finally haul the gunk out.
+29: Little by little, the swelling drains out of your joints.
+30: You can bend your knees again.
+31: Your grip comes back, and so does your independence.
+32: Don't let a clogged lymphatic system steal your future.
+33: Shop Ora today.
+
+EXPORT
+- 9:16, 1080x1920, 30fps, one video (3 hooks + body). No music.
