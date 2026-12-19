@@ -1,0 +1,92 @@
+ORA "JOINT FIX LIST" ANIMATED PIXAR – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video. It starts with the 3 hooks back to back (00_HOOKS file), then 01_BODY. I cut the hook versions myself.
+- 9:16, 1080x1920, 30fps. No music (I add it myself).
+
+FILES
+- 00_HOOKS_H1-H2-H3.mp4 = H1 (0:00–0:05.0), H2 (0:05.0–0:09.5), H3 (0:09.5–0:14.5).
+- 01_BODY.mp4 = the whole body (3:12.7), all clips already joined in order and trimmed. Clip numbers below have their start time in BODY in ( ).
+- ref_1_hook_text_and_captions.jpg = hook text, caption and label size + placement.
+
+AUDIO
+- The voices are already in the clips (grandma = all body + H1/H2, daughter = H3). KEEP the clip audio. No VO file.
+- Do NOT speed up or slow down.
+
+TRIMS
+- Both files are ALREADY TRIMMED word-safe and joined with hard cuts (checked by transcription: no cut words). Do not trim them.
+- Put 00_HOOKS first, then 01_BODY right after it. No gap.
+
+HOOK TEXT (EVERY hook has its own text. Bigger than the captions, about 1.5x. White rounded box, black bold CAPS, like ref_1)
+- Put it at the BOTTOM (about 82–94% down). Never on a face.
+- H1 (0:00–0:05.0): "I TRIED EVERY JOINT FIX. / HERE'S THE LIST"
+- H2 (0:05.0–0:09.5): "HIP PAIN? I TRIED / EVERY FIX FOR YOU"
+- H3 (0:09.5–0:14.5): "MY 72 Y/O MOM FINALLY / FIXED HER KNEE PAIN"
+- Each hook text shows only during its own hook, then switches to the next one. No hook text on the body.
+
+CAPTIONS
+- White, bold, sentence case, thin black outline + soft shadow. No box. Smaller than the hook text.
+- 2–4 words at a time, synced word by word to the voice.
+- Never cover a face, the joint being talked about (knees, hands, fingers), or the ORA name.
+- Hooks: about 62% down.
+- Body default: about 62% down (on her sweater).
+- LOW, about 85% down: 03 (0:11.77, jar in her hands), 10 (0:46.78, gloved hands), 11 (0:50.77), 27 (2:27.78, ring), 28 (2:32.66), 29 (2:39.99), 30 (2:45.03), 33 (3:01.98, pouch in the middle).
+- About 75% down: 05 (0:24.46), 23 (2:03.21, pouch on the right), 25 (2:14.21), 34 (3:08.41).
+- About 45% down (knee/legs at the bottom): 07 (0:35.10), 08 (0:40.14), 14 (1:06.50), 26 (2:18.81), 31 (2:50.03, two pouches at the bottom).
+- Inside-the-joint shots, TOP about 14% down: 09 (0:42.90), 16 (1:14.42), 17 (1:22.92), 18 (1:27.66), 21 (1:48.95), 22 (1:53.99).
+- Spellings: "glucosamine", "cortisone", "lymphatic drainage", "hesperidin", "butcher's broom", "Ora".
+
+LIST LABELS (small box at the TOP, about 4% down, white bold caps text, like ref_1). Show for the whole time range:
+- 0:04.60–0:20.68 (02–03): RED box "GLUCOSAMINE + COLLAGEN ❌"
+- 0:20.68–0:31.77 (04–05): RED box "TURMERIC + FISH OIL ❌"
+- 0:31.77–0:40.14 (06–07): RED box "CORTISONE SHOTS ❌"
+- 0:40.14–0:46.78 (08–09): RED box "CREAMS + GELS ❌"
+- 0:46.78–0:54.86 (10–11): RED box "COMPRESSION GLOVES ❌"
+- 0:54.86–1:10.87 (12–14): ORANGE box "LYMPHATIC MASSAGE ⚠️"
+- 2:03.21–2:14.21 (23–24): GREEN box "ORA ✅"
+- 3:08.41–end (34): WHITE box, black text "TAP BELOW ↓"
+
+TRANSITIONS
+- Hard cuts everywhere. No fades, no slow transitions. End = hard cut on "still in stock."
+
+CLIP → LINE MAP (body times = start time in 01_BODY)
+H1: I'm 68, and I've tried every joint fix you've ever seen an ad for.
+H2: I tried every hip pain fix so you don't have to.
+H3 (daughter): My mom is 72 and deals with knee pain, she finally found a solution.
+01 [0:00.00]: Let me save you some time and tell you what each one actually does.
+02 [0:04.60]: Glucosamine and collagen are supposed to rebuild your cartilage. I took them for two years.
+03 [0:11.77]: But worn cartilage isn't what keeps my fingers too stiff to open a jar in the morning, so nothing changed.
+04 [0:20.68]: Turmeric and fish oil calm inflammation a little.
+05 [0:24.46]: But inflammation is your body reacting to something, and that something was still sitting in my joints.
+06 [0:31.77]: Cortisone shots work for about six weeks.
+07 [0:35.10]: Then you're back in the doctor's office, and your knee is right where it was.
+08 [0:40.14]: Creams and gels sit on your skin.
+09 [0:42.90]: The swelling is inside the joint, three layers under.
+10 [0:46.78]: I wore compression gloves to bed for a whole year.
+11 [0:50.77]: My hands were just as stiff, and now they were sweaty too.
+12 [0:54.86]: Lymphatic drainage massage was the first one that made sense to me, because it finally went after the swelling.
+13 [1:02.87]: My knees felt lighter walking out of every session.
+14 [1:06.50]: And by the next morning, they had filled right back up.
+15 [1:10.87]: That's when I finally understood what was going on.
+16 [1:14.42]: Your joints make gunk every single day: worn-out bits, waste, and the stuff that makes them swell.
+17 [1:22.92]: Your lymphatic system is supposed to haul it all out every night.
+18 [1:27.66]: But as we get older, the tiny vessels around our joints start to leak, and they pour sludge back in faster than the drain can clear it.
+19 [1:36.85]: So the massage was emptying a bucket that was still being filled. Nobody was fixing the leak.
+20 [1:43.91]: Then my daughter sent me an article about hesperidin.
+21 [1:48.95]: It's a compound from citrus peel, and it seals those leaky vessels.
+22 [1:53.99]: Pair it with butcher's broom, a plant that gets the drain moving again, and the gunk goes out and stays out.
+23 [2:03.21]: I found both in one gummy called Ora.
+24 [2:07.42]: One a day, strawberry, no sugar, and no pills to swallow, which at my age matters.
+25 [2:14.21]: The first week, I could make a fist the moment I woke up.
+26 [2:18.81]: By week two, I took the stairs at my son's house without the railing, and he noticed before I said a word.
+27 [2:27.78]: By week four, my wedding ring slid back on.
+28 [2:32.66]: I got down on the floor to play with my grandson, and I got back up without anyone pulling me.
+29 [2:39.99]: And last weekend, I danced at my granddaughter's wedding. Three songs in a row.
+30 [2:45.03]: My husband had to sit down before I did.
+31 [2:50.03]: Ora is buy one, get one free right now, so I gave the second pouch to my sister.
+32 [2:57.72]: And you get 60 days to feel it, or your money back.
+33 [3:01.98]: If you've already tried everything on this list, this is the one that fixes the leak.
+34 [3:08.41]: Tap below while it's still in stock.
+
+EXPORT
+- 9:16, 1080x1920, 30fps, one video (3 hooks + body). No music.

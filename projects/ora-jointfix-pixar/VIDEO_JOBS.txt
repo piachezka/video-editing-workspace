@@ -37,3 +37,4 @@ idx shot job_id   (kling3_0 pro, sound on, MOM_B voice; H3 daughter voice)
 35 33 52fc15fc-2764-48d5-9b82-084fdb08e477
 36 34 72e68efa-d22f-4321-99f8-6ca33c2c11da
 31 29 REGEN 1ada1976-c8b8-4d56-94bb-54ff56ac4770 (granddaughter pronunciation)
+14 12 REGEN 49de00d2-d6fc-41e7-a2a4-a7392202d5e2 (drainage pronunciation)
