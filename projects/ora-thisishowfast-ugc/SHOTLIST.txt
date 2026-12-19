@@ -1,0 +1,39 @@
+THIS IS HOW FAST – UGC (realistic iPhone, W_B f5b9f9db). VO ad (ElevenLabs) -> videos sound OFF. Inspo style refs: insp08 90f8c2c1, insp10 90994ec6, insp12 a00e2346, insp21 87c8e6c4, insp24 d4583c1c, insp27 212fe21b. Pouch b4b8b201, gummy 56aa3f2b.
+Red glow = problem joints (inspo style). Green glow = healing. No text.
+idx shot line | visual
+0 H1 This is how fast a clogged lymphatic system can steal your freedom. | close-up knees in black leggings, kitchen floor, red glowing vessel lines on knees
+1 H2 ...a little morning stiffness can put you in a walker. | W_B gripping a walker in hallway, morning light
+2 H3 ...a clogged drain in your joints can steal your independence. | close-up swollen knuckles, red glow, at window
+3 01 Year one: lymph slowing, joints stiff in the morning. | bed edge morning, rubbing knee, faint red glow
+4 02 You barely notice it. | legs walking to kitchen with coffee, slight hitch
+5 03 Year two: gunk piling up, stiffness turns into ache. | sofa, pressing both knees, red-orange glow
+6 04 Knees packed with wet sand. | close-up knees, murky heavy glow inside
+7 05 Year three: the swelling creeps in. | close-up puffy ankles above sneakers, sock marks
+8 06 Wedding ring won't come off. | tugging ring on swollen finger
+9 07 Can't kneel down anymore. | trying to kneel to pick up from floor, stops, hand on knee
+10 08 Grab the railing on every stair. | gripping railing climbing slowly
+11 09 Year four: swelling spreads. | full body living room, red glow spreading knees->hips (inspo 23.1)
+12 10 Used to be just knees and fingers. | hand on knee, both glowing red
+13 11 Now it's in your hips. | standing from sofa holding hip, red glow hip
+14 12 Shoulders, back, maybe neck. | rubbing neck/shoulder, red glow
+15 13 Can't grip things. | struggling with jar at counter
+16 14 Can't get out of chair without armrests. | pushing off armchair armrests
+17 15 Year five: joints locked up. | sitting on floor rug legs straight (inspo 35.4), dark red glow joints
+18 16 Can't bend your knees. | close-up straight stiff legs, hands pushing knees
+19 17 Can't do stairs, sleep downstairs. | asleep on living room couch with blanket, stairs behind
+20 18 Can't drive, can't turn head. | driver's seat, straining to look over shoulder, hand on neck
+21 19 Stay home all day. | looking out window from inside, lonely
+22 20 Muscles deteriorate. | realistic medical visualization of thin leg muscles (inspo 47.7)
+23 21 Falling + joint replacements skyrocket. | hospital bed, bandaged knee
+24 22 Freedom is gone. | close-up face in hospital gown, sad
+25 23 This isn't a scare story. | sitting on bed at home, looking down at knees
+26 24 Leave your lymph clogged. | close-up knees murky glow
+27 25 Joints loosen once moving, swelling comes and goes -> still have time. | walking in bedroom, green glowing points on knees (inspo 63)
+28 26 The fix? | looks up hopeful, kitchen
+29 27 One Ora gummy every morning. | kitchen counter morning holding ORA pouch + gummy
+30 28 Hesperidin seals leaky vessels, lymph hauls gunk out. | close-up knee with green glowing vessels (inspo 72.3)
+31 29 Little by little the swelling drains. | close-up hands, slimmer knuckles, soft green glow
+32 30 Bend your knees again. | kneeling easily in garden, smiling
+33 31 Grip comes back + independence. | opening jar easily, smiling
+34 32 Don't let clogged lymph steal your future. | walking confidently down hallway (inspo 81.5)
+35 33 Shop Ora today. | ORA pouch on kitchen counter with gummies
