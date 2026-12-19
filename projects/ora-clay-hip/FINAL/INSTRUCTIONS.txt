@@ -1,0 +1,74 @@
+ORA "THIS IS WHAT I'M USING" ANIMATED CLAY – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video. It starts with the 3 hooks back to back (00_HOOKS file), then 01_BODY. I cut the hook versions myself.
+- 9:16, 1080x1920, 30fps. No music (I add it myself).
+
+FILES
+- 00_HOOKS_H1-H2-H3.mp4 = H1 (0:00–0:07.3), H2 (0:07.3–0:12.3), H3 (0:12.3–0:18.6).
+- 01_BODY.mp4 = the whole body (1:55.2), all clips already joined in order and trimmed. Clip numbers below have their start time in BODY in ( ).
+- ref_1_hook_text_and_captions.jpg = hook text, caption and label size + placement.
+
+AUDIO
+- Her voice is already in the clips (on-camera and narrator = same voice). KEEP the clip audio. No VO file.
+- Do NOT speed up or slow down.
+
+TRIMS
+- Both files are ALREADY TRIMMED word-safe and joined with hard cuts (checked by transcription: no cut words). Do not trim them.
+- Put 00_HOOKS first, then 01_BODY right after it. No gap.
+
+HOOK TEXT (EVERY hook has its own text. Bigger than the captions, about 1.5x. White rounded box, black bold CAPS, like ref_1)
+- Put it at the BOTTOM (about 82–94% down). Never on her face, her hip or the ORA name.
+- H1 (0:00–0:07.3): "THE ONLY THING THAT / FIXED MY HIP PAIN"
+- H2 (0:07.3–0:12.3): "THIS GUMMY IS MADE / FOR HIP PAIN"
+- H3 (0:12.3–0:18.6): "69 Y/O: THIS CHANGED / MY HIP PAIN"
+- Each hook text shows only during its own hook, then switches to the next one. No hook text on the body.
+
+CAPTIONS
+- White, bold, sentence case, thin black outline + soft shadow. No box. Smaller than the hook text.
+- 2–4 words at a time, synced word by word to the voice.
+- Never cover her face, her hip or the ORA name on the pouch.
+- Hooks: H1 + H2 about 62% down (on her cardigan, under the pouch). H3 about 72% down (under the pouch in her lap).
+- Body default: about 75% down (legs / floor).
+- Hip close-ups + close shots, LOW about 88% down: 04 (0:15.59), 11 (0:42.53), 12 (0:48.69), 13 (0:53.18), 15 (1:04.41), 17 (1:15.46), 18 (1:20.01), 23 (1:42.69, two pouches in the middle).
+- 05 (0:18.44): TOP, about 25% down (she is lying on the table at the bottom).
+- 19 (1:26.42): about 55% down (the pouch is at the bottom right).
+- Spellings: "Ora", "Feelora", "ibuprofen", "cortisone", "butcher's broom", "hesperidin".
+
+LABELS (white box, black bold caps, like the hook text but smaller)
+- "TAP BELOW ↓" at the top on 24 (1:50.38), for the whole clip.
+
+TRANSITIONS
+- Hard cuts everywhere. No fades, no slow transitions. End = hard cut on "still in stock."
+
+CLIP → LINE MAP (body times = start time in 01_BODY)
+H1: This is the only thing I've been using for my hip pain, and it's completely gone.
+H2: This strawberry gummy is made for hip pain. Let me show you why.
+H3: There's this compound I've been using for hip pain and it completely changed my life.
+01 [0:00.00]: I'm 69, and for three years I couldn't sleep on my right side.
+02 [0:05.82]: That deep ache in my hip would wake me up every night around two.
+03 [0:13.26]: I tried everything.
+04 [0:15.59]: Ibuprofen,
+05 [0:18.44]: physical therapy,
+06 [0:20.02]: a pillow between my knees.
+07 [0:23.24]: I even got a cortisone shot in my hip,
+08 [0:28.28]: and six weeks later the ache was back.
+09 [0:32.45]: Then my physical therapist told me the pain wasn't coming from my bones.
+10 [0:38.61]: It was gunk building up around my hip.
+11 [0:42.53]: As we get older, the tiny vessels around our joints start leaking,
+12 [0:48.69]: and the drain that should flush it all out slows down.
+13 [0:53.18]: So the gunk pools around the hip and presses on the nerves.
+14 [0:59.14]: That's why it hurts most at night, when you're lying still.
+15 [1:04.41]: Pills and shots don't drain the gunk, and they don't stop the leak.
+16 [1:09.30]: That's how I found Ora, from a small company called Feelora.
+17 [1:15.46]: Butcher's broom and pine bark drain the gunk out,
+18 [1:20.01]: and hesperidin from citrus peel seals the leak, so it stays out.
+19 [1:26.42]: One strawberry gummy a day.
+20 [1:29.05]: By week two, I was sleeping through the night.
+21 [1:33.34]: By week six, I walked the whole outlet mall with my daughter,
+22 [1:39.53]: and she was the one who needed to sit down.
+23 [1:42.69]: Right now it's buy one, get one free, with a 60-day money-back guarantee.
+24 [1:50.38]: It's sold out before, so tap below while it's still in stock.
+
+EXPORT
+- 9:16, 1080x1920, 30fps, one video (3 hooks + body). No music.
