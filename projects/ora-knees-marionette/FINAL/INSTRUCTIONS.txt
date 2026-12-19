@@ -1,0 +1,91 @@
+ORA "KNEES PAIN SECRET" ANIMATED MARIONETTE – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video. It starts with the 3 hooks back to back (00_HOOKS file), then 01_BODY. I cut the hook versions myself.
+- 9:16, 1080x1920, 30fps. No music (I add it myself).
+
+FILES
+- 00_HOOKS_H1-H2-H3.mp4 = H1 (0:00–0:09.2), H2 (0:09.2–0:13.7), H3 (0:13.7–0:21.3).
+- 01_BODY.mp4 = the whole body (4:06.0), all clips already joined in order and trimmed. Clip numbers below have their start time in BODY in ( ).
+- ref_1_hook_text_and_captions.jpg = hook text, caption and label size + placement.
+
+AUDIO
+- The marionette's voice is already in the clips (on-camera and narrator = same voice). KEEP the clip audio. No VO file.
+- Do NOT speed up or slow down.
+
+TRIMS
+- Both files are ALREADY TRIMMED word-safe and joined with hard cuts (checked by transcription: no cut words). Do not trim them.
+- Put 00_HOOKS first, then 01_BODY right after it. No gap.
+
+HOOK TEXT (EVERY hook has its own text. Bigger than the captions, about 1.5x. White rounded box, black bold CAPS, like ref_1)
+- Put it at the BOTTOM (about 76–90% down). Never on his face or his knees.
+- H1 (0:00–0:09.2): "1 KNEE PAIN SECRET / NOBODY SHARES"
+- H2 (0:09.2–0:13.7): "KNEE PAIN IS / REVERSIBLE?!"
+- H3 (0:13.7–0:21.3): "OVER 60? / MY KNEE PAIN SOLUTION"
+- Each hook text shows only during its own hook, then switches to the next one. No hook text on the body.
+
+CAPTIONS
+- White, bold, sentence case, thin black outline + soft shadow. No box. Smaller than the hook text.
+- 2–4 words at a time, synced word by word to the voice.
+- Never cover a face or the knees.
+- Hooks: H1 about 66% down (on his shirt). H2 + H3 about 42% down (on his chest, above the knees).
+- Body default: about 42% down (chest height, above the knees).
+- Face close-ups, about 66% down (on his shirt): 02 (0:03.58), 08 (0:48.86), 09 (0:54.88), 16 (1:53.51), 31a (3:13.93), 37 (4:01.71)
+- Knee / gunk close-ups, LOW about 85% down: 05 (0:25.03), 11 (1:07.08), 12 (1:17.13), 14a (1:27.51), 14b (1:31.20), 15a (1:40.16), 27 (2:48.17), 30 (3:05.73)
+- 33 (3:35.23): TOP, about 25% down (the gunk blob is in the middle).
+- 25 (2:32.46): about 66% down (he is small in the middle of the hallway).
+- Spellings: "Celebrex", "ibuprofen", "cortisone", "post-menopausal".
+
+LABELS (white box, black bold caps, like the hook text but smaller)
+- "TAP BELOW ↓" at the top on 32 (3:30.48), 34 (3:45.04) and 37 (4:01.71), for the whole clip.
+
+TRANSITIONS
+- Hard cuts everywhere. No fades, no slow transitions. End = hard cut on "Tap below now."
+
+CLIP → LINE MAP (body times = start time in 01_BODY)
+H1: There's a reason why your knees hurt past 60 that nobody talks about, and it's reversible.
+H2: Would you believe me if I told you knee pain is reversible?
+H3: If you're over 60, knees pain is no secret, but my solution is.
+01 [0:00.00]: What's the best way to relieve it after age 60?
+02 [0:03.58]: Cortisone shots? Nope. Celebrex? Nope. Ibuprofen? Definitely not.
+03 [0:12.37]: Here's what actually works.
+04 [0:14.99]: Now, most people try to relieve their knee pain by reducing the inflammation with physical therapy, pills or injections.
+05 [0:25.03]: But the problem is, inflammation is just a symptom, not the root cause.
+06 [0:32.82]: Which means most people spend years, sometimes decades, managing their pain instead of ending it.
+07 [0:40.82]: Ever wonder why they call it pain management? It's because you're expected to just manage the pain, not end it.
+08 [0:48.86]: The question you should be asking is not "how do I reduce the inflammation?"
+09 [0:54.88]: The real question is: what is causing the inflammation in the first place?
+10 [1:02.47]: Fortunately, top joint scientists have recently discovered something remarkable:
+11 [1:07.08]: a toxic gunk that builds up around the knee and causes the swelling and the deep, aching knee pain so many people over 60 live with.
+12 [1:17.13]: When your body drains this gunk out, your knees stay calm and pain-free.
+13 [1:22.47]: But after age 60, especially if you're post-menopausal,
+14a [1:27.51]: the tiny vessels around your knee start leaking,
+14b [1:31.20]: and the drain that's supposed to flush everything out slows down. So the gunk stays trapped around the knee.
+15a [1:40.16]: It builds up faster than your body can clear it.
+15b [1:43.47]: The lining around your knee swells up, it presses on the nerves, and every step sends that deep, aching pain through your knee.
+16 [1:53.51]: And here's the terrifying part: once this gunk settles in around your knee, most doctors say you'll be stuck with the pain forever.
+17 [2:02.09]: And according to recent research, knee pain is one of the leading reasons people lose their independence as they age.
+18 [2:09.81]: Getting out of bed hurts.
+19 [2:12.25]: Climbing stairs hurts.
+20 [2:15.78]: Standing up from a chair hurts.
+21 [2:18.04]: Even lying down often offers no relief.
+22 [2:22.56]: Many stop doing simple household chores.
+23 [2:27.31]: Many stop their fitness hobbies.
+24 [2:29.91]: Many stop visiting family.
+25 [2:32.46]: And the next thing you know, they're in a nursing home, all because of this gunk trapped around their knees.
+26 [2:40.17]: Meanwhile, doctors keep prescribing pills and injections, and tell you to just manage the pain.
+27 [2:48.17]: But pills don't drain the gunk, and injections don't stop the leak.
+28 [2:53.21]: Which means you need more and more treatments that never actually fix the problem.
+29 [3:00.02]: But everything changed when a little-known compound from citrus peel was discovered
+30 [3:05.73]: to seal the leaking vessels and start flushing the gunk out from around the knee right away.
+31a [3:13.93]: With this simple compound, you can relieve your deep, aching, swollen knee discomfort,
+31b [3:20.43]: drain what's been pressing on your knee, and regain the mobility and freedom that has been stolen from you.
+32 [3:30.48]: Tap below now to see how this citrus peel method works.
+33 [3:35.23]: Don't let another day pass while this gunk keeps building up around your knees, stealing your strength and putting your independence at risk.
+34 [3:45.04]: Tap below now to discover this citrus peel method that has already helped thousands of people.
+35 [3:52.79]: No more dreading getting out of a chair.
+36 [3:56.67]: No more fear of the stairs. No more living around pain.
+37 [4:01.71]: You've got this. Tap below now.
+
+EXPORT
+- 9:16, 1080x1920, 30fps, one video (3 hooks + body). No music.
