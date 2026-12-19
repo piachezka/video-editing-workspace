@@ -16,6 +16,7 @@ AUDIO
 TRIMS
 - Every clip is ALREADY TRIMMED word-safe (checked by transcription: no cut words). Do not trim more.
 - Just put them back to back with hard cuts. No black frames, no gaps.
+- 10 and 19 = NEW versions (fixed pronunciation).
 - 01, 11, 26, 27, 31 already have a small jump cut inside (a long pause or a stumble was removed). Keep it.
 
 HOOK TEXT (EVERY hook has its own text. Bigger than the captions, about 1.5x. Red rounded box, white bold text, like ref_1)
