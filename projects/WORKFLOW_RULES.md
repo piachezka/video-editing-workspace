@@ -57,3 +57,6 @@
 - Scripts WITH hook variations: all hooks back to back in ONE video, and EACH hook gets its own hook text (switches per hook).
 - Scripts WITHOUT hook variations: do NOT invent hook variations. Still add ONE hook text on the opening.
 - Hook text always bigger than captions; never covers a face or the body part the ad talks about (move it top/bottom per clip).
+
+## File limit (Dec 19)
+- Editor takes AT MOST 40 files per edit. Every FIRE zip must have <=40 files total: join trimmed talking clips into one BODY file with a timestamp table; for VO ads join consecutive clips into group files with cut times listed.

@@ -6,7 +6,34 @@ OUTPUT
 
 FILES
 - 00_HOOKS_H1-H2-H3.mp4 = H1 (0:00–0:10), H2 (0:10–0:20), H3 (0:20–0:30). Use only the part that fits each hook line.
-- 01.mp4 … 46.mp4 = body clips, in filename order. 17b, 18b and 36b come right after 17, 18 and 36 (same line, second shot).
+- 26 body files, in filename order. Some files hold 2–4 clips back to back (hard cut between them). Cut each file at the times below, then use each clip for its own line (map at the bottom):
+  01-03.mp4 = 01 starts at 0.0s, 02 starts at 5.0s, 03 starts at 10.1s
+  04-05.mp4 = 04 starts at 0.0s, 05 starts at 10.0s
+  06-07.mp4 = 06 starts at 0.0s, 07 starts at 10.0s
+  08-09.mp4 = 08 starts at 0.0s, 09 starts at 5.0s
+  10.mp4 = 10 starts at 0.0s
+  11.mp4 = 11 starts at 0.0s
+  12-13.mp4 = 12 starts at 0.0s, 13 starts at 10.0s
+  14.mp4 = 14 starts at 0.0s
+  15-16.mp4 = 15 starts at 0.0s, 16 starts at 10.0s
+  17-17b.mp4 = 17 starts at 0.0s, 17b starts at 10.0s
+  18-18b.mp4 = 18 starts at 0.0s, 18b starts at 10.0s
+  19-20.mp4 = 19 starts at 0.0s, 20 starts at 5.0s
+  21-23.mp4 = 21 starts at 0.0s, 22 starts at 5.0s, 23 starts at 10.1s
+  24.mp4 = 24 starts at 0.0s
+  25-27.mp4 = 25 starts at 0.0s, 26 starts at 5.0s, 27 starts at 10.1s
+  28-29.mp4 = 28 starts at 0.0s, 29 starts at 5.0s
+  30-31.mp4 = 30 starts at 0.0s, 31 starts at 5.0s
+  32-35.mp4 = 32 starts at 0.0s, 33 starts at 5.0s, 34 starts at 10.1s, 35 starts at 15.1s
+  36-36b.mp4 = 36 starts at 0.0s, 36b starts at 10.0s
+  37-38.mp4 = 37 starts at 0.0s, 38 starts at 10.0s
+  39.mp4 = 39 starts at 0.0s
+  40.mp4 = 40 starts at 0.0s
+  41-42.mp4 = 41 starts at 0.0s, 42 starts at 10.0s
+  43.mp4 = 43 starts at 0.0s
+  44.mp4 = 44 starts at 0.0s
+  45-46.mp4 = 45 starts at 0.0s, 46 starts at 5.0s
+- 17b, 18b and 36b are the second shot of the same line as 17, 18 and 36.
 - ref_1_hook_text_and_captions.jpg = hook text + caption size and placement.
 - VO.mp3 = attached separately (ElevenLabs). The 3 hook lines first, back to back, then the body.
 

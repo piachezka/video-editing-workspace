@@ -1,12 +1,12 @@
 ORA "WHAT I DO IN 30 DAYS" ANIMATED CHARACTER – EDIT INSTRUCTIONS
 
 OUTPUT
-- ONE video. It starts with the 3 hooks back to back (00_HOOKS file), then the body clips 01 → 39b in order. I cut the hook versions myself.
+- ONE video. It starts with the 3 hooks back to back (00_HOOKS file), then 01_BODY. I cut the hook versions myself.
 - 9:16, 1080x1920, 30fps. No music (I add it myself).
 
 FILES
 - 00_HOOKS_H1-H2-H3.mp4 = H1 (0:00–0:03.3), H2 (0:03.3–0:11.4), H3 (0:11.4–0:20.2).
-- 01.mp4 … 39b.mp4 = body clips. Use them in filename order (01, 02 … 18a, 18b … 39a, 39b).
+- 01_BODY.mp4 = the whole body (4:34), all clips already joined in order and trimmed. The clip numbers below have their start time in BODY in ( ).
 - ref_1_hook_text_and_captions.jpg = hook text, caption and label size + placement.
 
 AUDIO
@@ -14,10 +14,8 @@ AUDIO
 - Do NOT speed up or slow down.
 
 TRIMS
-- Every clip is ALREADY TRIMMED word-safe (checked by transcription: no cut words). Do not trim more.
-- Just put them back to back with hard cuts. No black frames, no gaps.
-- 10 and 19 = NEW versions (fixed pronunciation).
-- 01, 11, 26, 27, 31 already have a small jump cut inside (a long pause or a stumble was removed). Keep it.
+- 01_BODY is ALREADY TRIMMED word-safe and joined with hard cuts (checked by transcription: no cut words). Do not trim it.
+- Put 00_HOOKS first, then 01_BODY right after it. No gap.
 
 HOOK TEXT (EVERY hook has its own text. Bigger than the captions, about 1.5x. Red rounded box, white bold text, like ref_1)
 - H1 (0:00–0:03.3), TOP:     "What 30 days of THIS / does to stiff joints"
@@ -30,69 +28,69 @@ CAPTIONS
 - 2–4 words at a time, synced word by word to the voice.
 - Default position: about 66% down.
 - Never cover a face, the ORA pouch's name, or the body part being talked about. Move the caption LOW (about 84% down) on:
-  01, 03, 04, 10, 12, 13, 17, 38 (joint / cartilage shots)
-  09, 29, 30, 33 (knee, hands, jar)
-  35, 36, 37a, 37b (gummies / second pouch on the counter)
-  27: about 88% down (his face is at the top, the rail in the middle).
+  01 (0:00.00), 03 (0:14.49), 04 (0:20.82), 10 (0:51.35), 12 (1:06.51), 13 (1:13.10), 17 (1:34.05), 38 (4:14.36) (joint / cartilage shots)
+  09 (0:47.87), 29 (3:07.45), 30 (3:10.00), 33 (3:27.30) (knee, hands, jar)
+  35 (3:41.12), 36 (3:51.16), 37a (4:00.54), 37b (4:09.17) (gummies / second pouch)
+  27 (2:56.51): about 88% down (his face is at the top, the rail in the middle).
 - Spellings: say "Ora" (not "Aura"), "enzymes", "maritime", "gastrointestinal", "hematologic", "glucosamine", "hesperidin", "centella", "butcher's broom".
 
 LABELS (same caption font, bigger, white with black outline, top-center, never over a face)
-- 20a: "2017 STUDY"    21: "2008 STUDY"
-- 22: "WEEK 1"    24: "WEEK 2"    27: "WEEK 3" (top-left, away from his face)    32: "DAY 30"
-- 36: "BUY 1 GET 1 FREE" (big) + "60-DAY MONEY-BACK GUARANTEE" (small badge), at the top.
-- 39b: "Link Below ↓" on the last 2 seconds.
+- 20a (2:01.15): "2017 STUDY"    21 (2:18.82): "2008 STUDY"
+- 22 (2:26.91): "WEEK 1"    24 (2:43.55): "WEEK 2"    27 (2:56.51): "WEEK 3" (top-left, away from his face)    32 (3:23.70): "DAY 30"
+- 36 (3:51.16): "BUY 1 GET 1 FREE" (big) + "60-DAY MONEY-BACK GUARANTEE" (small badge), at the top.
+- 39b (4:28.91): "Link Below ↓" on the last 2 seconds.
 
 TRANSITIONS
 - Hard cuts everywhere. No fades, no slow transitions. End = hard cut on "Link below."
 
-CLIP → LINE MAP
+CLIP → LINE MAP (body times = start time in 01_BODY)
 H1: Here's what I do to arthritis-stiff joints.
 H2: Here's what happens if a 72 year young woman takes me for her arthritis-stiff joints.
 H3: If a man with arthritis-stiff joints chews my strawberry gummies, here's what I can do.
-01: If you take me every morning for 30 days, your joints are supposed to glide. Smooth, quiet, no warm-up needed.
-02: But since your cartilage started breaking down, your joint has been doing something you can't feel.
-03: Every time a tiny piece breaks off, your joint lining treats it like the injury that it is,
-04: and floods the joint with enzymes that make it swell.
-05: Normally, your lymphatic system is supposed to haul all that trash out. The broken pieces, the enzymes, the swelling. Every single night.
-06: But yours is clogged. So the gunk stays trapped inside the joint, and it piles up.
-07: That swelling is the stiffness you wake up with.
-08: Your fingers won't make a fist.
-09: Your knee won't let you take the stairs without the rail.
-10: And because nothing drains it, those same enzymes sit there and chew up even more cartilage, so it keeps spreading to the next joint.
-11: You've probably been told to take glucosamine or ibuprofen. Didn't fix it, right?
-12: Because glucosamine is trying to rebuild cartilage, and that's not what hurts.
-13: Ibuprofen just turns off the alarm for a few hours. Neither one unclogs the drain. So the swelling comes right back.
-14: That's my job.
-15: Butcher's broom gets your vessel walls squeezing again, so the trash starts moving.
-16: French maritime pine bark opens up the tiniest vessels, the ones right around your joint.
-17: Centella firms up the tissue that got stretched by all that swelling.
-18a: And hesperidin seals the leaky vessels, so your joint doesn't fill right back up.
-18b: The first three move the gunk out. The fourth is the reason it stays out.
-19: And I come without the gastrointestinal, cardiovascular, hematologic, kidney, and liver risks that come with overusing painkillers.
-20a: People think lymphatic drainage is just for swollen legs. But in 2017, researchers gave pine bark to people with knee arthritis,
-20b: then took fluid straight out of their joint. The compounds were sitting right there, inside the joint.
-21: And in 2008, people with knee arthritis who took it every day saw their pain and stiffness come down.
-22: In the first week of taking me, I start building up in your system.
-23a: You might not feel much in your joints yet,
-23b: but you'll probably start to sleep better, because I calm the ache that wakes you up at 3 a.m.
-24: By the second week, your morning warm-up gets shorter.
-25: Your hands open around your coffee mug faster.
-26: You're not even sure if it's real at this point. It is.
-27: Week three. This is when you feel it. Stairs, one after the other. No hand on the rail.
-28: You get out of the car in one go.
-29: You kneel down in your garden.
-30: You open the jar yourself, and you realize you didn't even think about it.
-31: You catch yourself doing something you haven't done in years, and realize your knees didn't stop you.
-32: By day 30, you're walking miles,
-33: getting down on the floor with your grandkids, and getting back up without grabbing anything.
-34: You feel like you're 30 again. And no cortisone shot every few months.
-35: I'm Ora. Four drainage plants plus vitamin C and B6, in one strawberry gummy a day. No sugar, nothing to hide.
-36: You get 60 days to feel the difference in your joints, or your money back. And right now, I'm buy one, get one free.
-37a: And since I build up, the longer you take me, the better. Two months is the smart way to start.
-37b: You're gonna get me anyway, so you might as well get me right now, while I'm still in stock.
-38: And don't sit on it, because every week that gunk stays in your joint, it takes a little more cartilage with it.
-39a: So take me every morning, instead of sitting idly by and watching things get worse.
-39b: Your joints will thank you in a few weeks. Link below.
+01 [0:00.00]: If you take me every morning for 30 days, your joints are supposed to glide. Smooth, quiet, no warm-up needed.
+02 [0:08.42]: But since your cartilage started breaking down, your joint has been doing something you can't feel.
+03 [0:14.49]: Every time a tiny piece breaks off, your joint lining treats it like the injury that it is,
+04 [0:20.82]: and floods the joint with enzymes that make it swell.
+05 [0:25.07]: Normally, your lymphatic system is supposed to haul all that trash out. The broken pieces, the enzymes, the swelling. Every single night.
+06 [0:34.40]: But yours is clogged. So the gunk stays trapped inside the joint, and it piles up.
+07 [0:42.07]: That swelling is the stiffness you wake up with.
+08 [0:45.39]: Your fingers won't make a fist.
+09 [0:47.87]: Your knee won't let you take the stairs without the rail.
+10 [0:51.35]: And because nothing drains it, those same enzymes sit there and chew up even more cartilage, so it keeps spreading to the next joint.
+11 [1:00.26]: You've probably been told to take glucosamine or ibuprofen. Didn't fix it, right?
+12 [1:06.51]: Because glucosamine is trying to rebuild cartilage, and that's not what hurts.
+13 [1:13.10]: Ibuprofen just turns off the alarm for a few hours. Neither one unclogs the drain. So the swelling comes right back.
+14 [1:20.83]: That's my job.
+15 [1:22.25]: Butcher's broom gets your vessel walls squeezing again, so the trash starts moving.
+16 [1:28.50]: French maritime pine bark opens up the tiniest vessels, the ones right around your joint.
+17 [1:34.05]: Centella firms up the tissue that got stretched by all that swelling.
+18a [1:38.42]: And hesperidin seals the leaky vessels, so your joint doesn't fill right back up.
+18b [1:44.76]: The first three move the gunk out. The fourth is the reason it stays out.
+19 [1:51.11]: And I come without the gastrointestinal, cardiovascular, hematologic, kidney, and liver risks that come with overusing painkillers.
+20a [2:01.15]: People think lymphatic drainage is just for swollen legs. But in 2017, researchers gave pine bark to people with knee arthritis,
+20b [2:11.19]: then took fluid straight out of their joint. The compounds were sitting right there, inside the joint.
+21 [2:18.82]: And in 2008, people with knee arthritis who took it every day saw their pain and stiffness come down.
+22 [2:26.91]: In the first week of taking me, I start building up in your system.
+23a [2:32.26]: You might not feel much in your joints yet,
+23b [2:34.92]: but you'll probably start to sleep better, because I calm the ache that wakes you up at 3 a.m.
+24 [2:43.55]: By the second week, your morning warm-up gets shorter.
+25 [2:47.32]: Your hands open around your coffee mug faster.
+26 [2:51.24]: You're not even sure if it's real at this point. It is.
+27 [2:56.51]: Week three. This is when you feel it. Stairs, one after the other. No hand on the rail.
+28 [3:04.68]: You get out of the car in one go.
+29 [3:07.45]: You kneel down in your garden.
+30 [3:10.00]: You open the jar yourself, and you realize you didn't even think about it.
+31 [3:14.87]: You catch yourself doing something you haven't done in years, and realize your knees didn't stop you.
+32 [3:23.70]: By day 30, you're walking miles,
+33 [3:27.30]: getting down on the floor with your grandkids, and getting back up without grabbing anything.
+34 [3:33.47]: You feel like you're 30 again. And no cortisone shot every few months.
+35 [3:41.12]: I'm Ora. Four drainage plants plus vitamin C and B6, in one strawberry gummy a day. No sugar, nothing to hide.
+36 [3:51.16]: You get 60 days to feel the difference in your joints, or your money back. And right now, I'm buy one, get one free.
+37a [4:00.54]: And since I build up, the longer you take me, the better. Two months is the smart way to start.
+37b [4:09.17]: You're gonna get me anyway, so you might as well get me right now, while I'm still in stock.
+38 [4:14.36]: And don't sit on it, because every week that gunk stays in your joint, it takes a little more cartilage with it.
+39a [4:22.41]: So take me every morning, instead of sitting idly by and watching things get worse.
+39b [4:28.91]: Your joints will thank you in a few weeks. Link below.
 
 EXPORT
 - 9:16, 1080x1920, 30fps, one video (3 hooks + body). No music.
