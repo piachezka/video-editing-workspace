@@ -7,3 +7,9 @@ Process: inspo frames collage -> characters (approve) -> frames (approve, use re
 4. ora-thisishowfast-ugc     "This is how fast" – Animated UGC
 5. ora-clay-hip              "This is what I'm using" – Animated Clay (no inspo; high quality clay, movie color grading)
 6. ora-jointfix-pixar        "Joint fix list" – Animated Pixar talking heads (no inspo); hook 3 = younger female (daughter)
+
+QUEUE 2026-12-22
+1. ora-beforeafter-stickers       "Before/After – Animated stickers" (chained sticker frames)   [frames generating]
+2. ora-forget-ugc-stickers        "Forget everything you know – UGC + Stickers" (3 doctor options + sticker frames)
+3. ora-orange-brolls              "Orange vs joint pain – Brolls" (+ microscopic shots)
+4. ora-orange-explained-brolls    "Orange vs joint pain explained – Brolls" (hooks visually different from #3)

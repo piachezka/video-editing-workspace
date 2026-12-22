@@ -1,0 +1,16 @@
+# char key job_id (gpt_image_2_6, style ref insp_8s)
+NARR 10d7b576-47e3-4e9f-9ddb-37b6b9d2cbee
+WALTER 58e58ee6-c03f-411d-a876-9337c769730c
+LINDA 92039200-f0dd-485f-b41e-a261a69befa2
+DIL 71c624b8-6ced-4f37-91f3-5f223e3bb3dc
+FRANK fb7c456f-27ca-486c-832c-70013d72b650
+DOC 90414332-8196-4ebe-84dc-62c9a8e08ba1
+# inspo style refs (media ids)
+insp_8s 48c7450e-3b72-4b90-a67d-931e3b71c611
+insp_17s 45728513-cd93-4772-be1c-4198c522f3f6
+insp_107s fe1c4c46-f428-4153-a250-31678f0cb827
+insp_126s 74b96c7f-2d26-4eb7-b20c-b2d2777a872c
+insp_146s 69f6eead-a390-4130-b3ec-5a618eb577e1
+insp_257s e99a5dc5-34a6-45af-960c-70bfcfe0d6e6
+POUCH b4b8b201-57bd-43de-8575-9ac0ec327b92
+GUMMY 56aa3f2b-8db1-46ee-9647-9a2f2369f018
