@@ -105,3 +105,6 @@ projects/*/clips/
 projects/*/FINAL/*.mp4
 projects/*/FINAL_clips/
 projects/*/FINAL/AUDIO/*.mp3
+projects/*/edit/*.mp4
+projects/*/edit/segs/
+projects/*/*_EDIT.mp4

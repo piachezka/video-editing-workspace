@@ -1,0 +1,172 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter SemiBold,52,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,2.2,2.5,2,80,80,250,1
+Style: Hook,Inter Black,80,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,7,0,8,40,40,0,1
+Style: HookS,Inter ExtraBold,56,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,6,0,8,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:04.44,Hook,,0,0,0,,{\pos(540,440)}My knees {\c&H1E1ED8&}BEFORE{\c&H000000&}\Nvs {\c&H1E1ED8&}AFTER
+Dialogue: 2,0:00:00.00,0:00:04.44,HookS,,0,0,0,,{\pos(540,640)}same chess table, 1 year apart
+Dialogue: 1,0:00:00.00,0:00:02.42,Cap,,0,0,0,,Same park, same\Nstone chess table,
+Dialogue: 1,0:00:02.42,0:00:04.38,Cap,,0,0,0,,twelve months apart.
+Dialogue: 1,0:00:04.44,0:00:06.18,Cap,,0,0,0,,The man sitting\Nacross from me is
+Dialogue: 1,0:00:06.18,0:00:08.28,Cap,,0,0,0,,the reason I\Nlook different.
+Dialogue: 1,0:00:08.28,0:00:09.72,Cap,,0,0,0,,His name is Walter.
+Dialogue: 1,0:00:09.72,0:00:12.32,Cap,,0,0,0,,He's 79. He's\Nbeaten me at chess
+Dialogue: 1,0:00:12.32,0:00:14.98,Cap,,0,0,0,,every Saturday\Nfor six years.
+Dialogue: 1,0:00:14.98,0:00:16.22,Cap,,0,0,0,,And last spring,
+Dialogue: 1,0:00:16.22,0:00:17.98,Cap,,0,0,0,,he told me something\Nabout my knees
+Dialogue: 1,0:00:17.98,0:00:20.24,Cap,,0,0,0,,that no doctor\Never had.
+Dialogue: 1,0:00:20.24,0:00:22.48,Cap,,0,0,0,,He said, "Sit\Nthrough many more
+Dialogue: 1,0:00:22.48,0:00:23.34,Cap,,0,0,0,,games like that,
+Dialogue: 1,0:00:23.34,0:00:25.38,Cap,,0,0,0,,my friend, and\None day you won't
+Dialogue: 1,0:00:25.38,0:00:26.34,Cap,,0,0,0,,get up."
+Dialogue: 1,0:00:26.34,0:00:28.88,Cap,,0,0,0,,Then he tapped the\Nboard and said,
+Dialogue: 1,0:00:28.88,0:00:30.26,Cap,,0,0,0,,"But it's\Nnot too late.
+Dialogue: 1,0:00:30.26,0:00:31.56,Cap,,0,0,0,,Not yet."
+Dialogue: 1,0:00:32.26,0:00:34.84,Cap,,0,0,0,,I'm 63,\Nretired roofer.
+Dialogue: 1,0:00:34.84,0:00:36.50,Cap,,0,0,0,,Look at the photo\Non the left.
+Dialogue: 1,0:00:36.50,0:00:37.76,Cap,,0,0,0,,My wife Linda took it.
+Dialogue: 1,0:00:37.76,0:00:39.88,Cap,,0,0,0,,Mid-game, I'm\Nstanding up,
+Dialogue: 1,0:00:39.88,0:00:41.32,Cap,,0,0,0,,rubbing my knee.
+Dialogue: 1,0:00:41.32,0:00:42.84,Cap,,0,0,0,,Third time that game.
+Dialogue: 1,0:00:42.84,0:00:44.32,Cap,,0,0,0,,I couldn't sit\Nlonger than fifteen
+Dialogue: 1,0:00:44.32,0:00:46.12,Cap,,0,0,0,,minutes. If I did,
+Dialogue: 1,0:00:46.12,0:00:47.66,Cap,,0,0,0,,my knees locked up.
+Dialogue: 1,0:00:47.66,0:00:49.50,Cap,,0,0,0,,Stiff every morning.
+Dialogue: 1,0:00:49.50,0:00:51.34,Cap,,0,0,0,,Ankles puffy\Nby dinner.
+Dialogue: 1,0:00:51.34,0:00:53.68,Cap,,0,0,0,,I blamed 30\Nyears on ladders.
+Dialogue: 1,0:00:53.68,0:00:55.66,Cap,,0,0,0,,That day, Walter\Ndidn't move his
+Dialogue: 1,0:00:55.66,0:00:58.14,Cap,,0,0,0,,piece. He looked\Nat me and said,
+Dialogue: 1,0:00:58.14,0:00:59.54,Cap,,0,0,0,,"Three questions."
+Dialogue: 1,0:00:59.84,0:01:02.00,Cap,,0,0,0,,"Are your knees\Nworst in the morning?
+Dialogue: 1,0:01:02.00,0:01:03.80,Cap,,0,0,0,,Do your socks\Nleave deep marks by
+Dialogue: 1,0:01:03.80,0:01:04.94,Cap,,0,0,0,,the evening?
+Dialogue: 1,0:01:04.94,0:01:06.16,Cap,,0,0,0,,After you sit a while,
+Dialogue: 1,0:01:06.16,0:01:07.26,Cap,,0,0,0,,does the knee\Nfeel tight,
+Dialogue: 1,0:01:07.26,0:01:09.00,Cap,,0,0,0,,like it's full?"
+Dialogue: 1,0:01:09.32,0:01:10.56,Cap,,0,0,0,,Linda, on the\Nbench behind me,
+Dialogue: 1,0:01:10.56,0:01:12.42,Cap,,0,0,0,,answered first. "Yes,
+Dialogue: 1,0:01:12.42,0:01:14.18,Cap,,0,0,0,,yes, and yes."
+Dialogue: 1,0:01:14.34,0:01:16.10,Cap,,0,0,0,,Then he told me\Nhe'd spent 35
+Dialogue: 1,0:01:16.10,0:01:18.36,Cap,,0,0,0,,years as a\Nvascular doctor.
+Dialogue: 1,0:01:18.36,0:01:19.82,Cap,,0,0,0,,"I've seen these\Nknees a thousand
+Dialogue: 1,0:01:19.82,0:01:21.34,Cap,,0,0,0,,times," he said.
+Dialogue: 1,0:01:21.34,0:01:22.66,Cap,,0,0,0,,"Everybody thinks\Nit's wear and
+Dialogue: 1,0:01:22.66,0:01:24.34,Cap,,0,0,0,,tear. Very often,
+Dialogue: 1,0:01:24.34,0:01:26.66,Cap,,0,0,0,,it's a drain that\Nstopped working."
+Dialogue: 1,0:01:26.84,0:01:28.20,Cap,,0,0,0,,"Your blood has\Na heart to pump
+Dialogue: 1,0:01:28.20,0:01:28.78,Cap,,0,0,0,,it.
+Dialogue: 1,0:01:28.78,0:01:30.30,Cap,,0,0,0,,Your lymph doesn't.
+Dialogue: 1,0:01:30.30,0:01:31.90,Cap,,0,0,0,,It's your\Nbody's drain.
+Dialogue: 1,0:01:31.90,0:01:33.32,Cap,,0,0,0,,It hauls the\Ntrash out of your
+Dialogue: 1,0:01:33.32,0:01:34.20,Cap,,0,0,0,,joints.
+Dialogue: 1,0:01:34.20,0:01:36.44,Cap,,0,0,0,,But it only moves\Nwhen you move.
+Dialogue: 1,0:01:36.44,0:01:38.36,Cap,,0,0,0,,Sit for forty minutes\Nover a chessboard,
+Dialogue: 1,0:01:38.36,0:01:39.74,Cap,,0,0,0,,and it stops.
+Dialogue: 1,0:01:39.74,0:01:41.84,Cap,,0,0,0,,The gunk settles\Ninto your knee.
+Dialogue: 1,0:01:41.84,0:01:43.78,Cap,,0,0,0,,That's why you\Nhave to stand up.
+Dialogue: 1,0:01:43.78,0:01:44.72,Cap,,0,0,0,,Do that for years,
+Dialogue: 1,0:01:44.72,0:01:46.72,Cap,,0,0,0,,and the drain clogs.
+Dialogue: 1,0:01:46.72,0:01:48.16,Cap,,0,0,0,,The gunk stays\Nin the joint,
+Dialogue: 1,0:01:48.16,0:01:49.92,Cap,,0,0,0,,the lining swells,
+Dialogue: 1,0:01:49.92,0:01:52.34,Cap,,0,0,0,,and the knee gets\Nstiff and tight.
+Dialogue: 1,0:01:52.52,0:01:53.48,Cap,,0,0,0,,"And here's\Nthe problem,"
+Dialogue: 1,0:01:53.48,0:01:56.22,Cap,,0,0,0,,he said. "Cartilage\Nhas no nerves.
+Dialogue: 1,0:01:56.22,0:01:57.66,Cap,,0,0,0,,It doesn't hurt\Nwhile that gunk
+Dialogue: 1,0:01:57.66,0:01:59.04,Cap,,0,0,0,,eats away at it.
+Dialogue: 1,0:01:59.04,0:01:59.84,Cap,,0,0,0,,Leave it long enough,
+Dialogue: 1,0:01:59.84,0:02:02.60,Cap,,0,0,0,,and the knee wears\Ndown for real."
+Dialogue: 1,0:02:02.78,0:02:04.56,Cap,,0,0,0,,That shut me up.
+Dialogue: 1,0:02:04.78,0:02:06.58,Cap,,0,0,0,,Frank, who played\Nat the next table,
+Dialogue: 1,0:02:06.58,0:02:08.76,Cap,,0,0,0,,had a knee\Nreplaced last year.
+Dialogue: 1,0:02:08.76,0:02:10.74,Cap,,0,0,0,,He comes with\Na walker now.
+Dialogue: 1,0:02:10.74,0:02:12.64,Cap,,0,0,0,,I told Walter I'd\Nbeen on glucosamine
+Dialogue: 1,0:02:12.64,0:02:13.54,Cap,,0,0,0,,for a year,
+Dialogue: 1,0:02:13.54,0:02:15.20,Cap,,0,0,0,,plus a knee sleeve.
+Dialogue: 1,0:02:15.48,0:02:17.50,Cap,,0,0,0,,"Glucosamine tries\Nto rebuild cartilage.
+Dialogue: 1,0:02:17.50,0:02:19.54,Cap,,0,0,0,,That's not what hurts.
+Dialogue: 1,0:02:19.54,0:02:21.92,Cap,,0,0,0,,And a sleeve squeezes\Nfrom the outside.
+Dialogue: 1,0:02:21.92,0:02:23.18,Cap,,0,0,0,,The minute it's off,
+Dialogue: 1,0:02:23.18,0:02:25.00,Cap,,0,0,0,,the knee fills\Nback up."
+Dialogue: 1,0:02:25.00,0:02:26.62,Cap,,0,0,0,,He turned over his\Nscore sheet and
+Dialogue: 1,0:02:26.62,0:02:28.72,Cap,,0,0,0,,wrote four things\Non the back.
+Dialogue: 1,0:02:28.72,0:02:30.72,Cap,,0,0,0,,One, butcher's broom.
+Dialogue: 1,0:02:30.72,0:02:32.36,Cap,,0,0,0,,It gets your vessel\Nwalls squeezing
+Dialogue: 1,0:02:32.36,0:02:34.82,Cap,,0,0,0,,again, so the gunk\Nstarts moving.
+Dialogue: 1,0:02:34.82,0:02:37.70,Cap,,0,0,0,,Two, French\Nmaritime pine bark.
+Dialogue: 1,0:02:37.70,0:02:39.90,Cap,,0,0,0,,It opens up the\Ntiniest vessels,
+Dialogue: 1,0:02:39.90,0:02:41.90,Cap,,0,0,0,,the ones right\Naround your joint.
+Dialogue: 1,0:02:41.90,0:02:44.96,Cap,,0,0,0,,Three, centella.\NIt firms up the
+Dialogue: 1,0:02:44.96,0:02:46.46,Cap,,0,0,0,,tissue that got\Nstretched by all
+Dialogue: 1,0:02:46.46,0:02:47.88,Cap,,0,0,0,,that swelling.
+Dialogue: 1,0:02:48.40,0:02:51.04,Cap,,0,0,0,,Four, hesperidin.\NIt seals the leaky
+Dialogue: 1,0:02:51.04,0:02:52.86,Cap,,0,0,0,,vessels, so the\Njoint doesn't fill
+Dialogue: 1,0:02:52.86,0:02:54.54,Cap,,0,0,0,,right back up.
+Dialogue: 1,0:02:54.66,0:02:56.46,Cap,,0,0,0,,"The first three\Nmove the gunk out,"
+Dialogue: 1,0:02:56.46,0:02:58.36,Cap,,0,0,0,,he said. "The\Nfourth is the reason
+Dialogue: 1,0:02:58.36,0:02:59.66,Cap,,0,0,0,,it stays out.
+Dialogue: 1,0:02:59.66,0:03:00.96,Cap,,0,0,0,,If one is missing,
+Dialogue: 1,0:03:00.96,0:03:02.72,Cap,,0,0,0,,you're wasting\Nyour money."
+Dialogue: 1,0:03:02.96,0:03:04.48,Cap,,0,0,0,,That score sheet\Nis still in my
+Dialogue: 1,0:03:04.48,0:03:05.50,Cap,,0,0,0,,wallet.
+Dialogue: 1,0:03:05.50,0:03:07.22,Cap,,0,0,0,,Three pharmacies\Nlater:
+Dialogue: 1,0:03:07.22,0:03:09.92,Cap,,0,0,0,,drops, teas,\Nwater pills.
+Dialogue: 1,0:03:09.92,0:03:11.80,Cap,,0,0,0,,Nothing had all four.
+Dialogue: 1,0:03:11.82,0:03:13.40,Cap,,0,0,0,,Linda texted the\Nscore sheet to
+Dialogue: 1,0:03:13.40,0:03:14.96,Cap,,0,0,0,,our daughter-in-law,\Nwho works at
+Dialogue: 1,0:03:14.96,0:03:16.28,Cap,,0,0,0,,a pharmacy.
+Dialogue: 1,0:03:16.34,0:03:17.70,Cap,,0,0,0,,She replied\Nwithin the hour:
+Dialogue: 1,0:03:17.70,0:03:20.86,Cap,,0,0,0,,"Ora. It's the\None with all four.
+Dialogue: 1,0:03:20.86,0:03:22.62,Cap,,0,0,0,,People ask for it."
+Dialogue: 1,0:03:22.76,0:03:24.12,Cap,,0,0,0,,She was right.
+Dialogue: 1,0:03:24.12,0:03:26.42,Cap,,0,0,0,,All four, plus\Nvitamin C and B6,
+Dialogue: 1,0:03:26.42,0:03:29.40,Cap,,0,0,0,,in one strawberry\Ngummy a day.
+Dialogue: 1,0:03:29.64,0:03:31.48,Cap,,0,0,0,,Week one, nothing.
+Dialogue: 1,0:03:31.48,0:03:33.18,Cap,,0,0,0,,I nearly gave up.
+Dialogue: 1,0:03:33.18,0:03:35.04,Cap,,0,0,0,,Week two, I walked\Nto the kitchen
+Dialogue: 1,0:03:35.04,0:03:36.42,Cap,,0,0,0,,in the morning\Nwithout holding the
+Dialogue: 1,0:03:36.42,0:03:37.46,Cap,,0,0,0,,wall.
+Dialogue: 1,0:03:37.46,0:03:39.58,Cap,,0,0,0,,Week three, my socks\Nstopped leaving
+Dialogue: 1,0:03:39.58,0:03:40.68,Cap,,0,0,0,,marks.
+Dialogue: 1,0:03:40.68,0:03:42.64,Cap,,0,0,0,,Week four, I sat\Nthrough a whole
+Dialogue: 1,0:03:42.64,0:03:44.90,Cap,,0,0,0,,game. Didn't\Nstand up once.
+Dialogue: 1,0:03:44.90,0:03:46.68,Cap,,0,0,0,,I still lost.
+Dialogue: 1,0:03:46.86,0:03:48.10,Cap,,0,0,0,,At my next checkup,
+Dialogue: 1,0:03:48.10,0:03:50.18,Cap,,0,0,0,,my doctor bent\Nmy knee and said,
+Dialogue: 1,0:03:50.18,0:03:51.36,Cap,,0,0,0,,"Whatever\Nyou're doing,
+Dialogue: 1,0:03:51.36,0:03:52.86,Cap,,0,0,0,,keep doing it."
+Dialogue: 1,0:03:52.86,0:03:54.02,Cap,,0,0,0,,Now look at the\Nphoto on the
+Dialogue: 1,0:03:54.02,0:03:55.48,Cap,,0,0,0,,right. Same table,
+Dialogue: 1,0:03:55.48,0:03:56.88,Cap,,0,0,0,,a year later.
+Dialogue: 1,0:03:56.88,0:03:58.86,Cap,,0,0,0,,Seated the whole game.
+Dialogue: 1,0:03:58.94,0:04:00.70,Cap,,0,0,0,,Walter shook my\Nhand and said,
+Dialogue: 1,0:04:00.70,0:04:03.68,Cap,,0,0,0,,"You listened.\NMost men don't."
+Dialogue: 1,0:04:03.68,0:04:05.78,Cap,,0,0,0,,Most guys don't have\Na retired vascular
+Dialogue: 1,0:04:05.78,0:04:07.56,Cap,,0,0,0,,doctor across\Nthe board.
+Dialogue: 1,0:04:07.56,0:04:09.06,Cap,,0,0,0,,They just keep\Nstanding up every
+Dialogue: 1,0:04:09.06,0:04:11.18,Cap,,0,0,0,,fifteen minutes\Nand blaming age.
+Dialogue: 1,0:04:11.18,0:04:13.14,Cap,,0,0,0,,That might not be age.
+Dialogue: 1,0:04:13.14,0:04:14.10,Cap,,0,0,0,,That might be\Nyour drain.
+Dialogue: 1,0:04:14.10,0:04:17.04,Cap,,0,0,0,,Ora is a\Nsmall company.
+Dialogue: 1,0:04:17.04,0:04:19.00,Cap,,0,0,0,,They won't cut corners\Non the formula,
+Dialogue: 1,0:04:19.00,0:04:20.66,Cap,,0,0,0,,so they make it in\Nlimited batches,
+Dialogue: 1,0:04:20.66,0:04:22.90,Cap,,0,0,0,,and it does sell out.
+Dialogue: 1,0:04:22.90,0:04:25.16,Cap,,0,0,0,,Don't buy the cheap\Nstuff on Amazon.
+Dialogue: 1,0:04:25.16,0:04:26.66,Cap,,0,0,0,,Turn the bag over.
+Dialogue: 1,0:04:26.66,0:04:28.68,Cap,,0,0,0,,Most of them leave\Nout the seal.
+Dialogue: 1,0:04:28.68,0:04:30.02,Cap,,0,0,0,,If it's in stock,
+Dialogue: 1,0:04:30.02,0:04:32.26,Cap,,0,0,0,,get it. You've\Ngot 60 days to
+Dialogue: 1,0:04:32.26,0:04:32.90,Cap,,0,0,0,,feel a difference,
+Dialogue: 1,0:04:32.90,0:04:34.64,Cap,,0,0,0,,or your money back.
+Dialogue: 1,0:04:34.64,0:04:36.08,Cap,,0,0,0,,I'll be at that\Ntable again next
+Dialogue: 1,0:04:36.08,0:04:37.20,Cap,,0,0,0,,Saturday.
+Dialogue: 1,0:04:37.20,0:04:38.62,Cap,,0,0,0,,Your knees have\Ncarried you your
+Dialogue: 1,0:04:38.62,0:04:41.72,Cap,,0,0,0,,whole life. Time to\Nreturn the favor.
