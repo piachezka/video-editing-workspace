@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter ExtraBold,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,3.5,2,2,80,80,560,1
+Style: Hook,Inter Black,80,&H00000000,&H00000000,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,7,0,8,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:03.94,Hook,,0,0,0,,{\pos(540,250)}What {\c&H1E1ED8&}ORANGE PEEL{\c&H000000&}\Ndoes to your {\c&H1E1ED8&}ARTHRITIS
+Dialogue: 2,0:00:03.94,0:00:07.22,Hook,,0,0,0,,{\pos(540,1380)}{\c&H1E1ED8&}ORANGE PEEL{\c&H000000&} vs\N{\c&H1E1ED8&}JOINT PAIN{\c&H000000&}?
+Dialogue: 1,0:00:00.00,0:00:01.16,Cap,,0,0,0,,{\an9\pos(1050,1100)\fs44}Wait to see\Nwhat {\fs64\i1}orange{\fs52\i0}
+Dialogue: 1,0:00:01.16,0:00:02.34,Cap,,0,0,0,,{\an9\pos(1050,1100)\fs44}{\fs64\i1}peel{\fs52\i0} does to\Nthe {\fs64\i1}arthritis{\fs52\i0}
+Dialogue: 1,0:00:02.34,0:00:03.66,Cap,,0,0,0,,{\an9\pos(1050,1100)\fs44}in your {\fs64\i1}joints.{\fs52\i0}
+Dialogue: 1,0:00:03.94,0:00:04.96,Cap,,0,0,0,,{\an2\pos(540,1760)}Did you know\Nthat {\fs64\i1}orange{\fs52\i0}
+Dialogue: 1,0:00:04.96,0:00:06.10,Cap,,0,0,0,,{\an2\pos(540,1760)}{\fs64\i1}peel{\fs52\i0} can help\Nwith joint
+Dialogue: 1,0:00:06.10,0:00:08.86,Cap,,0,0,0,,{\an2\pos(540,1760)}{\fs64\i1}pain?{\fs52\i0} This video\Nshows {\fs64\i1}hesperidin{\fs52\i0}
+Dialogue: 1,0:00:08.86,0:00:10.68,Cap,,0,0,0,,in its\Nsimplest form.
+Dialogue: 1,0:00:10.78,0:00:12.30,Cap,,0,0,0,,Just a plain\N{\fs64\i1}orange{\fs52\i0} {\fs64\i1}peel,{\fs52\i0}
+Dialogue: 1,0:00:12.30,0:00:12.98,Cap,,0,0,0,,like the\None you toss
+Dialogue: 1,0:00:12.98,0:00:14.28,Cap,,0,0,0,,after breakfast.
+Dialogue: 1,0:00:14.44,0:00:15.16,Cap,,0,0,0,,And yeah,
+Dialogue: 1,0:00:15.16,0:00:16.02,Cap,,0,0,0,,even like this,
+Dialogue: 1,0:00:16.02,0:00:17.22,Cap,,0,0,0,,it's {\fs64\i1}powerful.{\fs52\i0}
+Dialogue: 1,0:00:17.42,0:00:18.86,Cap,,0,0,0,,But here's\Nthe {\fs64\i1}problem.{\fs52\i0}
+Dialogue: 1,0:00:18.86,0:00:20.46,Cap,,0,0,0,,Your body can't\Nactually use
+Dialogue: 1,0:00:20.46,0:00:21.54,Cap,,0,0,0,,most of it.
+Dialogue: 1,0:00:21.54,0:00:22.90,Cap,,0,0,0,,An {\fs64\i1}orange{\fs52\i0}\N{\fs64\i1}peel{\fs52\i0} only has
+Dialogue: 1,0:00:22.90,0:00:24.68,Cap,,0,0,0,,a small amount\Nof {\fs64\i1}hesperidin,{\fs52\i0}
+Dialogue: 1,0:00:24.68,0:00:26.16,Cap,,0,0,0,,and your body\Nbarely absorbs
+Dialogue: 1,0:00:26.16,0:00:28.02,Cap,,0,0,0,,it. That's\Nwhy so many
+Dialogue: 1,0:00:28.02,0:00:29.64,Cap,,0,0,0,,people eat\Noranges every day
+Dialogue: 1,0:00:29.64,0:00:31.14,Cap,,0,0,0,,and feel\N{\fs64\i1}nothing{\fs52\i0} in their
+Dialogue: 1,0:00:31.14,0:00:33.84,Cap,,0,0,0,,{\fs64\i1}joints.{\fs52\i0} You're\Nprobably thinking,
+Dialogue: 1,0:00:33.84,0:00:34.56,Cap,,0,0,0,,what the\Nhell does a
+Dialogue: 1,0:00:34.56,0:00:35.62,Cap,,0,0,0,,citrus have\Nto do with
+Dialogue: 1,0:00:35.62,0:00:36.80,Cap,,0,0,0,,my {\fs64\i1}arthritis?{\fs52\i0}
+Dialogue: 1,0:00:37.08,0:00:38.50,Cap,,0,0,0,,Honestly, I\Nthought the same
+Dialogue: 1,0:00:38.50,0:00:39.92,Cap,,0,0,0,,thing, and\NI'm not going
+Dialogue: 1,0:00:39.92,0:00:40.80,Cap,,0,0,0,,to bore you\Nwith the
+Dialogue: 1,0:00:40.80,0:00:42.84,Cap,,0,0,0,,{\fs64\i1}science.{\fs52\i0} What\N{\fs64\i1}Ora{\fs52\i0} did was
+Dialogue: 1,0:00:42.84,0:00:44.48,Cap,,0,0,0,,take that same\Nnatural power
+Dialogue: 1,0:00:44.48,0:00:46.00,Cap,,0,0,0,,and make it\Nactually work
+Dialogue: 1,0:00:46.00,0:00:47.16,Cap,,0,0,0,,in your body.
+Dialogue: 1,0:00:47.16,0:00:48.28,Cap,,0,0,0,,And it does.
+Dialogue: 1,0:00:48.32,0:00:50.06,Cap,,0,0,0,,It's concentrated\Nfar beyond
+Dialogue: 1,0:00:50.06,0:00:51.44,Cap,,0,0,0,,anything a\N{\fs64\i1}peel{\fs52\i0} could ever
+Dialogue: 1,0:00:51.44,0:00:51.94,Cap,,0,0,0,,give you,
+Dialogue: 1,0:00:51.94,0:00:53.84,Cap,,0,0,0,,in one\N{\fs64\i1}gummy{\fs52\i0} a day.
+Dialogue: 1,0:00:53.84,0:00:55.06,Cap,,0,0,0,,And it doesn't\Nstop there.
+Dialogue: 1,0:00:55.06,0:00:56.98,Cap,,0,0,0,,They add\N{\fs64\i1}vitamin{\fs52\i0} C for
+Dialogue: 1,0:00:56.98,0:00:58.66,Cap,,0,0,0,,your {\fs64\i1}joints{\fs52\i0}\Nand {\fs64\i1}cartilage,{\fs52\i0}
+Dialogue: 1,0:00:58.66,0:00:59.90,Cap,,0,0,0,,plus plants\Nthat help your
+Dialogue: 1,0:00:59.90,0:01:01.16,Cap,,0,0,0,,body clear out\Nwhat's been
+Dialogue: 1,0:01:01.16,0:01:02.84,Cap,,0,0,0,,building up in\Nyour {\fs64\i1}joints.{\fs52\i0}
+Dialogue: 1,0:01:02.96,0:01:04.34,Cap,,0,0,0,,Without the\Nright form,
+Dialogue: 1,0:01:04.34,0:01:06.02,Cap,,0,0,0,,{\fs64\i1}hesperidin{\fs52\i0} simply\Ncan't reach
+Dialogue: 1,0:01:06.02,0:01:07.12,Cap,,0,0,0,,the places\Nin your body
+Dialogue: 1,0:01:07.12,0:01:08.76,Cap,,0,0,0,,where you\Nneed it most.
+Dialogue: 1,0:01:08.90,0:01:09.76,Cap,,0,0,0,,And here's\Nwhat it does
+Dialogue: 1,0:01:09.76,0:01:10.74,Cap,,0,0,0,,to your\Nbody when it
+Dialogue: 1,0:01:10.74,0:01:12.18,Cap,,0,0,0,,finally\Ngets there.
+Dialogue: 1,0:01:12.18,0:01:13.72,Cap,,0,0,0,,It eases\Njoint {\fs64\i1}pain,{\fs52\i0}
+Dialogue: 1,0:01:13.72,0:01:15.96,Cap,,0,0,0,,{\fs64\i1}stiffness,{\fs52\i0} and\N{\fs64\i1}arthritis{\fs52\i0} {\fs64\i1}swelling,{\fs52\i0}
+Dialogue: 1,0:01:15.96,0:01:17.20,Cap,,0,0,0,,helps clear\Nthe {\fs64\i1}gunk{\fs52\i0} out
+Dialogue: 1,0:01:17.20,0:01:18.08,Cap,,0,0,0,,of your {\fs64\i1}joints,{\fs52\i0}
+Dialogue: 1,0:01:18.08,0:01:19.96,Cap,,0,0,0,,and supports\Nyour {\fs64\i1}cartilage.{\fs52\i0}
+Dialogue: 1,0:01:20.04,0:01:22.14,Cap,,0,0,0,,An {\fs64\i1}orange{\fs52\i0} {\fs64\i1}peel{\fs52\i0}\Nnever could.
+Dialogue: 1,0:01:22.14,0:01:23.52,Cap,,0,0,0,,I see too\Nmany people
+Dialogue: 1,0:01:23.52,0:01:25.82,Cap,,0,0,0,,living in\Nunnecessary {\fs64\i1}pain.{\fs52\i0}
+Dialogue: 1,0:01:25.90,0:01:26.86,Cap,,0,0,0,,You don't\Nhave to wait
+Dialogue: 1,0:01:26.86,0:01:28.40,Cap,,0,0,0,,until it's\Nunbearable.
+Dialogue: 1,0:01:28.66,0:01:30.18,Cap,,0,0,0,,The right form\Nof {\fs64\i1}hesperidin{\fs52\i0}
+Dialogue: 1,0:01:30.18,0:01:32.12,Cap,,0,0,0,,can make a real\Ndifference.
