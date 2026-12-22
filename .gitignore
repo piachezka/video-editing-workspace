@@ -104,3 +104,4 @@ projects/*/frames/*.png
 projects/*/clips/
 projects/*/FINAL/*.mp4
 projects/*/FINAL_clips/
+projects/*/FINAL/AUDIO/*.mp3

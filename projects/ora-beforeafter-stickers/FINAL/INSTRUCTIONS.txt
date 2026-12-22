@@ -1,0 +1,122 @@
+ORA "BEFORE/AFTER" ANIMATED STICKERS – EDIT INSTRUCTIONS
+
+OUTPUT
+- ONE video, 9:16, 1080x1920, 30fps. Clips 01 → 61 in order (clip number = script line number).
+- Only 1 hook (no hook variations).
+
+FILES
+- 31 clip files, in filename order. Each file holds 2 clips back to back (5s each). Cut each file at 5.0s:
+  01-02.mp4 = 01 starts at 0.0s, 02 starts at 5.0s
+  03-04.mp4 = 03 starts at 0.0s, 04 starts at 5.0s
+  05-06.mp4 = 05 starts at 0.0s, 06 starts at 5.0s
+  07-08.mp4 = 07 starts at 0.0s, 08 starts at 5.0s
+  09-10.mp4 = 09 starts at 0.0s, 10 starts at 5.0s
+  11-12.mp4 = 11 starts at 0.0s, 12 starts at 5.0s
+  13-14.mp4 = 13 starts at 0.0s, 14 starts at 5.0s
+  15-16.mp4 = 15 starts at 0.0s, 16 starts at 5.0s
+  17-18.mp4 = 17 starts at 0.0s, 18 starts at 5.0s
+  19-20.mp4 = 19 starts at 0.0s, 20 starts at 5.0s
+  21-22.mp4 = 21 starts at 0.0s, 22 starts at 5.0s
+  23-24.mp4 = 23 starts at 0.0s, 24 starts at 5.0s
+  25-26.mp4 = 25 starts at 0.0s, 26 starts at 5.0s
+  27-28.mp4 = 27 starts at 0.0s, 28 starts at 5.0s
+  29-30.mp4 = 29 starts at 0.0s, 30 starts at 5.0s
+  31-32.mp4 = 31 starts at 0.0s, 32 starts at 5.0s
+  33-34.mp4 = 33 starts at 0.0s, 34 starts at 5.0s
+  35-36.mp4 = 35 starts at 0.0s, 36 starts at 5.0s
+  37-38.mp4 = 37 starts at 0.0s, 38 starts at 5.0s
+  39-40.mp4 = 39 starts at 0.0s, 40 starts at 5.0s
+  41-42.mp4 = 41 starts at 0.0s, 42 starts at 5.0s
+  43-44.mp4 = 43 starts at 0.0s, 44 starts at 5.0s
+  45-46.mp4 = 45 starts at 0.0s, 46 starts at 5.0s
+  47-48.mp4 = 47 starts at 0.0s, 48 starts at 5.0s
+  49-50.mp4 = 49 starts at 0.0s, 50 starts at 5.0s
+  51-52.mp4 = 51 starts at 0.0s, 52 starts at 5.0s
+  53-54.mp4 = 53 starts at 0.0s, 54 starts at 5.0s
+  55-56.mp4 = 55 starts at 0.0s, 56 starts at 5.0s
+  57-58.mp4 = 57 starts at 0.0s, 58 starts at 5.0s
+  59-60.mp4 = 59 starts at 0.0s, 60 starts at 5.0s
+  61.mp4 = 61 starts at 0.0s
+- Every clip is a chained sticker clip: it opens on its own frame and its last ~1s is the transition INTO the next clip's frame (tile flip / sticker slide / quick push-in). Keep those transitions, they are the style of the ad. Hard cut between clips.
+- ref_1_hook_text_and_captions.jpg = hook text + caption look, size and placement.
+
+AUDIO
+- VO.mp3 = attached separately (ElevenLabs), full script in order. The VO is the main audio. Clips have no sound.
+- AUDIO/SONG.mp3 = background music. Start it at 0:00 under the VO, low (about -20 to -24 dB, VO always clearly on top). Fade it out over the last 2s. If the video is longer than the song, loop it smoothly.
+- Each clip covers its own VO line (map below). Trim each clip so it fits its line: the visual part plays during the line and the transition lands right as the next line starts. If a line is longer than its clip, slow the clip (min 0.8x) or hold the middle of the clip. Never freeze on the transition part. No black frames, no long pauses between lines.
+- End = last line "Time to return the favor." on clip 61, hold its last frame 1s, then end.
+
+HOOK TEXT (clip 01 only, first ~5s)
+- Text: "My knees BEFORE vs AFTER" / small line under it: "same chess table, 1 year apart"
+- Style: heavy bold font (like Montserrat Black / Arial Black), BLACK text with a thick WHITE border (outline), "BEFORE" and "AFTER" in RED (#D81E1E) with the same white border. About 1.5x the caption size. No box.
+- Place: UPPER MIDDLE, about 23–36% down from the top, centered, in the sky/tree area like ref_1. Never on the chess table, the photo stickers in the corners, or any face.
+
+CAPTIONS (same style as the inspo ad)
+- Small, clean, white, medium-bold sans (TikTok Sans / Proxima Nova Semibold look), thin dark outline + soft drop shadow, NO box. Sentence case. Normal punctuation.
+- Short phrase chunks, max 2 lines, about 3–6 words per line, synced to the VO. Centered at about 72–76% down (on the checkerboard floor), like ref_1.
+- Never cover a face, a knee/joint illustration, the ankles, or the ORA name on the pouch. If the chunk would land on one of those, move it lower (about 84% down).
+  Watch: 09, 12, 15, 16, 17 (legs/knees/ankles) and 26, 28, 30, 31 (big knee illustrations) → use ~84% down. 47, 57, 59 (ORA pouch) → keep under the pouch.
+- Spellings: "Ora", "Walter", "Linda", "Frank", "glucosamine", "butcher's broom", "French maritime pine bark", "centella", "hesperidin", "B6".
+
+CLIP → VO LINE MAP
+01: Same park, same stone chess table, twelve months apart.
+02: The man sitting across from me is the reason I look different.
+03: His name is Walter. He's 79. He's beaten me at chess every Saturday for six years.
+04: And last spring, he told me something about my knees that no doctor ever had.
+05: He said, "Sit through many more games like that, my friend, and one day you won't get up."
+06: Then he tapped the board and said, "But it's not too late. Not yet."
+07: I'm 63, retired roofer.
+08: Look at the photo on the left. My wife Linda took it.
+09: Mid-game, I'm standing up, rubbing my knee. Third time that game.
+10: I couldn't sit longer than fifteen minutes. If I did, my knees locked up.
+11: Stiff every morning.
+12: Ankles puffy by dinner.
+13: I blamed 30 years on ladders.
+14: That day, Walter didn't move his piece. He looked at me and said, "Three questions."
+15: "Are your knees worst in the morning?
+16: Do your socks leave deep marks by the evening?
+17: After you sit a while, does the knee feel tight, like it's full?"
+18: Linda, on the bench behind me, answered first. "Yes, yes, and yes."
+19: Then he told me he'd spent 35 years as a vascular doctor.
+20: "I've seen these knees a thousand times," he said.
+21: "Everybody thinks it's wear and tear. Very often, it's a drain that stopped working."
+22: "Your blood has a heart to pump it.
+23: Your lymph doesn't. It's your body's drain. It hauls the trash out of your joints.
+24: But it only moves when you move.
+25: Sit for forty minutes over a chessboard, and it stops.
+26: The gunk settles into your knee. That's why you have to stand up.
+27: Do that for years, and the drain clogs.
+28: The gunk stays in the joint, the lining swells, and the knee gets stiff and tight.
+29: "And here's the problem," he said. "Cartilage has no nerves.
+30: It doesn't hurt while that gunk eats away at it.
+31: Leave it long enough, and the knee wears down for real."
+32: That shut me up.
+33: Frank, who played at the next table, had a knee replaced last year. He comes with a walker now.
+34: I told Walter I'd been on glucosamine for a year, plus a knee sleeve.
+35: "Glucosamine tries to rebuild cartilage. That's not what hurts.
+36: And a sleeve squeezes from the outside. The minute it's off, the knee fills back up."
+37: He turned over his score sheet and wrote four things on the back.
+38: One, butcher's broom. It gets your vessel walls squeezing again, so the gunk starts moving.
+39: Two, French maritime pine bark. It opens up the tiniest vessels, the ones right around your joint.
+40: Three, centella. It firms up the tissue that got stretched by all that swelling.
+41: Four, hesperidin. It seals the leaky vessels, so the joint doesn't fill right back up.
+42: "The first three move the gunk out," he said. "The fourth is the reason it stays out. If one is missing, you're wasting your money."
+43: That score sheet is still in my wallet.
+44: Three pharmacies later: drops, teas, water pills. Nothing had all four.
+45: Linda texted the score sheet to our daughter-in-law, who works at a pharmacy.
+46: She replied within the hour: "Ora. It's the one with all four. People ask for it."
+47: She was right. All four, plus vitamin C and B6, in one strawberry gummy a day.
+48: Week one, nothing. I nearly gave up.
+49: Week two, I walked to the kitchen in the morning without holding the wall.
+50: Week three, my socks stopped leaving marks.
+51: Week four, I sat through a whole game. Didn't stand up once. I still lost.
+52: At my next checkup, my doctor bent my knee and said, "Whatever you're doing, keep doing it."
+53: Now look at the photo on the right. Same table, a year later. Seated the whole game.
+54: Walter shook my hand and said, "You listened. Most men don't."
+55: Most guys don't have a retired vascular doctor across the board. They just keep standing up every fifteen minutes and blaming age.
+56: That might not be age. That might be your drain.
+57: Ora is a small company. They won't cut corners on the formula, so they make it in limited batches, and it does sell out.
+58: Don't buy the cheap stuff on Amazon. Turn the bag over. Most of them leave out the seal.
+59: If it's in stock, get it. You've got 60 days to feel a difference, or your money back.
+60: I'll be at that table again next Saturday.
+61: Your knees have carried you your whole life. Time to return the favor.
